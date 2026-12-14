@@ -1,0 +1,25 @@
+\begin{table*}[!t]
+\centering\footnotesize
+\setlength{\tabcolsep}{1.7pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrrr@{}}
+\toprule
+Selector & Plan & Both & Authority & Revision & Reference & Scope & Excess & Regret & Swap \\
+\midrule
+First record & $50.0$ & $0.0$ & $0.0$ & $0.0$ & $0.0$ & $0.0$ & $0.880$ & $5.16$ & $0.00$ \\
+Nearest cue & $50.0$ & $0.0$ & $0.0$ & $0.0$ & $0.0$ & $0.0$ & $0.880$ & $5.16$ & $0.00$ \\
+Clause overlap & $68.8$ & $37.5$ & $50.0$ & $25.0$ & $0.0$ & $75.0$ & $0.518$ & $4.70$ & $1.20$ \\
+\midrule
+Qwen3.5-2B, frozen & $72.2$ & $40.9$ & $31.2$ & $22.5$ & $73.8$ & $36.2$ & $0.274$ & $4.59$ & $0.64$ \\
+Qwen3.5-2B, classification & $71.7$ & $43.8$ & $38.8$ & $23.8$ & $75.0$ & $37.5$ & $0.240$ & $4.50$ & $1.02$ \\
+Qwen3.5-2B, boundary loss & $71.9$ & $43.8$ & $38.8$ & $26.2$ & $73.8$ & $36.2$ & $0.217$ & $4.54$ & $1.30$ \\
+\midrule
+Qwen3.5-9B, frozen & $84.0$ & $67.2$ & $61.3$ & $62.5$ & $100.0$ & $45.0$ & $0.156$ & $4.21$ & $1.44$ \\
+Qwen3.5-9B, classification & $86.6$ & $73.1$ & $66.2$ & $73.8$ & $100.0$ & $52.5$ & $0.153$ & $4.17$ & $2.08$ \\
+Qwen3.5-9B, boundary loss & $86.1$ & $72.2$ & $65.0$ & $72.5$ & $100.0$ & $51.2$ & $0.152$ & $4.16$ & $2.12$ \\
+\midrule
+Known grammar & $100.0$ & $100.0$ & $100.0$ & $100.0$ & $100.0$ & $100.0$ & $0.000$ & $3.95$ & $3.06$ \\
+\bottomrule
+\end{tabular*}
+\caption{\textbf{Rewritten notices.} Plan is individual accuracy with half credit for ties. Both requires two strict correct rankings. Each family reports Both over 80 pairs. Accuracies are percentages. Excess uses the authorized plan. Regret and swap use realized demand. Known grammar has access to all templates.}
+\label{tab:language}
+\end{table*}

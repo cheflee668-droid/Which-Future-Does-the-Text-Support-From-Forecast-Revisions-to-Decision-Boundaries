@@ -1,0 +1,37 @@
+name: CPU reproduction
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      matrix:
+        python: ["3.11", "3.12"]
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install
+        run: python -m pip install -e ".[test]"
+      - name: Check data, tests and paper results
+        run: |
+          python -m decisionjev verify
+          python -m pytest -q
+          python examples/first_pair.py
+          python -m decisionjev replay
+          python -m decisionjev regenerate
+          python results/check.py
+      - name: Refit both linear heads
+        if: matrix.python == '3.12'
+        run: python -m decisionjev refit --model both

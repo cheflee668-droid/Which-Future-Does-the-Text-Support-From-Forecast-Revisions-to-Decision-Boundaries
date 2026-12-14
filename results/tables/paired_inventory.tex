@@ -1,0 +1,19 @@
+\begin{table*}[tp]
+\centering\footnotesize
+\setlength{\tabcolsep}{1.7pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llllrrr@{}}
+\toprule
+Panel & Paths & Comparison & Metric & Difference & 95\% interval & Holm \(p\) \\
+\midrule
+Inventory & Bolt & Qwen3.5-2B rewrite vs. original & Both (pp) & $-36.6$ & $[-42.8,-30.0]$ & $<0.001$ \\
+Inventory & Bolt & Qwen3.5-9B rewrite vs. original & Both (pp) & $-24.1$ & $[-30.3,-18.1]$ & $<0.001$ \\
+\midrule
+Inventory & Bolt & Qwen3.5-2B rewrite vs. original & Regret & $+0.112$ & $[-0.242,+0.461]$ & -- \\
+Inventory & Bolt & Qwen3.5-9B rewrite vs. original & Regret & $-0.026$ & $[-0.355,+0.268]$ & -- \\
+\midrule
+\tablerows{tables/equal_ci}
+\bottomrule
+\end{tabular*}
+\caption{Paired effects of rewriting the ruling or ignoring it. Differences are first minus second. \emph{Both} is joint accuracy in percentage points. The regret intervals are descriptive. Bolt denotes Chronos-Bolt.}
+\label{tab:pairedinv}
+\end{table*}

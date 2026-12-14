@@ -1,0 +1,33 @@
+\begin{table*}[!t]
+\centering\footnotesize
+\setlength{\tabcolsep}{1.7pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Energy} & \multicolumn{2}{c}{Economy} & \multicolumn{2}{c}{Politics} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Method & \multicolumn{1}{c}{MSE} & \multicolumn{1}{c}{MAE} & \multicolumn{1}{c}{MSE} & \multicolumn{1}{c}{MAE} & \multicolumn{1}{c}{MSE} & \multicolumn{1}{c}{MAE} \\
+\midrule
+Rolling ensemble & $0.304$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $0.402$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $2.214$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $1.250$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $12.075$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $2.832$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} \\
+Transformer \citep{vaswani2017attention} & $0.309$\kern.5pt{\scriptsize$\pm0.001$} & $0.412$\kern.5pt{\scriptsize$\pm0.002$} & $2.421$\kern.5pt{\scriptsize$\pm0.016$} & $1.268$\kern.5pt{\scriptsize$\pm0.011$} & $13.254$\kern.5pt{\scriptsize$\pm0.160$} & $2.935$\kern.5pt{\scriptsize$\pm0.032$} \\
+Temporal ResNet \citep{he2016resnet} & $0.308$\kern.5pt{\scriptsize$\pm0.002$} & $0.410$\kern.5pt{\scriptsize$\pm0.001$} & $2.461$\kern.5pt{\scriptsize$\pm0.017$} & $1.278$\kern.5pt{\scriptsize$\pm0.014$} & $13.643$\kern.5pt{\scriptsize$\pm0.660$} & $2.934$\kern.5pt{\scriptsize$\pm0.065$} \\
+Chronos-Bolt \citep{ansari2024chronos} & $0.322$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $0.418$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $2.459$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $1.320$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $12.331$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $2.852$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} \\
+Chronos-2 \citep{ansari2025chronos2} & $0.387$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $0.469$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $2.755$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $1.407$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $12.090$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $2.864$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} \\
+TiRex \citep{auer2025tirex} & $0.367$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $0.459$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $2.522$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $1.349$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $12.442$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $2.873$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} \\
+TiRex-2 \citep{podest2026tirex2} & $0.386$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $0.470$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $2.534$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $1.367$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $12.137$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $2.847$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} \\
+Sundial \citep{liu2025sundial} & $0.268$\kern.5pt{\scriptsize$\pm0.002$} & $0.382$\kern.5pt{\scriptsize$\pm0.001$} & $2.275$\kern.5pt{\scriptsize$\pm0.009$} & $1.218$\kern.5pt{\scriptsize$\pm0.006$} & $12.147$\kern.5pt{\scriptsize$\pm0.041$} & $2.795$\kern.5pt{\scriptsize$\pm0.004$} \\
+\midrule
+DoubleCast \citep{zheng2026doublecast} & $0.309$\kern.5pt{\scriptsize$\pm0.010$} & $0.416$\kern.5pt{\scriptsize$\pm0.005$} & $10.677$\kern.5pt{\scriptsize$\pm6.806$} & $1.472$\kern.5pt{\scriptsize$\pm0.107$} & $12.302$\kern.5pt{\scriptsize$\pm0.127$} & $2.831$\kern.5pt{\scriptsize$\pm0.010$} \\
+Direct Mistral-7B & $0.472$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $0.496$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $2.678$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $1.222$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $16.662$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $3.146$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} \\
+Direct Qwen3.5-2B & $0.447$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $0.517$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $2.553$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $1.225$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $14.878$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $2.841$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} \\
+Direct Qwen3.5-9B & $0.266$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $0.351$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $1.975$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $0.998$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $10.912$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} & $2.319$\kern.5pt{\phantom{\scriptsize$\pm0.000$}} \\
+Direct Qwen3.5-2B + Sundial & $0.232$\kern.5pt{\scriptsize$\pm0.034$} & $0.367$\kern.5pt{\scriptsize$\pm0.025$} & $2.292$\kern.5pt{\scriptsize$\pm0.411$} & $1.220$\kern.5pt{\scriptsize$\pm0.110$} & $13.623$\kern.5pt{\scriptsize$\pm0.924$} & $2.882$\kern.5pt{\scriptsize$\pm0.066$} \\
+Direct Qwen3.5-9B + Sundial & $0.245$\kern.5pt{\scriptsize$\pm0.006$} & $0.365$\kern.5pt{\scriptsize$\pm0.007$} & $2.095$\kern.5pt{\scriptsize$\pm0.040$} & $1.163$\kern.5pt{\scriptsize$\pm0.011$} & $10.127$\kern.5pt{\scriptsize$\pm0.427$} & $2.493$\kern.5pt{\scriptsize$\pm0.049$} \\
+\midrule
+\textbf{Ours (Mistral-7B)} & $0.193$\kern.5pt{\scriptsize$\pm0.003$} & $0.338$\kern.5pt{\scriptsize$\pm0.002$} & $1.836$\kern.5pt{\scriptsize$\pm0.013$} & $1.006$\kern.5pt{\scriptsize$\pm0.004$} & $15.903$\kern.5pt{\scriptsize$\pm0.052$} & $2.986$\kern.5pt{\scriptsize$\pm0.010$} \\
+\textbf{Ours (Qwen3.5-2B)} & $0.206$\kern.5pt{\scriptsize$\pm0.003$} & $0.343$\kern.5pt{\scriptsize$\pm0.002$} & $1.617$\kern.5pt{\scriptsize$\pm0.012$} & $1.013$\kern.5pt{\scriptsize$\pm0.004$} & $\mathbf{7.803}$\kern.5pt{\scriptsize$\pm0.026$} & $\mathbf{2.197}$\kern.5pt{\scriptsize$\pm0.006$} \\
+\textbf{Ours (Qwen3.5-9B)} & $\mathbf{0.144}$\kern.5pt{\scriptsize$\pm0.004$} & $\mathbf{0.269}$\kern.5pt{\scriptsize$\pm0.001$} & $\mathbf{1.332}$\kern.5pt{\scriptsize$\pm0.007$} & $\mathbf{0.877}$\kern.5pt{\scriptsize$\pm0.001$} & $10.078$\kern.5pt{\scriptsize$\pm0.056$} & $2.359$\kern.5pt{\scriptsize$\pm0.013$} \\
+\bottomrule
+\end{tabular*}
+\caption{\textbf{Forecast errors on What If TSF.} Lower is better. Each domain has 38 factual windows. We report the mean \(\pm\) sample standard deviation over three seeds for repeated runs and a single value otherwise. \emph{Direct} generates the forecast as text. \emph{+ Sundial} also supplies the numerical baseline. Our readers revise the same Sundial forecasts. Bold values mark column minima. Appendix~\ref{app:uncertainty} reports paired tests.}
+\label{tab:wit}
+\end{table*}

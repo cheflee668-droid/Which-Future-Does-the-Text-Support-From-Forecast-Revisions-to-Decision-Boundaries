@@ -1,0 +1,23 @@
+\begin{table*}[!t]
+\centering\footnotesize
+\setlength{\tabcolsep}{1.7pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Domain & Reader & $2\,\widehat{\mathrm{Cov}}(B,w)$ & $-\widehat{\mathrm{Cov}}(A,w^2)$ & All donors & Similar states \\
+\midrule
+Energy & Mistral & $0.210\;[0.067,0.381]$ & $-0.058\;[-0.132,-0.006]$ & $0.152\;[0.051,0.278]$ & $0.183\;[0.099,0.355]$ \\
+ & Qwen3.5-2B & $0.082\;[0.013,0.166]$ & $-0.015\;[-0.038,-0.001]$ & $0.067\;[0.009,0.133]$ & $0.084\;[0.026,0.237]$ \\
+ & Qwen3.5-9B & $0.243\;[0.117,0.420]$ & $-0.005\;[-0.032,0.006]$ & $0.238\;[0.118,0.394]$ & $0.300\;[0.145,0.636]$ \\
+\midrule
+Economy & Mistral & $1.130\;[0.451,2.044]$ & $0.006\;[-0.088,0.062]$ & $1.136\;[0.465,2.022]$ & $0.876\;[0.012,1.960]$ \\
+ & Qwen3.5-2B & $0.960\;[0.502,1.501]$ & $-0.040\;[-0.069,-0.006]$ & $0.920\;[0.462,1.475]$ & $0.667\;[0.284,1.147]$ \\
+ & Qwen3.5-9B & $1.474\;[0.969,2.140]$ & $-0.011\;[-0.054,0.044]$ & $1.463\;[0.953,2.135]$ & $1.084\;[0.651,1.691]$ \\
+\midrule
+Politics & Mistral & $31.03\;[19.62,42.01]$ & $0.73\;[-5.81,6.30]$ & $31.76\;[20.46,42.04]$ & $32.78\;[21.67,46.55]$ \\
+ & Qwen3.5-2B & $21.61\;[13.38,30.14]$ & $1.60\;[-2.61,6.65]$ & $23.21\;[14.28,31.97]$ & $24.63\;[15.07,36.58]$ \\
+ & Qwen3.5-9B & $26.63\;[17.09,35.51]$ & $-0.78\;[-2.59,0.78]$ & $25.85\;[16.42,35.01]$ & $27.82\;[17.32,40.29]$ \\
+\bottomrule
+\end{tabular*}
+\caption{Change in MSE after score exchange, with 95\% group bootstrap intervals. The first two terms sum to the all-donor estimate before rounding. The final column uses three history-matched permutations. Positive values favor the original assignment. Each domain has 38 factual texts.}
+\label{tab:witcov}
+\end{table*}
