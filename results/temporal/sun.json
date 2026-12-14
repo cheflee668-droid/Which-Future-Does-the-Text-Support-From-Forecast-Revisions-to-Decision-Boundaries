@@ -1,0 +1,28 @@
+{
+  "model": "thuml/sundial-base-128m",
+  "revision": "980c6c0b891b4182d32e97f7860bf4829ac50da1",
+  "torch": "2.15.0+cu132",
+  "transformers": "4.40.1",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "parameters": 128329680,
+  "files": {
+    "infer.py": "888f635b429c42d2df9ba9a2289a4f56b45a86344ce363868f17be65461bdcaa",
+    "protocol.md": "ba233eb6c95f00577e1906cc9d551e7c97c5882825b3430af582e48f7772e93b",
+    "wit_inputs.json": "026b212fbacc53a22171ce7299090d7507e9fc17fd1f97a694f1e17866296a9b",
+    "weather_inputs.json": "622b13965ab606431c28f5e17bfef7fcc2583fd539c406cddbbe123fe0b5b005",
+    "models.json": "f3fd2b3b5f3b9da16041ea91ec7c42462eae8cad88c6fd999acae82aa6647ab0"
+  },
+  "batch": 16,
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "samples": 25,
+  "context": 168,
+  "horizon": 24,
+  "seconds": 8.67275509191677,
+  "calls": 12,
+  "peak_mib": 583.451171875,
+  "prediction_sha256": "96ecc8d7f97c2ca5f733ccff23a2fe12b2fdccd8f1fce3a6598a1ac4fb749bda"
+}

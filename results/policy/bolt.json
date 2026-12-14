@@ -1,0 +1,17 @@
+{
+  "family": "bolt",
+  "model": "amazon__chronos-bolt-base",
+  "manifest": "6022d652a0ff10fabdd3a0805cd691e76b3b3a5d8de8df471a9e712ebfc8d112",
+  "seed": 17,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.15.0+cu132",
+  "transformers": "5.26.0",
+  "batch": 1,
+  "count": 2048,
+  "seconds": 70.28574442886747,
+  "peak_mib": 400.201171875,
+  "parameters": 205292928,
+  "calls": 2048,
+  "tokens": 0,
+  "hash": "d3f71f57c83a5b00ed69c26f409669fcabf0769807b9f7004146eb9f46286aa8"
+}

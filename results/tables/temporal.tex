@@ -1,0 +1,15 @@
+\begin{table*}[!t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrrrrr@{}}
+\toprule
+Domain & Sample & \(n\) & \(g\) & Control MSE & Revised MSE & \(\Delta\) & 95\% interval & MAE (C) & MAE (R) \\
+\midrule
+\multicolumn{10}{@{}l}{\textbf{A. WIT.} The control is the numerical forecast. June 2025+ restricts the last history date.} \\
+\tablerows{tables/timing_rows}
+\bottomrule
+\end{tabular*}
+\caption{Timing checks with a frozen Qwen2.5-7B-Instruct reader. We compare the revised forecast (R) with a control (C) on \(n\) windows in \(g\) overlap groups. MSE shows the mean and sample standard deviation over three numerical seeds. MAE shows the mean. Negative \(\Delta\) favors revision (R minus C in MSE). The prior bulletin comes from nine days earlier, so we omit the first date for that comparison.}
+\label{tab:timing}
+\end{table*}

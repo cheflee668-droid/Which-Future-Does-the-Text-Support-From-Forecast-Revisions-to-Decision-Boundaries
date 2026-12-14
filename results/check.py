@@ -13,6 +13,7 @@ def extract(name):
     """Read numeric cells from each typeset row, excluding model labels."""
     out = []
     for line in (root / "tables" / (name + ".tex")).read_text(encoding="utf8").splitlines():
+        line = re.sub(r"\\readerid\{([^{}]+)\}", r"\1", line)
         if " & " not in line or line.startswith(("Selector", "\\")):
             continue
         cells = line.split(" & ")
@@ -106,6 +107,15 @@ def run_statistics():
     ]
     methods = [row for row in read_table("operative_wit") if len(row) == 7 and row[0] != "Method"]
     assert len(methods) == len(keys)
+    header = next(row for row in read_table("operative_wit") if row[0] == "Method")
+    assert header[1:] == [r"\makebox[51pt]{\textbf{MSE}}", r"\makebox[51pt]{\textbf{MAE}}"] * 2 + [
+        r"\makebox[51pt]{\textbf{MSE}}",
+        r"\makebox[51pt]{\textbf{MAE}} \\",
+    ]
+    assert "DoubleCast" in methods[8][0] and "Qwen3.5-9B" in methods[11][0]
+    assert all(
+        np.all(z["runs-" + k][:, ::2] + 1.0e-10 >= z["runs-" + k][:, 1::2] ** 2) for k in keys
+    )
     all_means = []
     for cells, k in zip(methods, keys):
         x = z["runs-" + k]
@@ -354,30 +364,100 @@ def overview():
         coords = [float(v) for v in re.findall(r",([\d.]+)\)", value(label))]
         check(92 - (curve - 1.6) * 32, coords, 0.0005)
     r = align(z["atlas-logits"])
-    u = 1 / (1 + np.exp(-(r[0] - r[1] + z["atlas-corrections"])))
+    u = 1 / (1 + np.exp(r[1] - r[0]))
     L = z["atlas-cost"]
     hi, lo = L.argmin(1)
     gap = L[:, hi] - L[:, lo]
     tau = gap[1] / (gap[1] - gap[0])
-    assert 0.5 < u[0] < u[1] < tau < u[2] < 1.0
-    assert [int((x * L[0] + (1 - x) * L[1]).argmin()) for x in u] == [lo, lo, hi]
-    check([*u, tau], [0.6654, 0.8386, 0.8745, 0.8545], 0.00005)
-    check(-gap[0], 1.606, 0.0005)
+    assert 0.5 < u < tau < 1
+    assert np.argmin(u * L[0] + (1 - u) * L[1]) == lo
+    # An affine competitor cannot undercut the winners in either interval
+    # if it loses at 0, the intersection and 1.
+    c = tau * L[0] + (1 - tau) * L[1]
+    np.testing.assert_allclose(c[[hi, lo]], c.min(), atol=1e-10)
+    check([u, 1 - u, tau], [float(value(n)) for n in ("ReaderU", "OtherU", "SwitchU")], 5e-9)
+    check(
+        [u, 1 - u, tau],
+        [float(value(n)) for n in ("ReaderLabel", "OtherLabel", "SwitchLabel")],
+        5e-5,
+    )
+    check(-gap[0], float(value("GapLabel")), 0.0005)
+    assert value("LowOrder") == format(int(z["grid"][lo]), ",")
+    assert value("HighOrder") == format(int(z["grid"][hi]), ",")
+    print("PASS Figure 2. Frozen weight", u, "threshold", tau, "gap", -gap[0])
 
-    def scale_x(x):
-        return 253 + 180 * (x - 0.425) / 0.575
 
-    for label, v in [
-        ("TieX", 0.5),
-        ("CrossX", tau),
-        ("InsetLeft", tau - 0.06),
-        ("InsetRight", tau + 0.06),
+def switch_audit():
+    """Check the order counts, excess identity and surrogate inequality for the two heads."""
+    rows = [
+        line.split(" & ")
+        for line in (root / "tables/operative_objective.tex")
+        .read_text(encoding="utf8")
+        .splitlines()
+        if " & Excess & " in line or " & Regret & " in line
+    ]
+    assert len(rows) == 8
+    checked = 0
+    for panel, size, n_eligible, correct, changed in [
+        ("test", "2B", 128, 97, 2),
+        ("test", "9B", 128, 119, 1),
+        ("dispatch", "2B", 46, 38, 1),
+        ("dispatch", "9B", 46, 39, 0),
     ]:
-        check(scale_x(v), float(value(label)), 0.000005)
-    for label, v in [("CeX", u[1]), ("FitX", u[2])]:
-        check(scale_x(tau) + 68 * (v - tau) / 0.06, float(value(label)), 0.000005)
-    check(-26 * gap[0] / (0.425 * gap[0] + 0.575 * gap[1]), float(value("EndHalfGap")), 0.000005)
-    print("PASS Figure 2. Scores, both curves, Atlas threshold", tau, "and cost gap", -gap[0])
+        prefix = panel + "-bolt"
+        L, truth, eligible, score = study(prefix)
+        eligible = np.repeat(eligible, 2)
+        assert eligible.sum() == n_eligible
+        weights = [z[prefix + "-" + size + "-480-" + t] for t in ("ce", "boundary")]
+        ce, sw = map(score, weights)
+        different = ce["q"] != sw["q"]
+        assert different.sum() == changed and not (different & ~eligible).any()
+        assert (eligible & (ce["excess"] < 1.0e-8)).sum() == correct
+        assert different.reshape(-1, 2).any(1).sum() == changed
+        if panel == "test" and size == "2B":
+            assert np.all((weights[0][different] > 0.5) == (weights[1][different] > 0.5))
+            assert np.all(sw["excess"][different] < 1.0e-8)
+        if panel == "test" and size == "9B":
+            assert np.all(ce["excess"][different] < 1.0e-8)
+            check((sw["excess"] - ce["excess"]).sum(), 4.140, 0.0005)
+            check(2 * (sw["loss"] - ce["loss"]).sum(), -14.318, 0.0005)
+        for metric in ("excess", "loss"):
+            row = rows.pop(0)
+            if metric == "excess":
+                assert row[3] == str(changed) + "/" + str(n_eligible)
+            delta = sw[metric] - ce[metric]
+            check(delta.mean(), float(row[4].strip("$")), 0.0005)
+            # With at most two nonzero pair differences the smallest exact
+            # two-sided sign-flip p is 1/2. Holm across four tests yields 1.
+            assert row[6] == "$1.000$"
+        for i, (a, b) in enumerate(L):
+            idx, jdx = np.triu_indices(len(a), 1)
+            slope = a - b
+            denom = slope[idx] - slope[jdx]
+            points = np.divide(
+                b[jdx] - b[idx], denom, out=np.zeros_like(denom), where=np.abs(denom) > 1e-12
+            )
+            pts = np.unique(np.r_[0.0, points[(points > 0) & (points < 1)], 1.0])
+            win = (b + np.mean([pts[:-1], pts[1:]], axis=0)[:, None] * slope).argmin(1)
+            jumps = np.flatnonzero(np.diff(win))
+            thresholds = pts[jumps + 1]
+            auth = L[i, truth[i]]
+            gaps = np.abs(auth[win[jumps + 1]] - auth[win[jumps]])
+            for j, head in enumerate((ce, sw)):
+                u = weights[j][i]
+                assert 0 < u < 1 and not np.any(np.isclose(u, thresholds, rtol=0, atol=1e-12))
+                y = 1 - 2 * int(truth[i])
+                margin = y * (np.log(u / (1 - u)) - np.log(thresholds / (1 - thresholds)))
+                excess = head["excess"][i]
+                assert abs(excess - gaps[margin < 0].sum()) < 1e-7
+                assert excess * np.log(2) <= gaps @ np.logaddexp(0.0, -margin) + 1e-7
+                checked += 1
+    assert checked == 3584
+    print(
+        "PASS Table 14 changed orders, eight classification contrasts and",
+        checked,
+        "pointwise surrogate checks.",
+    )
 
 
 if __name__ == "__main__":
@@ -407,3 +487,11 @@ if __name__ == "__main__":
     wit()
     inventory()
     overview()
+    switch_audit()
+    import subprocess
+    import sys
+
+    subprocess.run([sys.executable, str(root / "temporal/table.py")], check=True)
+    subprocess.run([sys.executable, str(root / "temporal/dates_table.py")], check=True)
+    subprocess.run([sys.executable, str(root / "policy/tables.py")], check=True)
+    subprocess.run([sys.executable, str(root / "policy/eligibility.py")], check=True)

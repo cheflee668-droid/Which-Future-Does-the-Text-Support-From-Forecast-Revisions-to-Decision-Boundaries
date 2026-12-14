@@ -1,0 +1,18 @@
+{
+  "family": "9B",
+  "model": "Qwen__Qwen3.5-9B",
+  "manifest": "6022d652a0ff10fabdd3a0805cd691e76b3b3a5d8de8df471a9e712ebfc8d112",
+  "seed": 17,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.15.0+cu132",
+  "transformers": "5.26.0",
+  "batch": 4,
+  "count": 8192,
+  "prompt_digest": "d332ca95e0cc41f5ed35de006dfacb3079e5e427bec6f0e49c5a29ce0ce62910",
+  "seconds": 354.3356778030284,
+  "peak_mib": 17165.92041015625,
+  "parameters": 9409813744,
+  "calls": 2048,
+  "tokens": 1184860,
+  "hash": "a4962f8bbb1a7feed3893663d1b2501acc03d3244e4f4645308466538770aff6"
+}

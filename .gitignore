@@ -47,3 +47,13 @@ WhatIfTSF/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Tracked outputs for the two SWiFT follow-ups. Keep generated inference inputs local.
+*.npy
+!results/policy/histories.npy
+!results/policy/*.npz
+!results/temporal/*.npz
+
+results/policy/texts.json
+results/temporal/raw/
+results/temporal/*_inputs.json

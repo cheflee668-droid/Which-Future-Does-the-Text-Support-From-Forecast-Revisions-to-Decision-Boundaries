@@ -83,3 +83,18 @@ python scripts/export_orders.py --paths-file reports/paths/test.npz --output rep
 ~~~
 
 Generate the train, dev and Dispatch files in the same way before passing `--paths-dir reports/paths` to `refit`. Rewrites reuse `test.npz`. New runs can combine fresh reader outputs and numerical predictions. Supplying new inputs disables equality checks against the published predictions while retaining ID and shape checks. The bundled offline files are read-only inputs to these commands.
+
+## SWiFT follow-up experiments
+
+Run the following commands from the repository root. Use one BLAS thread for numerical fits. Python assertions must be enabled.
+
+~~~bash
+python results/policy/score.py
+python results/policy/tables.py
+python results/temporal/dates_table.py
+python results/temporal/table.py
+python -m pip install -e ".[policy]"
+python results/policy/orders.py
+~~~
+
+[Policy documentation](../results/policy/README.md) covers the development split, sealed synthetic pairs and GPU replay. [Temporal documentation](../results/temporal/README.md) covers public checkpoint hashes, report timestamps and the optional independent check against the original WIT benchmark. The reader and the decision policy are distinct. Keep the reader, scenario generator and event probability rule explicit in comparisons.

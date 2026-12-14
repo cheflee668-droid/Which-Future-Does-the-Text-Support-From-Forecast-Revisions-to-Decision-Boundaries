@@ -41,7 +41,7 @@ def rows(z):
     info = z["time-per-window"]
     assert info.shape == (4, 3, 3)
     for (method, y, color), runs in zip(
-        [("Direct", 82, "ink"), ("Ours", 66, "sea"), ("Direct", 29, "ink"), ("Ours", 13, "sea")],
+        [("Direct", 82, "ink"), ("SWiFT", 66, "sea"), ("Direct", 29, "ink"), ("SWiFT", 13, "sea")],
         info[[1, 0, 3, 2]],
     ):
         t = runs[:, 0]

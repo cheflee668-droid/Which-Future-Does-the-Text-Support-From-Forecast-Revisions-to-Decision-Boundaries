@@ -1,4 +1,4 @@
-# DecisionJev
+# SWiFT · Scenario Weighting in Forecasting with Text
 
 **Which Future Does the Text Support? From Forecast Revisions to Decision Boundaries**
 
@@ -6,11 +6,13 @@
 
 A manager approves one of two demand plans. The plans differ by **156.7 units** in expected demand, yet both lead to an order of **1,600 units**. When does understanding the text change the forecast, and when does that change a decision?
 
-DecisionJev studies this question with two experiments. On What If TSF (WIT), a reader scores five possible effects of an event. Its score revises a numerical forecast. In a controlled inventory experiment, the reader weighs two plans and the store chooses the order with the lowest expected cost. Changing a plan weight matters for the order only when it crosses a decision boundary.
+SWiFT links each interpretation of a report to a candidate forecast. A frozen language model scores the interpretations and the scores determine the forecast weights. We write **SWiFT (Qwen3.5-9B)** to identify the reader. The Python package and command remain `decisionjev`.
+
+We study this question in two settings. On What If TSF (WIT), a reader scores five possible effects of an event. Its score revises a numerical forecast. In a controlled inventory experiment, the reader weighs two plans and the store chooses the order with the lowest expected cost. Changing a plan weight matters for the order only when it crosses a decision boundary.
 
 ## Run the first pair
 
-Use Python 3.11 or 3.12 from the repository root. A virtual environment is recommended. The CPU workflow needs only NumPy after installation.
+Use Python 3.11 or 3.12 from the repository root. A virtual environment is recommended. Replaying the recorded outputs needs only NumPy. Refitting the new order policies also requires SciPy.
 
 ~~~bash
 python -m pip install -e .
@@ -32,7 +34,7 @@ python results/check.py
 
 | Command | What it does |
 | --- | --- |
-| `verify` | Checks the 18 archived inputs and reference files against SHA-256 hashes. |
+| `verify` | Checks the 51 archived inputs, receipts and reference files against SHA-256 hashes. |
 | `replay` | Recomputes WIT MSE and exchange effects, inventory costs, choices, regret and ablations from recorded model outputs. Offline WIT MAE is explicitly marked as archived. |
 | `regenerate` | Rebuilds five synthetic panels and compares the histories, notices, labels and available outcomes to the archive. |
 | `refit` | Refits classification and decision-boundary heads from frozen Qwen3.5 features. Selects regularization on validation pairs. |
@@ -40,6 +42,25 @@ python results/check.py
 | `results/check.py` | Checks reported values, paired comparisons and figure inputs against the included paper excerpts. |
 
 Omit `--output` on the module commands to print JSON. File writers require a new filename. Use `python -m decisionjev --root /path/to/checkout replay` from another directory.
+
+### Order supervision and timing checks
+
+~~~bash
+python results/policy/score.py
+python results/temporal/dates_table.py
+python results/temporal/table.py
+~~~
+
+[Order supervision](results/policy/) uses 480 training pairs and 96 validation pairs. The independent evaluation contains 2,048 new synthetic pairs. To refit both order policies, install `python -m pip install -e ".[policy]"` and run `python results/policy/orders.py`. This experiment uses realized demand during training. The older `refit` command fits readouts using plan labels.
+
+| Mean regret on new pairs ↓ | Half probability | Full probability | Uniform training | Cost-weighted training |
+| --- | ---: | ---: | ---: | ---: |
+| SWiFT (Qwen3.5-2B) | 5.309 | 3.431 | 3.532 | 3.659 |
+| SWiFT (Qwen3.5-9B) | 5.006 | 2.980 | 3.113 | 3.381 |
+
+Both learned policies use full event probabilities. The fixed full-probability policy achieves the lowest regret on the new pairs for both readers. [Paired comparisons](results/policy/results.json) cover six prespecified contrasts.
+
+[Timing checks](results/temporal/) cover all 40 error estimates in Table 29, an earlier Qwen2.5-7B-Instruct reader and 60 weather forecasts with bulletins issued before prediction. WIT report publication dates remain unknown. The dagger in Table 29 marks comparisons that include events before the reader's release.
 
 ### Reference values
 
@@ -68,7 +89,7 @@ python -m pip install -e ".[test]"
 python -m pytest -q
 ~~~
 
-This repository contains the two main experiments and numerical checks for selected paper tables and figures. Other baseline runs, auxiliary benchmarks and hardware timings are represented only where archived measurements are needed for the checks. The repository excludes model weights, raw WIT reports, third-party benchmark code and the private experiment workspace.
+This repository contains the main experiments, the order supervision and timing studies, and numerical checks for selected tables and figures. Other baseline runs, auxiliary benchmarks and hardware timings are represented only where archived measurements are needed for the checks. The repository excludes model weights, raw WIT reports, third-party benchmark code and the private experiment workspace.
 
 ## License
 

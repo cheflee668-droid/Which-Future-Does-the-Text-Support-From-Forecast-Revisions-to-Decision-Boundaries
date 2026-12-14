@@ -1,14 +1,14 @@
-# DecisionJev 中文快速开始
+# SWiFT 中文快速开始
 
 [English](README.md) · [完整复现说明](docs/REPRODUCIBILITY.md) · [数据字典](data/README.md) · [论文数值核查](results/README.md)
 
 两条通知分别批准不同的需求方案。预期总需求相差 156.7 件，两次最优订货量却都是 1,600 件。这个例子说明，读懂通知、改变预测和改变订货决策是三个可以分别检验的问题。
 
-本仓库对应论文 *Which Future Does the Text Support? From Forecast Revisions to Decision Boundaries*。核心实现位于 [src/decisionjev](src/decisionjev/)，复现实验使用 [scripts](scripts/) 和 [results](results/) 下的入口。
+本仓库对应论文 *Which Future Does the Text Support? From Forecast Revisions to Decision Boundaries*。方法名 SWiFT 的全称是 Scenario Weighting in Forecasting with Text。SWiFT (Qwen3.5-9B) 表示采用 Qwen3.5-9B 作为冻结读者。Python 包名和命令保留 decisionjev。核心实现位于 [src/decisionjev](src/decisionjev/)，复现实验使用 [scripts](scripts/) 和 [results](results/) 下的入口。
 
 ## 在本地运行
 
-建议使用 Python 3.11 或 3.12。在仓库根目录打开终端，使用独立的 Python 环境执行以下命令。CPU 复现只依赖 NumPy，安装后无需联网、模型权重或 API 密钥。
+建议使用 Python 3.11 或 3.12。在仓库根目录打开终端，使用独立的 Python 环境执行以下命令。离线复算只依赖 NumPy，重新拟合新增的订货策略还需要 SciPy，安装后无需联网、模型权重或 API 密钥。
 
 ~~~bash
 python -m pip install -e ".[test]"
@@ -17,7 +17,7 @@ python examples/first_pair.py
 python -m pytest -q
 ~~~
 
-`verify` 检查 18 份归档文件。示例会打印两条原始通知、Qwen3.5-9B 选中的方案，以及两次建议订货量。
+`verify` 检查 51 份归档文件。示例会打印两条原始通知、Qwen3.5-9B 选中的方案，以及两次建议订货量。
 
 ## 复现实验
 
@@ -39,10 +39,34 @@ python results/check.py
 
 `--model 2B` 和 `--model 9B` 分别表示 Qwen3.5-2B 和 Qwen3.5-9B。模块命令省略 `--output` 会直接打印 JSON。脚本不会覆盖已有文件，重复运行时请指定新的输出文件名。
 
+## 订货策略和时间评估
+
+~~~bash
+python results/policy/score.py
+python results/temporal/dates_table.py
+python results/temporal/table.py
+~~~
+
+[订货策略](results/policy/)使用 480 对通知训练、96 对通知选择参数，另用 2,048 对新生成的通知测试。要从实际需求重新拟合策略，可执行以下命令。原有 refit 命令继续使用方案标签训练分类头。
+
+~~~bash
+python -m pip install -e ".[policy]"
+python results/policy/orders.py
+~~~
+
+| 新通知上的平均遗憾，越低越好 | 概率减半 | 完整概率 | 均匀加权训练 | 成本加权训练 |
+| --- | ---: | ---: | ---: | ---: |
+| SWiFT (Qwen3.5-2B) | 5.309 | 3.431 | 3.532 | 3.659 |
+| SWiFT (Qwen3.5-9B) | 5.006 | 2.980 | 3.113 | 3.381 |
+
+两种学习策略都使用完整事件概率。新测试中，直接按完整概率决策的平均遗憾最低。[配对检验](results/policy/results.json)包含六组预先指定的比较。
+
+[时间评估](results/temporal/)涵盖表 29 的 40 个误差值、Qwen2.5-7B-Instruct 对照和 60 个预报前已发布公告的天气窗口。WIT 报告的原始发布时间仍无法核实。表中带剑号的结果包含读者模型发布前的事件，仅供回溯比较。
+
 ## 如何理解结果
 
 库存测试集的 320 对通知里，Qwen3.5-9B 在 292 对中把两条通知都判对了，但只有 49 对改变了订货量。即使直接在两个方案之间切换，也只有 64 对能改变最优订单。用 `reports/orders.csv` 可以逐对检查这种差异。
 
 离线模式用已保存的模型输出和逐窗口统计量重算 WIT 的 MSE，MAE 明确标为 `archived_mae`。要从真实观测值重算两项误差并运行官方指标，请按[复现指南](docs/REPRODUCIBILITY.md)获取固定版本的 WhatIfTSF。指南也给出了用本地 GPU 权重重新提取分数、特征和预测路径的命令。
 
-仓库包含两套主要实验、选定论文表格和图的核查代码。其他对照方法和硬件计时使用归档统计量。完整模型权重、原始 WIT 文本、服务器配置和历史开发目录均未打包。
+仓库包含主要实验、订货策略和时间评估，以及论文表格和图的核查代码。其他对照方法和硬件计时使用归档统计量。完整模型权重、原始 WIT 文本、服务器配置和历史开发目录均未打包。

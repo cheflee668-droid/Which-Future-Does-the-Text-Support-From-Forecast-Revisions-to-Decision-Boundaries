@@ -1,0 +1,23 @@
+\begin{table*}[!t]
+\centering\footnotesize
+\setlength{\tabcolsep}{1.7pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lllrrrrrrr@{}}
+\toprule
+ &  &  & \multicolumn{4}{c}{Classification} & \multicolumn{3}{c}{Classification + temperature} \\
+\cmidrule(lr){4-7}\cmidrule(lr){8-10}
+Panel & Reader & Metric & Changed & $\Delta$ & 95\% interval & $p$ & $\Delta$ & 95\% interval & $p$ \\
+\midrule
+Inventory & \readerid{Qwen3.5-2B} & Excess & 2/128 & $-0.005$ & $[-0.013,+0.000]$ & $1.000$ & $+0.018$ & $[+0.000,+0.041]$ & $0.500$ \\
+ &  & Regret &  & $+0.011$ & $[-0.006,+0.038]$ & $1.000$ & $+0.021$ & $[-0.082,+0.132]$ & $1.000$ \\
+ & \readerid{Qwen3.5-9B} & Excess & 1/128 & $+0.006$ & $[+0.000,+0.019]$ & $1.000$ & $+0.006$ & $[+0.000,+0.019]$ & $1.000$ \\
+ &  & Regret &  & $-0.022$ & $[-0.067,+0.000]$ & $1.000$ & $-0.022$ & $[-0.067,+0.000]$ & $1.000$ \\
+\midrule
+Dispatch & \readerid{Qwen3.5-2B} & Excess & 1/46 & $-0.010$ & $[-0.029,+0.000]$ & $1.000$ & $0.000$ & $[+0.000,+0.000]$ & $1.000$ \\
+ &  & Regret &  & $-0.265$ & $[-0.794,+0.000]$ & $1.000$ & $0.000$ & $[+0.000,+0.000]$ & $1.000$ \\
+ & \readerid{Qwen3.5-9B} & Excess & 0/46 & $0.000$ & $[+0.000,+0.000]$ & $1.000$ & $0.000$ & $[+0.000,+0.000]$ & $1.000$ \\
+ &  & Regret &  & $0.000$ & $[+0.000,+0.000]$ & $1.000$ & $0.000$ & $[+0.000,+0.000]$ & $1.000$ \\
+\bottomrule
+\end{tabular*}
+\caption{\textbf{Adding switch supervision.} Differences subtract each control from the augmented classifier on Chronos-Bolt. Changed counts orders differing from classification among eligible notices. Costs use all notices. Holm correction covers both readers and panels per metric and comparator.}
+\label{tab:objective}
+\end{table*}

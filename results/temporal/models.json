@@ -1,0 +1,32 @@
+{
+  "Qwen/Qwen2.5-7B-Instruct": {
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "public": "2025-01-12T02:10:10.000Z",
+    "files": {
+      "config.json": "0178295f88afc3c7f279ed284f961f8c1be00654",
+      "generation_config.json": "0eb3c536657dcd12626e09eca4b6198c0cbcde1e",
+      "merges.txt": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+      "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+      "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+      "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+      "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+      "model.safetensors.index.json": "14d037fdda5a1311dcc0275003a7a370d84114e6",
+      "tokenizer.json": "443909a61d429dff23010e5bddd28ff530edda00",
+      "tokenizer_config.json": "07bfe0640cb5a0037f9322287fbfc682806cf672",
+      "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+    }
+  },
+  "thuml/sundial-base-128m": {
+    "revision": "980c6c0b891b4182d32e97f7860bf4829ac50da1",
+    "public": "2025-05-15T08:52:27.000Z",
+    "files": {
+      "config.json": "c6f1e70083152ac6b07c328b6a45f2d9bbede536",
+      "configuration_sundial.py": "c34c8acc7905b49408054b58f377e171a3ef2bec",
+      "flow_loss.py": "ee076799b51862f2e3df77969ef330c470eda73a",
+      "generation_config.json": "b62b5fe29d4c8e667f2ef9a733903e0beba2bc86",
+      "model.safetensors": "414435b508391f92afadd2aaeec418c806776aeccbce12e638d73a139ca5ca78",
+      "modeling_sundial.py": "ab3efc1f524831ff64413d80d2cdf3c674b98953",
+      "ts_generation_mixin.py": "89bf56274416bdd410d0aa76bc2b24a1ffa68a03"
+    }
+  }
+}

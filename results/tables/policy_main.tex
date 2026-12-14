@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lllrrrrrr@{}}
+\toprule
+\textbf{A. Fixed policy} & Paths & Eligible & No text & Equal & Gold & \readerid{Qwen3.5-2B} & \readerid{Qwen3.5-9B} & 9B minus Equal \\
+\midrule
+\tablerows{tables/orders}
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\textbf{B. Order supervision} & \multicolumn{4}{c}{\readerid{Qwen3.5-2B}} & \multicolumn{4}{c}{\readerid{Qwen3.5-9B}}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Panel & Half & Full & Unit & Cost & Half & Full & Unit & Cost \\
+\midrule
+\tablerows{tables/order_policy}
+\bottomrule
+\end{tabular*}
+\caption{\textbf{Mean realized regret} (lower is better). \textbf{A.} Under Half, the policy ignores the plans (No text), mixes them equally (Equal), knows the ruling (Gold) or uses a frozen reader. \textbf{B.} All policies share SWiFT scores and Chronos-Bolt paths. Half and Full use half and all of the stated probability. Unit and Cost use full probabilities and learn from realized demand with uniform and cost weights. Bold marks the lowest regret per reader in each row. Table~\ref{tab:pairedinv} gives paired tests.}
+\label{tab:matched}
+\end{table*}

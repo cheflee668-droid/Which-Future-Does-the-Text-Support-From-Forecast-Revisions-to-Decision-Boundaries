@@ -1,0 +1,15 @@
+\begin{table*}[!t]
+\centering\footnotesize
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrrrrrrrrr@{}}
+\toprule
+ & & & & \multicolumn{2}{c}{Sundial} & \multicolumn{2}{c}{+ Mistral} & \multicolumn{2}{c}{+ \readerid{Qwen2.5-7B}} & \multicolumn{2}{c}{+ \readerid{Qwen3.5-2B}} & \multicolumn{2}{c}{+ \readerid{Qwen3.5-9B}} \\
+\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12}\cmidrule(lr){13-14}
+From & Domain & $n$ & $g$ & MSE & MAE & MSE & MAE & MSE & MAE & MSE & MAE & MSE & MAE \\
+\midrule
+\tablerows{tables/dates_rows}
+\bottomrule
+\end{tabular*}
+\caption{WIT errors on \(n\) windows in \(g\) overlap groups. The last history date is on or after the first day of the indicated month. All readers use the same numerical draws. \(^{\dagger}\)The reader was released after the cutoff, so this comparison includes earlier events and cannot test for temporal contamination. The April subset is nested within the June subset.}
+\label{tab:witdates}
+\end{table*}

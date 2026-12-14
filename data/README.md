@@ -40,3 +40,7 @@ The inventory benchmark is synthetic. Its [generators](../src/decisionjev/data/)
 ## Third-party resources
 
 The language readers are [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B), [Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) and [Mistral-7B-Instruct-v0.3](https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3). The numerical models are [Sundial](https://huggingface.co/thuml/sundial-base-128m) and [Chronos-Bolt](https://huggingface.co/amazon/chronos-bolt-base). The code license applies to this project's code. Obtain each external resource separately under its applicable terms. See [models.json](models.json) for the three readers' and Sundial's recorded revisions and weight hashes. The Bolt path files are checksummed directly.
+
+## Follow-up archives
+
+The SHA-256 manifest also covers the numerical arrays and JSON records under [results/policy](../results/policy/) and [results/temporal](../results/temporal/). The first contains synthetic histories, training and validation arrays, evaluation outcomes, recorded model predictions and order decisions. The second contains WIT keys and errors, weather forecasts, station temperatures, dates, issuance times and source receipts. Raw WIT reports and benchmark series are excluded. See the [timing data guide](../results/temporal/README.md) for the Iowa Environmental Mesonet records and source links.

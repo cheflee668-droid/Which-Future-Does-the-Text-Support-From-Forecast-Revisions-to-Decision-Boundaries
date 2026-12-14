@@ -16,7 +16,11 @@ def test_manifest_and_cli_refuse_overwrite(tmp_path):
     output = tmp_path / "check.json"
     args = ["--root", str(ROOT), "verify", "--output", str(output)]
     main(args)
-    assert json.loads(output.read_text())["checked"] == 18
+    manifest = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf8"))
+    assert json.loads(output.read_text())["checked"] == len(manifest["files"])
+    assert {"results/policy/predictions.npz", "results/temporal/dates_all.npz"} <= set(
+        manifest["files"]
+    )
     with pytest.raises(SystemExit):
         main(args)
 

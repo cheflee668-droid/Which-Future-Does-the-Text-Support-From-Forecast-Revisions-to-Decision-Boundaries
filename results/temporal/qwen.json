@@ -1,0 +1,41 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "torch": "2.15.0+cu132",
+  "transformers": "5.26.0",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "parameters": 7615616512,
+  "files": {
+    "infer.py": "888f635b429c42d2df9ba9a2289a4f56b45a86344ce363868f17be65461bdcaa",
+    "protocol.md": "ba233eb6c95f00577e1906cc9d551e7c97c5882825b3430af582e48f7772e93b",
+    "wit_inputs.json": "026b212fbacc53a22171ce7299090d7507e9fc17fd1f97a694f1e17866296a9b",
+    "weather_inputs.json": "622b13965ab606431c28f5e17bfef7fcc2583fd539c406cddbbe123fe0b5b005",
+    "models.json": "f3fd2b3b5f3b9da16041ea91ec7c42462eae8cad88c6fd999acae82aa6647ab0"
+  },
+  "batch": 8,
+  "prompt_hash": "3d5f6e6cc91a7f6f86921c292d21a5befef4c831330c79a844ece1ec4af56c82",
+  "letters": [
+    [
+      32
+    ],
+    [
+      33
+    ],
+    [
+      34
+    ],
+    [
+      35
+    ],
+    [
+      36
+    ]
+  ],
+  "seed": 17,
+  "tokens": 838120,
+  "prompts": 2290,
+  "seconds": 196.25026406499092,
+  "calls": 287,
+  "peak_mib": 15166.5673828125,
+  "prediction_sha256": "3ec07c4b3afed104fdfd7af10f5d71c9e287a07bd980ea8c42096cb8662be4ec"
+}

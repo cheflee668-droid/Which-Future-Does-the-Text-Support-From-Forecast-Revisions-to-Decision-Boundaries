@@ -1,5 +1,15 @@
 * text=auto eol=lf
 *.npz binary
+*.npy binary
 *.png binary
 *.jpg binary
 *.pdf binary
+
+# Preserve original bytes for the archived experiment hashes.
+results/policy/orders.py -text whitespace=cr-at-eol,-blank-at-eof
+results/policy/panel.py -text whitespace=cr-at-eol,-blank-at-eof
+results/policy/predict.py -text whitespace=cr-at-eol,-blank-at-eof
+results/policy/protocol.md -text whitespace=cr-at-eol,-blank-at-eof
+results/temporal/infer.py -text whitespace=cr-at-eol,-blank-at-eof
+results/temporal/protocol.md -text whitespace=cr-at-eol,-blank-at-eof
+results/temporal/models.json -text whitespace=cr-at-eol,-blank-at-eof

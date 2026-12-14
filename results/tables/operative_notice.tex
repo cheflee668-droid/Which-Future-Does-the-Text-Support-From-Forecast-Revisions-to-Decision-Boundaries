@@ -12,17 +12,17 @@ DoubleCast & $49.7$ & $53.4$ & $0.967$ & $23.7$ & $4.140$ & $8.54$ \\
 Prompted selector & $84.8$ & $84.8$ & $0.303$ & $70.3$ & $2.450$ & $4.44$ \\
 Supervised selector & $92.0$ & $92.0$ & $0.163$ & $92.7$ & $2.382$ & $\mathbf{4.00}$ \\
 \midrule
-Qwen3.5-2B, frozen & $89.2$ & $98.1$ & $0.481$ & $91.2$ & $2.557$ & $4.48$ \\
-Qwen3.5-2B, classification & $89.7$ & $98.1$ & $0.354$ & $93.3$ & $2.488$ & $4.31$ \\
-Qwen3.5-2B, boundary loss & $89.5$ & $98.1$ & $0.334$ & $93.4$ & $2.478$ & $4.32$ \\
+\readerid{Qwen3.5-2B}, frozen & $89.2$ & $98.1$ & $0.481$ & $91.2$ & $2.557$ & $4.48$ \\
+\readerid{Qwen3.5-2B}, classification & $89.7$ & $98.1$ & $0.354$ & $93.3$ & $2.488$ & $4.31$ \\
+\readerid{Qwen3.5-2B}, with switches & $89.5$ & $98.1$ & $0.334$ & $93.4$ & $2.478$ & $4.32$ \\
 \midrule
-Qwen3.5-9B, frozen & $95.4$ & $98.4$ & $0.262$ & $93.5$ & $2.418$ & $4.24$ \\
-Qwen3.5-9B, classification & $\mathbf{96.7}$ & $98.8$ & $0.120$ & $\mathbf{98.4}$ & $\mathbf{2.324}$ & $4.11$ \\
-Qwen3.5-9B, boundary loss & $96.2$ & $\mathbf{99.1}$ & $\mathbf{0.119}$ & $98.1$ & $\mathbf{2.324}$ & $4.08$ \\
+\readerid{Qwen3.5-9B}, frozen & $95.4$ & $98.4$ & $0.262$ & $93.5$ & $2.418$ & $4.24$ \\
+\readerid{Qwen3.5-9B}, classification & $\mathbf{96.7}$ & $98.8$ & $0.120$ & $\mathbf{98.4}$ & $\mathbf{2.324}$ & $4.11$ \\
+\readerid{Qwen3.5-9B}, with switches & $96.2$ & $\mathbf{99.1}$ & $\mathbf{0.119}$ & $98.1$ & $\mathbf{2.324}$ & $4.08$ \\
 \midrule
 Gold plan & $100.0$ & $100.0$ & $0.031$ & $100.0$ & $2.262$ & $3.95$ \\
 \bottomrule
 \end{tabular*}
-\caption{Inventory forecasts on 320 pairs. The first block uses raw inputs. All other methods use the same parsed plans. The two trained heads for each size have equal parameter counts. Record accuracy, direction agreement and timing IoU are percentages. The supervised selector is averaged over three training seeds. The gold plan is excluded from ranking.}
+\caption{Inventory forecasts on 320 pairs. The first block uses raw inputs. All other methods use the same parsed plans. The last row per reader adds switch supervision at fixed capacity. Record accuracy, direction agreement and timing IoU are percentages. The supervised selector is averaged over three training seeds. The gold plan is excluded from ranking.}
 \label{tab:notice}
 \end{table*}
