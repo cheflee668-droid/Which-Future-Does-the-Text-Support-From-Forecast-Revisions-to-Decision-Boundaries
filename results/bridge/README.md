@@ -50,3 +50,15 @@ DSM inputs and WIT texts are produced by ../temporal/prepare.py. Copy weather_in
     python selector.py /path/to/project /path/to/adapter-archive /path/to/Qwen3.5-2B-Base
 
 The last command requires the training project's scripts on PYTHONPATH, the archived notice manifests, and the original adapter files under checkpoints/sft-{17,29,43} with matching provenance in results/fresh. The weights are not redistributed. The CPU replay uses their recorded predictions. Hardware and library differences may change exact scores.
+
+## Testing interpretation with two time-stamped forecasts
+
+The protocol in [language.md](language.md) was fixed after the main three-site comparisons. Run these commands from the parent directory with NumPy and Python assertions enabled.
+
+    python bridge/language_score.py
+    python bridge/contrast.py
+    python bridge/language_table.py
+
+To verify the two actual transmissions for each of 112 cases against the original IEM files, run `python bridge/issues.py /path/to/raw`. The directory contains the date-named text products in [the source receipts](../temporal/source_receipts.json). Every raw input is checked by SHA-256. No observation data are needed to reconstruct these questions. From inside bridge, `python language_infer.py` checks 3,360 prompts on CPU. For a new GPU run copy only the files listed under files in language.json to an empty directory and run `python language_infer.py --model /path/to/Qwen2.5-7B-Instruct` in that directory. The checkpoint hashes are verified locally.
+
+The score script checks time order and the frozen predictions, reproduces the original three-site controls and compares the three new prompt conditions. The date-level comparisons include the two forecasts in both orders, missing phrases and the redaction control. The coverage rows overlap. The reversal counts, single example and inventory bound are descriptive follow-ups. The excess cost tests adjust jointly over two readers, two numerical models and two wordings. The inventory guarantee concerns model-based expected cost in each pair. Realized regret is scored separately.

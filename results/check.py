@@ -509,5 +509,8 @@ if __name__ == "__main__":
         "bridge/diagnose.py",
         "bridge/trace.py",
         "bridge/tables.py",
+        "bridge/language_score.py",
+        "bridge/contrast.py",
+        "bridge/language_table.py",
     ):
         subprocess.run([sys.executable, str(root / script)], check=True)

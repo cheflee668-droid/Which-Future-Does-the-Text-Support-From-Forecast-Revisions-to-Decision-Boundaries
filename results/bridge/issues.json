@@ -1,0 +1,1570 @@
+{
+ "dsm/2025-12-07": {
+  "earlier": {
+   "sent": "2025-12-06T08:46:00",
+   "issue": "2025-12-06T08:44:00",
+   "zone_issue": "2025-12-06T08:44:00",
+   "text": ".TONIGHT...Snow, mainly in the evening. Additional snow accumulation of 1 to 3 inches. Total snow accumulation 2 to 3 inches. Lows around 14. East winds around 10 mph, becoming north after midnight. Chance of snow near 100 percent. .SUNDAY...Mostly sunny. Highs around 17. Temperature falling to around 11 in the afternoon. North winds 5 to 10 mph with gusts up to 25 mph."
+  },
+  "current": {
+   "sent": "2025-12-06T22:55:00",
+   "issue": "2025-12-06T22:53:00",
+   "zone_issue": "2025-12-06T22:53:00",
+   "text": ".TONIGHT...Snow this evening, then a chance of freezing drizzle and snow after midnight. Additional snow accumulation of 2 to 4 inches. Total snow accumulation 3 to 5 inches. Lows 10 to 15. East winds around 10 mph with gusts up to 20 mph, becoming north with gusts up to 25 mph after midnight. Chance of precipitation near 100 percent. .SUNDAY...Partly sunny in the morning, then clearing. Highs around 18. North winds 10 to 15 mph."
+  }
+ },
+ "dsm/2025-12-16": {
+  "earlier": {
+   "sent": "2025-12-15T08:49:00",
+   "issue": "2025-12-15T08:47:00",
+   "zone_issue": "2025-12-15T08:47:00",
+   "text": ".TONIGHT...Mostly cloudy. Patchy fog in the evening, then areas of fog after midnight. Not as cool with lows around 19. Southwest winds around 5 mph. .TUESDAY...Patchy fog in the morning. Partly sunny. Highs in the upper 30s. Southwest winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2025-12-15T23:04:00",
+   "issue": "2025-12-15T23:02:00",
+   "zone_issue": "2025-12-15T23:02:00",
+   "text": ".TONIGHT...Partly cloudy early, then becoming mostly cloudy. Patchy fog. Lows 15 to 20. West winds around 5 mph, becoming south after midnight. .TUESDAY...Patchy fog in the morning. Mostly sunny. Highs in the upper 30s. Southwest winds 5 to 10 mph."
+  }
+ },
+ "dsm/2025-12-25": {
+  "earlier": {
+   "sent": "2025-12-24T08:15:00",
+   "issue": "2025-12-24T08:13:00",
+   "zone_issue": "2025-12-24T08:13:00",
+   "text": ".TONIGHT...Mostly cloudy. Patchy fog in the evening, then areas of fog after midnight. Lows in the mid 30s. Light and variable winds, becoming north around 5 mph after midnight. .CHRISTMAS DAY...Cloudy. Patchy fog. Highs in the upper 40s. East winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2025-12-24T23:54:00",
+   "issue": "2025-12-24T23:52:00",
+   "zone_issue": "2025-12-24T23:52:00",
+   "text": ".TONIGHT...Cloudy. Areas of fog. Near steady temperature around 40. Light and variable winds, becoming northeast around 5 mph after midnight. .CHRISTMAS DAY...Patchy fog in the morning. Cloudy. Highs in the mid 40s. East winds 5 to 10 mph."
+  }
+ },
+ "dsm/2026-01-03": {
+  "earlier": {
+   "sent": "2026-01-02T09:09:00",
+   "issue": "2026-01-02T09:07:00",
+   "zone_issue": "2026-01-02T09:07:00",
+   "text": ".TONIGHT...Cloudy. Lows in the lower 20s. Northeast winds around 5 mph. .SATURDAY...Partly sunny. Highs in the lower 30s. Southwest winds around 5 mph, becoming west in the afternoon."
+  },
+  "current": {
+   "sent": "2026-01-02T23:05:00",
+   "issue": "2026-01-02T23:03:00",
+   "zone_issue": "2026-01-02T23:03:00",
+   "text": ".TONIGHT...Cloudy. A chance of flurries early, then a slight chance of snow after midnight. Near steady temperature in the mid 20s. Northeast winds around 5 mph. Chance of snow 20 percent. .SATURDAY...Mostly cloudy in the morning, then becoming partly sunny. Highs in the lower 30s. West winds around 5 mph."
+  }
+ },
+ "dsm/2026-01-12": {
+  "earlier": {
+   "sent": "2026-01-11T08:46:00",
+   "issue": "2026-01-11T08:44:00",
+   "zone_issue": "2026-01-11T08:44:00",
+   "text": ".TONIGHT...Mostly clear in the evening, then becoming partly cloudy. Near steady temperature around 30. Southwest winds 5 to 10 mph. .MONDAY...Mostly sunny. Highs in the upper 40s. West winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-01-11T23:09:00",
+   "issue": "2026-01-11T23:07:00",
+   "zone_issue": "2026-01-11T23:07:00",
+   "text": ".TONIGHT...Mostly clear this evening, then becoming mostly cloudy. Near steady temperature in the upper 20s. Southwest winds 5 to 10 mph with gusts up to 20 mph. .MONDAY...Partly sunny in the morning, then clearing. Highs in the upper 40s. West winds 5 to 10 mph."
+  }
+ },
+ "dsm/2026-01-21": {
+  "earlier": {
+   "sent": "2026-01-20T08:50:00",
+   "issue": "2026-01-20T08:47:00",
+   "zone_issue": "2026-01-20T08:48:00",
+   "text": ".TONIGHT...Mostly cloudy. Snow likely in the evening. Little or no snow accumulation. Lows around 16. Southeast winds 5 to 10 mph, becoming northwest after midnight. Chance of snow 70 percent. .WEDNESDAY...Mostly sunny. A chance of snow showers in the afternoon. Little or no snow accumulation. Highs in the mid 30s. West winds 15 to 20 mph. Gusts up to 35 mph in the afternoon. Chance of snow 30 percent."
+  },
+  "current": {
+   "sent": "2026-01-20T23:49:00",
+   "issue": "2026-01-20T23:47:00",
+   "zone_issue": "2026-01-20T23:47:00",
+   "text": ".TONIGHT...Mostly cloudy with a 50 percent chance of snow. Not as cool with lows around 16. East winds around 5 mph, becoming northwest after midnight. .WEDNESDAY...Mostly sunny. A chance of flurries in the afternoon. Breezy with highs in the upper 30s. West winds 10 to 15 mph, increasing to 15 to 25 mph with gusts up to 45 mph in the afternoon."
+  }
+ },
+ "dsm/2026-01-30": {
+  "earlier": {
+   "sent": "2026-01-29T09:20:00",
+   "issue": "2026-01-29T09:18:00",
+   "zone_issue": "2026-01-29T09:18:00",
+   "text": ".TONIGHT...Partly cloudy in the evening, then clearing. Lows around 2 above. North winds around 5 mph. .FRIDAY...Mostly sunny. Highs around 14. North winds 10 to 15 mph."
+  },
+  "current": {
+   "sent": "2026-01-29T21:07:00",
+   "issue": "2026-01-29T21:04:00",
+   "zone_issue": "2026-01-29T21:04:00",
+   "text": ".TONIGHT...Partly sunny early, then becoming partly cloudy. Lows around zero. North winds around 5 mph. .FRIDAY...Mostly sunny. Highs around 14. North winds 10 to 15 mph with gusts up to 25 mph."
+  }
+ },
+ "dsm/2026-02-08": {
+  "earlier": {
+   "sent": "2026-02-07T08:13:00",
+   "issue": "2026-02-07T08:10:00",
+   "zone_issue": "2026-02-07T08:10:00",
+   "text": ".TONIGHT...Partly cloudy. Lows in the upper 20s. Southeast winds 5 to 10 mph. .SUNDAY...Mostly sunny. Highs in the mid 40s. East winds around 5 mph."
+  },
+  "current": {
+   "sent": "2026-02-07T21:27:00",
+   "issue": "2026-02-07T21:24:00",
+   "zone_issue": "2026-02-07T21:24:00",
+   "text": ".TONIGHT...Partly cloudy. Lows in the upper 20s. Southeast winds 10 to 15 mph. .SUNDAY...Mostly sunny. Highs in the mid 40s. East winds 5 to 10 mph."
+  }
+ },
+ "dsm/2026-02-17": {
+  "earlier": {
+   "sent": "2026-02-16T08:49:00",
+   "issue": "2026-02-16T08:47:00",
+   "zone_issue": "2026-02-16T08:47:00",
+   "text": ".TONIGHT...Partly cloudy in the evening, then becoming mostly cloudy. Lows in the mid 40s. Southeast winds 5 to 10 mph. .TUESDAY...Mostly cloudy in the morning, then becoming mostly sunny. Highs in the mid 60s. Southeast winds 15 to 20 mph with gusts up to 35 mph."
+  },
+  "current": {
+   "sent": "2026-02-16T21:19:00",
+   "issue": "2026-02-16T21:17:00",
+   "zone_issue": "2026-02-16T21:17:00",
+   "text": ".TONIGHT...Partly cloudy this evening, then becoming mostly cloudy. Lows in the mid 40s. South winds 5 to 10 mph, becoming southeast after midnight. .TUESDAY...Mostly cloudy in the morning, then becoming partly sunny. Breezy with highs in the mid 60s. Southeast winds 15 to 25 mph with gusts up to 35 mph."
+  }
+ },
+ "dsm/2026-02-26": {
+  "earlier": {
+   "sent": "2026-02-25T10:27:00",
+   "issue": "2026-02-25T10:25:00",
+   "zone_issue": "2026-02-25T10:25:00",
+   "text": ".TONIGHT...Mostly cloudy. Snow likely with a chance of freezing drizzle in the evening, then a slight chance of freezing drizzle and snow after midnight. Snow accumulation around an inch. Ice accumulation around a trace. Lows in the mid 20s. East winds around 5 mph. Chance of precipitation 70 percent. .THURSDAY...Mostly sunny. Highs in the lower 40s. Southwest winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-02-25T23:10:00",
+   "issue": "2026-02-25T23:08:00",
+   "zone_issue": "2026-02-25T23:08:00",
+   "text": ".TONIGHT...Mostly cloudy with a slight chance of freezing drizzle. Snow likely this evening, then a slight chance of freezing rain and snow after midnight. Snow accumulation around an inch. Ice accumulation around a trace. Near steady temperature in the mid 20s. Southeast winds around 5 mph. Chance of precipitation 70 percent. .THURSDAY...Partly sunny in the morning, then clearing. Highs in the mid 40s. Southwest winds 5 to 10 mph."
+  }
+ },
+ "dsm/2026-03-07": {
+  "earlier": {
+   "sent": "2026-03-06T08:15:00",
+   "issue": "2026-03-06T08:13:00",
+   "zone_issue": "2026-03-06T08:13:00",
+   "text": ".TONIGHT...Showers. A chance of thunderstorms, mainly in the evening. Lows in the mid 30s. South winds 10 to 15 mph, becoming west 15 to 20 mph after midnight. Chance of rain near 100 percent. .SATURDAY...Mostly cloudy in the morning, then becoming mostly sunny. Cooler with highs around 50. Northwest winds 15 to 20 mph."
+  },
+  "current": {
+   "sent": "2026-03-06T23:20:00",
+   "issue": "2026-03-06T23:18:00",
+   "zone_issue": "2026-03-06T23:18:00",
+   "text": ".TONIGHT...Rain and thunderstorms, mainly this evening. Some thunderstorms may be severe with damaging winds, large hail, and tornadoes this evening. Lows in the mid 30s. Southwest winds 10 to 15 mph, becoming northwest after midnight. Chance of rain 90 percent. .SATURDAY...Mostly cloudy in the morning, then becoming mostly sunny. Much cooler with highs in the upper 40s. Northwest winds 10 to 15 mph with gusts up to 25 mph."
+  }
+ },
+ "dsm/2026-03-16": {
+  "earlier": {
+   "sent": "2026-03-15T08:07:00",
+   "issue": "2026-03-15T08:03:00",
+   "zone_issue": "2026-03-15T08:03:00",
+   "text": ".TONIGHT...Cloudy. Snow, mainly in the evening. Blowing snow in the evening, then areas of blowing snow after midnight. Visibility one quarter mile or less at times. Additional snow accumulation of 1 to 3 inches. Total snow accumulation 2 to 4 inches. Very windy and much cooler with lows around 5 above. Northwest winds 30 to 40 mph with gusts up to 60 mph. Chance of snow 90 percent. .MONDAY...Mostly sunny. Areas of blowing snow in the morning, then patchy blowing snow in the afternoon. Windy and much cooler with highs around 19. Northwest winds 20 to 30 mph. Gusts up to 45 mph in the morning."
+  },
+  "current": {
+   "sent": "2026-03-15T23:07:00",
+   "issue": "2026-03-15T23:04:00",
+   "zone_issue": "2026-03-15T23:04:00",
+   "text": ".TONIGHT...Snow, mainly this evening. Blowing snow. Visibility one quarter mile or less at times. Additional snow accumulation of 1 to 3 inches. Total snow accumulation around 3 inches. Very windy and much cooler with lows around 6 above. Northwest winds 30 to 35 mph with gusts up to 55 mph. Chance of snow near 100 percent. .MONDAY...Mostly sunny. Areas of blowing snow in the morning, then patchy blowing snow in the afternoon. Windy, cooler with highs around 18. Northwest winds 20 to 30 mph with gusts up to 45 mph."
+  }
+ },
+ "dsm/2026-03-25": {
+  "earlier": {
+   "sent": "2026-03-24T07:09:00",
+   "issue": "2026-03-24T07:07:00",
+   "zone_issue": "2026-03-24T07:07:00",
+   "text": ".TONIGHT...Mostly cloudy in the evening, then becoming partly cloudy. Lows in the lower 40s. Southeast winds 5 to 10 mph. .WEDNESDAY...Partly sunny. Not as cool with highs in the upper 70s. South winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-03-24T21:24:00",
+   "issue": "2026-03-24T21:23:00",
+   "zone_issue": "2026-03-24T21:23:00",
+   "text": ".TONIGHT...Mostly cloudy early, then becoming partly cloudy. Lows in the lower 40s. Southeast winds 5 to 10 mph. .WEDNESDAY...Mostly sunny. Not as cool with highs in the upper 70s. Southwest winds 5 to 10 mph."
+  }
+ },
+ "dsm/2026-04-03": {
+  "earlier": {
+   "sent": "2026-04-02T08:41:00",
+   "issue": "2026-04-02T08:38:00",
+   "zone_issue": "2026-04-02T08:38:00",
+   "text": ".TONIGHT...Mostly cloudy. Lows in the mid 30s. West winds 15 to 20 mph with gusts up to 30 mph, becoming north 5 to 10 mph after midnight. .FRIDAY...Mostly cloudy. A chance of rain showers with a slight chance of thunderstorms in the morning, then rain showers with a chance of thunderstorms in the afternoon. Highs in the lower 60s. East winds 10 to 15 mph with gusts up to 25 mph. Chance of rain 90 percent."
+  },
+  "current": {
+   "sent": "2026-04-02T23:11:00",
+   "issue": "2026-04-02T23:08:00",
+   "zone_issue": "2026-04-02T23:08:00",
+   "text": ".TONIGHT...Mostly cloudy. Lows in the upper 30s. West winds 10 to 15 mph with gusts up to 25 mph, becoming north 5 to 10 mph after midnight. .FRIDAY...Mostly cloudy. A chance of showers with a slight chance of thunderstorms in the morning, then showers with a chance of thunderstorms in the afternoon. Highs in the lower 60s. East winds 10 to 15 mph with gusts up to 25 mph. Chance of rain 90 percent."
+  }
+ },
+ "dsm/2026-04-12": {
+  "earlier": {
+   "sent": "2026-04-11T08:15:00",
+   "issue": "2026-04-11T08:12:00",
+   "zone_issue": "2026-04-11T08:12:00",
+   "text": ".TONIGHT...Mostly cloudy with a chance of showers and thunderstorms. Not as cool with lows in the upper 50s. South winds 15 to 20 mph with gusts up to 30 mph. Chance of rain 40 percent. .SUNDAY...Mostly cloudy. A chance of showers with a slight chance of thunderstorms in the morning, then showers with a chance of thunderstorms in the afternoon. Highs in the lower 70s. South winds 15 to 20 mph with gusts up to 35 mph. Chance of rain 80 percent."
+  },
+  "current": {
+   "sent": "2026-04-11T23:29:00",
+   "issue": "2026-04-11T23:27:00",
+   "zone_issue": "2026-04-11T23:27:00",
+   "text": ".TONIGHT...Mostly cloudy. A slight chance of showers and thunderstorms this evening, then a chance of showers and thunderstorms after midnight. Lows in the mid 50s. South winds 15 to 20 mph. Chance of rain 40 percent. .SUNDAY...Mostly cloudy. A slight chance of showers and thunderstorms in the morning, then a chance of showers and thunderstorms in the afternoon. Breezy and not as cool with highs in the lower 70s. Southwest winds 15 to 25 mph with gusts up to 35 mph. Chance of rain 50 percent."
+  }
+ },
+ "dsm/2026-04-21": {
+  "earlier": {
+   "sent": "2026-04-20T07:40:00",
+   "issue": "2026-04-20T07:38:00",
+   "zone_issue": "2026-04-20T07:38:00",
+   "text": ".TONIGHT...Mostly clear in the evening, then becoming partly cloudy. Not as cool with lows in the lower 50s. South winds 10 to 15 mph with gusts up to 25 mph. .TUESDAY...Sunny. Not as cool with highs in the lower 80s. Southwest winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-04-20T22:35:00",
+   "issue": "2026-04-20T22:33:00",
+   "zone_issue": "2026-04-20T22:33:00",
+   "text": ".TONIGHT...Mostly clear this evening, then becoming partly cloudy. Not as cool with lows in the lower 50s. South winds 10 to 15 mph with gusts up to 25 mph. .TUESDAY...Sunny. Highs in the lower 80s. Southwest winds 10 to 15 mph."
+  }
+ },
+ "dsm/2026-04-30": {
+  "earlier": {
+   "sent": "2026-04-29T09:49:00",
+   "issue": "2026-04-29T09:47:00",
+   "zone_issue": "2026-04-29T09:47:00",
+   "text": ".TONIGHT...Partly cloudy in the evening, then becoming mostly clear. Lows in the lower 40s. Northwest winds 5 to 10 mph. .THURSDAY...Partly sunny. Highs in the upper 50s. North winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-04-29T23:09:00",
+   "issue": "2026-04-29T23:07:00",
+   "zone_issue": "2026-04-29T23:07:00",
+   "text": ".TONIGHT...Mostly clear this evening, then becoming partly cloudy. Lows in the lower 40s. West winds 5 to 10 mph, becoming southwest after midnight. .THURSDAY...Partly sunny. A slight chance of showers in the morning. Highs in the upper 50s. Northwest winds 5 to 10 mph, becoming north 10 to 15 mph in the afternoon. Chance of rain 20 percent."
+  }
+ },
+ "dsm/2026-05-09": {
+  "earlier": {
+   "sent": "2026-05-08T07:10:00",
+   "issue": "2026-05-08T07:08:00",
+   "zone_issue": "2026-05-08T07:08:00",
+   "text": ".TONIGHT...Mostly clear. Lows in the upper 40s. West winds 5 to 10 mph. .SATURDAY...Mostly sunny. Highs in the mid 70s. West winds 5 to 10 mph, becoming northwest 10 to 15 mph in the afternoon."
+  },
+  "current": {
+   "sent": "2026-05-08T23:01:00",
+   "issue": "2026-05-08T22:59:00",
+   "zone_issue": "2026-05-08T22:59:00",
+   "text": ".TONIGHT...Partly cloudy with a chance of sprinkles this evening, then mostly clear after midnight. Lows in the upper 40s. Southwest winds 5 to 10 mph, becoming west after midnight. .SATURDAY...Sunny in the morning, then becoming partly sunny. Highs in the upper 70s. West winds 10 to 15 mph, becoming northwest in the afternoon."
+  }
+ },
+ "dsm/2026-05-18": {
+  "earlier": {
+   "sent": "2026-05-17T07:35:00",
+   "issue": "2026-05-17T07:33:00",
+   "zone_issue": "2026-05-17T07:33:00",
+   "text": ".TONIGHT...Mostly cloudy with a chance of thunderstorms. A chance of showers in the evening, then showers likely after midnight. Breezy with lows in the mid 60s. South winds 15 to 25 mph, diminishing to 10 to 15 mph after midnight. Chance of rain 70 percent. .MONDAY...Mostly cloudy in the morning, then becoming partly sunny. A chance of thunderstorms. Showers likely, mainly in the morning. Humid with highs in the mid 80s. South winds 15 to 20 mph with gusts up to 30 mph. Chance of rain 70 percent."
+  },
+  "current": {
+   "sent": "2026-05-17T23:20:00",
+   "issue": "2026-05-17T23:18:00",
+   "zone_issue": "2026-05-17T23:18:00",
+   "text": ".TONIGHT...Mostly cloudy. A slight chance of showers and thunderstorms this evening, then showers with a chance of thunderstorms after midnight. Lows in the mid 60s. South winds 15 to 20 mph with gusts up to 35 mph. Chance of rain 80 percent. .MONDAY...Mostly cloudy. Showers likely with a chance of thunderstorms in the morning, then a slight chance of showers and thunderstorms in the afternoon. Humid with highs in the lower 80s. South winds 10 to 15 mph with gusts up to 25 mph. Chance of rain 70 percent."
+  }
+ },
+ "dsm/2026-05-27": {
+  "earlier": {
+   "sent": "2026-05-26T08:39:00",
+   "issue": "2026-05-26T08:37:00",
+   "zone_issue": "2026-05-26T08:37:00",
+   "text": ".TONIGHT...Partly cloudy. Lows in the upper 50s. Southeast winds 5 to 10 mph. .WEDNESDAY...Sunny. Highs in the upper 80s. West winds around 5 mph, becoming east around 5 mph in the afternoon."
+  },
+  "current": {
+   "sent": "2026-05-26T22:46:00",
+   "issue": "2026-05-26T22:44:00",
+   "zone_issue": "2026-05-26T22:44:00",
+   "text": ".TONIGHT...Partly cloudy this evening, then clearing. Lows around 60. South winds around 5 mph. .WEDNESDAY...Sunny. Highs in the upper 80s. Northwest winds around 5 mph, becoming east in the afternoon."
+  }
+ },
+ "dsm/2026-06-05": {
+  "earlier": {
+   "sent": "2026-06-04T09:00:00",
+   "issue": "2026-06-04T08:58:00",
+   "zone_issue": "2026-06-04T08:58:00",
+   "text": ".TONIGHT...A chance of thunderstorms. Showers with lows in the mid 60s. South winds 5 to 10 mph. Chance of rain 80 percent. .FRIDAY...Mostly cloudy with a chance of showers and thunderstorms in the morning, then mostly sunny with a slight chance of showers and thunderstorms in the afternoon. Humid with highs in the mid 80s. Southwest winds around 10 mph. Chance of rain 50 percent."
+  },
+  "current": {
+   "sent": "2026-06-04T22:35:00",
+   "issue": "2026-06-04T22:33:00",
+   "zone_issue": "2026-06-04T22:33:00",
+   "text": ".TONIGHT...Showers and thunderstorms. Some thunderstorms may produce heavy rainfall. Lows in the mid 60s. South winds 5 to 10 mph. Chance of rain near 100 percent. .FRIDAY...Mostly cloudy with a chance of showers and thunderstorms in the morning, then mostly sunny with a slight chance of showers and thunderstorms in the afternoon. Some thunderstorms may produce heavy rainfall in the morning. Humid with highs in the mid 80s. Southwest winds 5 to 10 mph. Chance of rain 50 percent."
+  }
+ },
+ "dsm/2026-06-14": {
+  "earlier": {
+   "sent": "2026-06-13T09:04:00",
+   "issue": "2026-06-13T09:03:00",
+   "zone_issue": "2026-06-13T09:03:00",
+   "text": ".TONIGHT...Mostly cloudy with a chance of showers and thunderstorms in the evening, then mostly clear after midnight. Lows in the mid 50s. North winds 5 to 10 mph. Chance of rain 50 percent. .SUNDAY...Sunny. Highs in the lower 70s. Northwest winds 10 to 15 mph with gusts up to 25 mph."
+  },
+  "current": {
+   "sent": "2026-06-13T20:11:00",
+   "issue": "2026-06-13T20:08:00",
+   "zone_issue": "2026-06-13T20:08:00",
+   "text": ".TONIGHT...Mostly cloudy this evening, then clearing. Showers with a chance of thunderstorms this evening. Lows in the mid 50s. North winds 5 to 10 mph. Chance of rain 90 percent. .SUNDAY...Sunny. Highs in the lower 70s. Northwest winds 10 to 15 mph with gusts up to 25 mph."
+  }
+ },
+ "dsm/2026-06-23": {
+  "earlier": {
+   "sent": "2026-06-22T07:29:00",
+   "issue": "2026-06-22T07:28:00",
+   "zone_issue": "2026-06-22T07:28:00",
+   "text": ".TONIGHT...Mostly clear. Lows in the upper 50s. East winds around 5 mph in the evening, becoming light and variable. .TUESDAY...Mostly sunny in the morning, then becoming mostly cloudy. Highs in the upper 70s. South winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-06-22T22:55:00",
+   "issue": "2026-06-22T22:53:00",
+   "zone_issue": "2026-06-22T22:53:00",
+   "text": ".TONIGHT...Mostly clear. Lows in the upper 50s. East winds around 5 mph this evening, becoming light and variable. .TUESDAY...Mostly sunny. Highs in the upper 70s. South winds 5 to 10 mph."
+  }
+ },
+ "dsm/2026-07-02": {
+  "earlier": {
+   "sent": "2026-07-01T08:25:00",
+   "issue": "2026-07-01T08:23:00",
+   "zone_issue": "2026-07-01T08:23:00",
+   "text": ".TONIGHT...Mostly clear with a slight chance of showers and thunderstorms in the evening, then partly cloudy with a chance of showers and thunderstorms after midnight. Humid with lows in the mid 70s. South winds 10 to 15 mph with gusts up to 25 mph. Chance of rain 50 percent. Heat index values up to 102 early in the evening. .THURSDAY...Mostly sunny with a chance of showers. A chance of thunderstorms, mainly in the morning. Humid with highs in the lower 90s. Southwest winds 5 to 10 mph. Chance of rain 40 percent. Heat index values up to 101."
+  },
+  "current": {
+   "sent": "2026-07-01T23:50:00",
+   "issue": "2026-07-01T23:48:00",
+   "zone_issue": "2026-07-01T23:48:00",
+   "text": ".TONIGHT...Partly cloudy. A slight chance of showers and thunderstorms this evening, then a chance of showers and thunderstorms after midnight. Some thunderstorms may be severe this evening. Lows in the lower 70s. South winds 10 to 15 mph with gusts up to 25 mph. Chance of rain 50 percent. .THURSDAY...Mostly sunny. A chance of showers and thunderstorms, mainly in the morning. Humid with highs in the lower 90s. South winds 5 to 10 mph with gusts up to 20 mph. Chance of rain 50 percent."
+  }
+ },
+ "dsm/2026-07-11": {
+  "earlier": {
+   "sent": "2026-07-10T08:30:00",
+   "issue": "2026-07-10T08:28:00",
+   "zone_issue": "2026-07-10T08:28:00",
+   "text": ".TONIGHT...Mostly cloudy in the evening, then becoming partly cloudy. Humid with lows in the upper 60s. Northeast winds around 5 mph. .SATURDAY...Sunny with highs in the upper 80s. East winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-07-10T22:26:00",
+   "issue": "2026-07-10T22:23:00",
+   "zone_issue": "2026-07-10T22:23:00",
+   "text": ".TONIGHT...Mostly cloudy. A chance of showers and thunderstorms this evening. Lows in the upper 60s. Northeast winds around 5 mph. Chance of rain 50 percent. .SATURDAY...Mostly sunny. Humid with highs in the mid 80s. Northeast winds 5 to 10 mph."
+  }
+ },
+ "dsm/2026-07-20": {
+  "earlier": {
+   "sent": "2026-07-19T07:47:00",
+   "issue": "2026-07-19T07:45:00",
+   "zone_issue": "2026-07-19T07:45:00",
+   "text": ".TONIGHT...Partly cloudy. Humid with lows around 70. Southeast winds around 5 mph. .MONDAY...Sunny. A slight chance of showers and thunderstorms in the afternoon. Hot with highs in the mid 90s. Southwest winds 5 to 10 mph. Chance of rain 20 percent. Heat index values up to 107 in the afternoon."
+  },
+  "current": {
+   "sent": "2026-07-19T23:10:00",
+   "issue": "2026-07-19T23:08:00",
+   "zone_issue": "2026-07-19T23:08:00",
+   "text": ".TONIGHT...Mostly clear this evening, then becoming partly cloudy. Patchy smoke. Lows around 70. Southeast winds around 5 mph. .MONDAY...Mostly sunny. Hot with highs in the mid 90s. Southwest winds 5 to 10 mph. Heat index values up to 109 in the afternoon."
+  }
+ },
+ "dsm/2026-07-29": {
+  "earlier": {
+   "sent": "2026-07-28T08:29:00",
+   "issue": "2026-07-28T08:27:00",
+   "zone_issue": "2026-07-28T08:27:00",
+   "text": ".TONIGHT...Partly cloudy. Humid with lows in the upper 60s. East winds around 5 mph. .WEDNESDAY...Sunny with highs in the upper 80s. Southeast winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-07-28T21:15:00",
+   "issue": "2026-07-28T21:13:00",
+   "zone_issue": "2026-07-28T21:13:00",
+   "text": ".TONIGHT...Partly cloudy. Patchy smoke. Humid with lows around 70. East winds around 5 mph. .WEDNESDAY...Sunny with highs in the upper 80s. Southeast winds 5 to 10 mph."
+  }
+ },
+ "dsm/2026-08-07": {
+  "earlier": {
+   "sent": "2026-08-06T07:48:00",
+   "issue": "2026-08-06T07:45:00",
+   "zone_issue": "2026-08-06T07:45:00",
+   "text": ".TONIGHT...Mostly clear in the evening, then becoming partly cloudy. Humid with lows in the lower 60s. Southeast winds around 5 mph. .FRIDAY...Mostly sunny. A chance of showers and thunderstorms in the afternoon. Humid with highs in the mid 80s. South winds 5 to 10 mph. Chance of rain 50 percent."
+  },
+  "current": {
+   "sent": "2026-08-06T23:10:00",
+   "issue": "2026-08-06T23:07:00",
+   "zone_issue": "2026-08-06T23:07:00",
+   "text": ".TONIGHT...Mostly clear this evening, then becoming mostly cloudy. Patchy fog after midnight. Lows in the mid 60s. Southeast winds around 5 mph. .FRIDAY...Partly sunny. Areas of fog in the morning. A chance of showers and thunderstorms in the afternoon. Humid with highs in the mid 80s. Southwest winds 5 to 10 mph. Chance of rain 50 percent."
+  }
+ },
+ "dsm/2026-08-16": {
+  "earlier": {
+   "sent": "2026-08-15T08:04:00",
+   "issue": "2026-08-15T08:02:00",
+   "zone_issue": "2026-08-15T08:02:00",
+   "text": ".TONIGHT...Mostly cloudy. A chance of showers and thunderstorms in the evening, then a chance of showers with a slight chance of thunderstorms after midnight. Humid with lows around 70. Northwest winds around 5 mph. Chance of rain 50 percent. .SUNDAY...Partly sunny. A slight chance of showers in the morning. Humid with highs in the lower 80s. Northwest winds 5 to 10 mph. Chance of rain 20 percent."
+  },
+  "current": {
+   "sent": "2026-08-15T23:09:00",
+   "issue": "2026-08-15T23:07:00",
+   "zone_issue": "2026-08-15T23:07:00",
+   "text": ".TONIGHT...Mostly cloudy with a chance of showers and thunderstorms. Lows around 70. Northwest winds around 5 mph. Chance of rain 50 percent. .SUNDAY...Mostly sunny. Humid with highs around 80. Northwest winds 5 to 10 mph."
+  }
+ },
+ "dsm/2026-08-25": {
+  "earlier": {
+   "sent": "2026-08-24T07:19:00",
+   "issue": "2026-08-24T07:17:00",
+   "zone_issue": "2026-08-24T07:17:00",
+   "text": ".TONIGHT...Partly cloudy in the evening, then becoming mostly cloudy. Lows in the mid 60s. Southeast winds around 5 mph. .TUESDAY...Mostly sunny. Humid with highs in the mid 80s. South winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-08-24T23:09:00",
+   "issue": "2026-08-24T23:07:00",
+   "zone_issue": "2026-08-24T23:07:00",
+   "text": ".TONIGHT...Partly cloudy this evening, then becoming mostly cloudy. Lows in the mid 60s. Southeast winds 5 to 10 mph. .TUESDAY...Partly sunny. Humid with highs in the mid 80s. South winds 5 to 10 mph."
+  }
+ },
+ "dsm/2026-09-03": {
+  "earlier": {
+   "sent": "2026-09-02T07:57:00",
+   "issue": "2026-09-02T07:55:00",
+   "zone_issue": "2026-09-02T07:55:00",
+   "text": ".TONIGHT...Mostly clear. A chance of showers and thunderstorms after midnight. Humid with lows in the mid 70s. South winds 5 to 10 mph. Chance of rain 40 percent. .THURSDAY...Mostly sunny. A chance of showers and thunderstorms in the morning. Humid with highs in the lower 90s. South winds 5 to 10 mph. Chance of rain 40 percent."
+  },
+  "current": {
+   "sent": "2026-09-02T23:06:00",
+   "issue": "2026-09-02T23:03:00",
+   "zone_issue": "2026-09-02T23:03:00",
+   "text": ".TONIGHT...Mostly clear. Lows in the mid 70s. South winds 5 to 10 mph. Heat index values up to 102 early this evening. .THURSDAY...Mostly sunny. Hot with highs in the mid 90s. South winds 5 to 10 mph. Heat index values up to 103."
+  }
+ },
+ "dsm/2026-09-12": {
+  "earlier": {
+   "sent": "2026-09-11T07:24:00",
+   "issue": "2026-09-11T07:22:00",
+   "zone_issue": "2026-09-11T07:22:00",
+   "text": ".TONIGHT...Partly cloudy. A chance of showers with a slight chance of thunderstorms after midnight. Humid with lows in the mid 60s. South winds 5 to 10 mph. Chance of rain 40 percent. .SATURDAY...Mostly sunny. A slight chance of showers and thunderstorms in the morning. Humid with highs around 80. West winds 5 to 10 mph, becoming north in the afternoon. Chance of rain 20 percent."
+  },
+  "current": {
+   "sent": "2026-09-11T22:51:00",
+   "issue": "2026-09-11T22:48:00",
+   "zone_issue": "2026-09-11T22:48:00",
+   "text": ".TONIGHT...Partly cloudy. A chance of showers with a slight chance of thunderstorms after midnight. Lows in the mid 60s. South winds 5 to 10 mph. Chance of rain 30 percent. .SATURDAY...Sunny. Highs in the lower 80s. Northwest winds 5 to 10 mph with gusts up to 20 mph, becoming north in the afternoon."
+  }
+ },
+ "dsm/2026-09-21": {
+  "earlier": {
+   "sent": "2026-09-20T07:15:00",
+   "issue": "2026-09-20T07:13:00",
+   "zone_issue": "2026-09-20T07:13:00",
+   "text": ".TONIGHT...Cloudy with a chance of drizzle. A chance of showers after midnight. Lows in the upper 50s. Northeast winds around 10 mph. Chance of rain 50 percent. .MONDAY...Cloudy. Showers likely in the morning, then a chance of showers with a slight chance of thunderstorms in the afternoon. Near steady temperature in the upper 50s. Northeast winds around 10 mph with gusts up to 20 mph. Chance of rain 70 percent."
+  },
+  "current": {
+   "sent": "2026-09-20T23:06:00",
+   "issue": "2026-09-20T23:03:00",
+   "zone_issue": "2026-09-20T23:03:00",
+   "text": ".TONIGHT...Cloudy with a 50 percent chance of showers. Patchy fog. Lows in the upper 50s. Northeast winds 5 to 10 mph. .MONDAY...Patchy fog in the morning. Showers likely in the morning, then showers with a slight chance of thunderstorms in the afternoon. Near steady temperature in the upper 50s. Northeast winds around 10 mph. Chance of rain 90 percent."
+  }
+ },
+ "dsm/2026-09-30": {
+  "earlier": {
+   "sent": "2026-09-29T08:50:00",
+   "issue": "2026-09-29T08:48:00",
+   "zone_issue": "2026-09-29T08:48:00",
+   "text": ".TONIGHT...Showers likely with a slight chance of thunderstorms in the evening, then showers with a chance of thunderstorms after midnight. Some thunderstorms may produce heavy rainfall in the evening. Some thunderstorms may produce heavy rainfall after midnight. Humid with lows in the mid 60s. South winds 5 to 10 mph. Chance of rain 90 percent. .WEDNESDAY...Showers. A chance of thunderstorms, mainly in the morning. Some thunderstorms may produce heavy rainfall in the morning. Some thunderstorms may produce heavy rainfall in the afternoon. Humid with highs in the lower 70s. South winds 5 to 10 mph. Chance of rain near 100 percent."
+  },
+  "current": {
+   "sent": "2026-09-29T23:55:00",
+   "issue": "2026-09-29T23:53:00",
+   "zone_issue": "2026-09-29T23:53:00",
+   "text": ".TONIGHT...A chance of thunderstorms. Showers likely. Some thunderstorms may produce heavy rainfall. Near steady temperature in the upper 60s. South winds 5 to 10 mph. Chance of rain 70 percent. .WEDNESDAY...Showers. Patchy fog in the afternoon. Humid with highs in the lower 70s. South winds around 5 mph. Chance of rain 80 percent."
+  }
+ },
+ "dsm/2026-10-09": {
+  "earlier": {
+   "sent": "2026-10-08T08:39:00",
+   "issue": "2026-10-08T08:37:00",
+   "zone_issue": "2026-10-08T08:37:00",
+   "text": ".TONIGHT...Partly cloudy in the evening, then becoming mostly cloudy. A chance of showers. A slight chance of thunderstorms in the evening, then a chance of thunderstorms after midnight. Lows in the upper 50s. Southeast winds around 5 mph. Chance of rain 50 percent. .FRIDAY...Mostly sunny. A slight chance of showers and thunderstorms in the morning. Highs in the lower 80s. Southeast winds 5 to 10 mph. Chance of rain 20 percent."
+  },
+  "current": {
+   "sent": "2026-10-08T23:14:00",
+   "issue": "2026-10-08T23:13:00",
+   "zone_issue": "2026-10-08T23:13:00",
+   "text": ".TONIGHT...Partly cloudy with a slight chance of showers and thunderstorms this evening, then mostly cloudy with a chance of showers and thunderstorms after midnight. Lows in the upper 50s. East winds 5 to 10 mph. Chance of rain 40 percent. .FRIDAY...Sunny. Highs in the lower 80s. Southeast winds 5 to 10 mph, becoming south with gusts up to 20 mph in the afternoon."
+  }
+ },
+ "dsm/2026-10-18": {
+  "earlier": {
+   "sent": "2026-10-17T07:30:00",
+   "issue": "2026-10-17T07:28:00",
+   "zone_issue": "2026-10-17T07:28:00",
+   "text": ".TONIGHT...Clear. Lows around 40. South winds 5 to 10 mph. .SUNDAY...Sunny. Highs in the mid 60s. South winds 10 to 15 mph."
+  },
+  "current": {
+   "sent": "2026-10-17T19:51:00",
+   "issue": "2026-10-17T19:48:00",
+   "zone_issue": "2026-10-17T19:48:00",
+   "text": ".TONIGHT...Clear. Lows around 40. South winds 10 to 15 mph. .SUNDAY...Sunny. Highs in the mid 60s. South winds 10 to 15 mph."
+  }
+ },
+ "dsm/2026-10-27": {
+  "earlier": {
+   "sent": "2026-10-26T07:19:00",
+   "issue": "2026-10-26T07:17:00",
+   "zone_issue": "2026-10-26T07:17:00",
+   "text": ".TONIGHT...Mostly cloudy. Lows in the mid 50s. Southeast winds 5 to 10 mph. .TUESDAY...Mostly cloudy. A slight chance of showers in the afternoon. Highs in the upper 60s. South winds 5 to 10 mph. Chance of rain 20 percent."
+  },
+  "current": {
+   "sent": "2026-10-26T22:24:00",
+   "issue": "2026-10-26T22:22:00",
+   "zone_issue": "2026-10-26T22:23:00",
+   "text": ".TONIGHT...Mostly cloudy. Lows in the mid 50s. Southeast winds 5 to 10 mph. .TUESDAY...Mostly cloudy. A slight chance of showers in the afternoon. Highs around 70. South winds 5 to 10 mph. Chance of rain 20 percent."
+  }
+ },
+ "dsm/2026-11-05": {
+  "earlier": {
+   "sent": "2026-11-04T10:04:00",
+   "issue": "2026-11-04T10:03:00",
+   "zone_issue": "2026-11-04T10:03:00",
+   "text": ".TONIGHT...Cloudy. A slight chance of showers after midnight. Near steady temperature in the upper 40s. West winds 10 to 15 mph. Chance of rain 20 percent. .THURSDAY...Mostly cloudy. A chance of showers in the morning. Highs in the mid 50s. Northwest winds around 10 mph with gusts up to 20 mph. Chance of rain 50 percent."
+  },
+  "current": {
+   "sent": "2026-11-04T23:09:00",
+   "issue": "2026-11-04T23:07:00",
+   "zone_issue": "2026-11-04T23:07:00",
+   "text": ".TONIGHT...Cloudy. A slight chance of showers this evening, then a chance of showers after midnight. Near steady temperature in the mid 40s. West winds 10 to 15 mph with gusts up to 25 mph. Chance of rain 30 percent. .THURSDAY...Cloudy. A slight chance of showers in the morning. Highs in the lower 50s. Northwest winds 10 to 15 mph. Chance of rain 20 percent."
+  }
+ },
+ "dsm/2026-11-14": {
+  "earlier": {
+   "sent": "2026-11-13T10:46:00",
+   "issue": "2026-11-13T10:44:00",
+   "zone_issue": "2026-11-13T10:44:00",
+   "text": ".TONIGHT...Clear. Lows in the lower 20s. North winds around 5 mph in the evening, becoming light and variable. .SATURDAY...Sunny. Highs in the mid 40s. Southeast winds around 5 mph."
+  },
+  "current": {
+   "sent": "2026-11-13T22:55:00",
+   "issue": "2026-11-13T22:53:00",
+   "zone_issue": "2026-11-13T22:53:00",
+   "text": ".TONIGHT...Clear. Lows in the lower 20s. Northeast winds around 5 mph this evening, becoming light and variable. .SATURDAY...Sunny. Highs in the mid 40s. Southeast winds around 5 mph."
+  }
+ },
+ "dsm/2026-11-23": {
+  "earlier": {
+   "sent": "2026-11-22T09:45:00",
+   "issue": "2026-11-22T09:43:00",
+   "zone_issue": "2026-11-22T09:43:00",
+   "text": ".TONIGHT...Mostly clear. Cooler with lows in the mid 20s. Northwest winds 5 to 10 mph. .MONDAY...Sunny. Highs in the upper 30s. Northwest winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-11-22T23:49:00",
+   "issue": "2026-11-22T23:47:00",
+   "zone_issue": "2026-11-22T23:47:00",
+   "text": ".TONIGHT...Mostly clear. Lows in the mid 20s. Northwest winds 10 to 15 mph. .MONDAY...Sunny. Highs in the upper 30s. Northwest winds 5 to 10 mph."
+  }
+ },
+ "alo/2025-12-07": {
+  "earlier": {
+   "sent": "2025-12-06T08:46:00",
+   "issue": "2025-12-06T08:44:00",
+   "zone_issue": "2025-12-06T08:44:00",
+   "text": ".TONIGHT...Snow. Snow may be heavy at times in the evening. Snow accumulation of 4 to 6 inches. Total snow accumulation 5 to 7 inches. Lows around 11. East winds around 10 mph, becoming northeast with gusts up to 25 mph after midnight. Chance of snow near 100 percent. .SUNDAY...Mostly sunny. Highs around 15. Temperature falling to around 7 above in the afternoon. North winds 10 to 15 mph with gusts up to 25 mph."
+  },
+  "current": {
+   "sent": "2025-12-06T22:55:00",
+   "issue": "2025-12-06T22:53:00",
+   "zone_issue": "2025-12-06T22:53:00",
+   "text": ".TONIGHT...Snow. Snow may be heavy at times this evening. Snow accumulation of 4 to 8 inches. Lows around 10 above. East winds 5 to 10 mph with gusts up to 20 mph, becoming north 10 to 15 mph with gusts up to 25 mph after midnight. Chance of snow near 100 percent. .SUNDAY...Sunny. Highs around 14. North winds 10 to 15 mph."
+  }
+ },
+ "alo/2025-12-16": {
+  "earlier": {
+   "sent": "2025-12-15T08:49:00",
+   "issue": "2025-12-15T08:47:00",
+   "zone_issue": "2025-12-15T08:47:00",
+   "text": ".TONIGHT...Mostly cloudy. Patchy fog in the evening, then areas of fog after midnight. Not as cool with lows around 14. Southwest winds around 5 mph. .TUESDAY...Patchy fog in the morning. Partly sunny. Highs in the upper 30s. Southwest winds 10 to 15 mph."
+  },
+  "current": {
+   "sent": "2025-12-15T23:04:00",
+   "issue": "2025-12-15T23:02:00",
+   "zone_issue": "2025-12-15T23:02:00",
+   "text": ".TONIGHT...Sunny, then becoming partly cloudy this evening, then becoming mostly cloudy. Patchy fog this evening. Areas of freezing fog after midnight. Not as cool with lows 10 to 15. West winds around 5 mph, becoming south after midnight. .TUESDAY...Areas of freezing fog with patchy fog in the morning. Partly sunny. Highs in the mid 30s. Southwest winds 10 to 15 mph."
+  }
+ },
+ "alo/2025-12-25": {
+  "earlier": {
+   "sent": "2025-12-24T08:15:00",
+   "issue": "2025-12-24T08:13:00",
+   "zone_issue": "2025-12-24T08:13:00",
+   "text": ".TONIGHT...Cloudy. Patchy fog. Near steady temperature in the mid 30s. Northeast winds around 5 mph. .CHRISTMAS DAY...Cloudy. Highs around 40. East winds 10 to 15 mph."
+  },
+  "current": {
+   "sent": "2025-12-24T23:54:00",
+   "issue": "2025-12-24T23:52:00",
+   "zone_issue": "2025-12-24T23:52:00",
+   "text": ".TONIGHT...Cloudy. Near steady temperature in the mid 30s. Northeast winds around 5 mph. .CHRISTMAS DAY...Cloudy. Highs in the upper 30s. East winds 10 to 15 mph."
+  }
+ },
+ "alo/2026-01-03": {
+  "earlier": {
+   "sent": "2026-01-02T09:09:00",
+   "issue": "2026-01-02T09:07:00",
+   "zone_issue": "2026-01-02T09:07:00",
+   "text": ".TONIGHT...Mostly cloudy. Near steady temperature around 18. Northeast winds around 5 mph. .SATURDAY...Mostly cloudy in the morning, then becoming partly sunny. Highs in the upper 20s. Northwest winds around 5 mph."
+  },
+  "current": {
+   "sent": "2026-01-02T23:05:00",
+   "issue": "2026-01-02T23:03:00",
+   "zone_issue": "2026-01-02T23:03:00",
+   "text": ".TONIGHT...Mostly cloudy. A chance of flurries after midnight. Near steady temperature around 20. North winds around 5 mph. .SATURDAY...Mostly cloudy. Highs in the upper 20s. Northwest winds 5 to 10 mph."
+  }
+ },
+ "alo/2026-01-12": {
+  "earlier": {
+   "sent": "2026-01-11T08:46:00",
+   "issue": "2026-01-11T08:44:00",
+   "zone_issue": "2026-01-11T08:44:00",
+   "text": ".TONIGHT...Mostly clear in the evening, then becoming mostly cloudy. Near steady temperature in the upper 20s. Southwest winds 10 to 15 mph. .MONDAY...Mostly sunny. Highs in the lower 40s. West winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-01-11T23:09:00",
+   "issue": "2026-01-11T23:07:00",
+   "zone_issue": "2026-01-11T23:07:00",
+   "text": ".TONIGHT...Mostly clear this evening, then becoming mostly cloudy. Near steady temperature in the mid 20s. Southwest winds 5 to 10 mph with gusts up to 20 mph. .MONDAY...Partly sunny in the morning, then clearing. Highs in the lower 40s. West winds 5 to 10 mph."
+  }
+ },
+ "alo/2026-01-21": {
+  "earlier": {
+   "sent": "2026-01-20T08:50:00",
+   "issue": "2026-01-20T08:47:00",
+   "zone_issue": "2026-01-20T08:48:00",
+   "text": ".TONIGHT...Snow, mainly in the evening. Snow accumulation of 2 to 4 inches. Not as cool with lows around 12. Southeast winds 5 to 10 mph, becoming northwest after midnight. Chance of snow near 100 percent. .WEDNESDAY...Mostly sunny. A chance of snow showers in the afternoon. Patchy blowing snow in the afternoon. Additional snow accumulation around an inch possible. Total snow accumulation 2 to 4 inches. Highs in the upper 20s. West winds 15 to 20 mph. Chance of snow 40 percent."
+  },
+  "current": {
+   "sent": "2026-01-20T23:49:00",
+   "issue": "2026-01-20T23:47:00",
+   "zone_issue": "2026-01-20T23:47:00",
+   "text": ".TONIGHT...Snow. Snow accumulation of 1 to 3 inches. Not as cool. Near steady temperature around 14. East winds around 5 mph, becoming northwest after midnight. Chance of snow 90 percent. .WEDNESDAY...Mostly sunny in the morning, then mostly cloudy with a chance of snow in the afternoon. Areas of blowing snow in the afternoon. Additional snow accumulation around an inch possible. Total snow accumulation 2 to 4 inches. Breezy with highs around 30. West winds 10 to 15 mph, becoming southwest 15 to 25 mph with gusts up to 40 mph in the afternoon. Chance of snow 50 percent."
+  }
+ },
+ "alo/2026-01-30": {
+  "earlier": {
+   "sent": "2026-01-29T09:20:00",
+   "issue": "2026-01-29T09:18:00",
+   "zone_issue": "2026-01-29T09:18:00",
+   "text": ".TONIGHT...Mostly clear in the evening, then becoming partly cloudy. Cold with lows around 3 below. North winds around 5 mph. .FRIDAY...Mostly sunny. Highs around 11. North winds 10 to 15 mph. Wind chill values as low as 20 below."
+  },
+  "current": {
+   "sent": "2026-01-29T21:07:00",
+   "issue": "2026-01-29T21:04:00",
+   "zone_issue": "2026-01-29T21:04:00",
+   "text": ".TONIGHT...Mostly clear this evening, then becoming partly cloudy. Cold with lows 5 below to zero. North winds 5 to 10 mph. .FRIDAY...Mostly sunny. Highs around 11. North winds 10 to 15 mph with gusts up to 25 mph."
+  }
+ },
+ "alo/2026-02-08": {
+  "earlier": {
+   "sent": "2026-02-07T08:13:00",
+   "issue": "2026-02-07T08:10:00",
+   "zone_issue": "2026-02-07T08:10:00",
+   "text": ".TONIGHT...Mostly cloudy. Lows in the lower 20s. Southeast winds 10 to 15 mph. .SUNDAY...Mostly sunny. Highs in the mid 30s. Southeast winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-02-07T21:27:00",
+   "issue": "2026-02-07T21:24:00",
+   "zone_issue": "2026-02-07T21:24:00",
+   "text": ".TONIGHT...Mostly cloudy. Lows in the lower 20s. Southeast winds 10 to 15 mph with gusts up to 25 mph. .SUNDAY...Mostly sunny. Highs in the mid 30s. Southeast winds 10 to 15 mph."
+  }
+ },
+ "alo/2026-02-26": {
+  "earlier": {
+   "sent": "2026-02-25T10:27:00",
+   "issue": "2026-02-25T10:25:00",
+   "zone_issue": "2026-02-25T10:25:00",
+   "text": ".TONIGHT...Mostly cloudy. A slight chance of snow in the evening. Lows around 18. South winds around 5 mph. Chance of snow 20 percent. .THURSDAY...Mostly sunny. Highs in the upper 30s. Southwest winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-02-25T23:10:00",
+   "issue": "2026-02-25T23:08:00",
+   "zone_issue": "2026-02-25T23:08:00",
+   "text": ".TONIGHT...Mostly cloudy. Lows around 19. South winds around 5 mph. .THURSDAY...Mostly cloudy in the morning, then becoming mostly sunny. Highs in the upper 30s. Southwest winds 5 to 10 mph."
+  }
+ },
+ "alo/2026-03-07": {
+  "earlier": {
+   "sent": "2026-03-06T08:15:00",
+   "issue": "2026-03-06T08:13:00",
+   "zone_issue": "2026-03-06T08:13:00",
+   "text": ".TONIGHT...A chance of thunderstorms. Showers. Lows in the mid 30s. South winds 15 to 20 mph, becoming west after midnight. Chance of rain near 100 percent. .SATURDAY...Mostly cloudy in the morning, then becoming mostly sunny. Much cooler with highs in the mid 40s. Northwest winds 15 to 20 mph with gusts up to 30 mph."
+  },
+  "current": {
+   "sent": "2026-03-06T23:20:00",
+   "issue": "2026-03-06T23:18:00",
+   "zone_issue": "2026-03-06T23:18:00",
+   "text": ".TONIGHT...Thunderstorms, rain. Rain may be heavy at times this evening. Lows in the mid 30s. South winds 10 to 15 mph, becoming west 15 to 20 mph after midnight. Chance of rain near 100 percent. .SATURDAY...Mostly cloudy in the morning, then becoming mostly sunny. Cooler with highs in the mid 40s. Northwest winds 15 to 20 mph with gusts up to 30 mph."
+  }
+ },
+ "alo/2026-03-25": {
+  "earlier": {
+   "sent": "2026-03-24T07:09:00",
+   "issue": "2026-03-24T07:07:00",
+   "zone_issue": "2026-03-24T07:07:00",
+   "text": ".TONIGHT...Mostly cloudy in the evening, then becoming partly cloudy. Lows in the upper 30s. Southeast winds 5 to 10 mph. .WEDNESDAY...Partly sunny. Highs in the lower 70s. South winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-03-24T21:24:00",
+   "issue": "2026-03-24T21:23:00",
+   "zone_issue": "2026-03-24T21:23:00",
+   "text": ".TONIGHT...Partly sunny early, then becoming partly cloudy. Lows in the upper 30s. Southeast winds 5 to 10 mph. .WEDNESDAY...Mostly sunny. Highs in the lower 70s. South winds around 10 mph with gusts up to 20 mph."
+  }
+ },
+ "alo/2026-04-12": {
+  "earlier": {
+   "sent": "2026-04-11T08:15:00",
+   "issue": "2026-04-11T08:12:00",
+   "zone_issue": "2026-04-11T08:12:00",
+   "text": ".TONIGHT...Mostly cloudy. A chance of showers with a slight chance of thunderstorms in the evening, then showers likely with a chance of thunderstorms after midnight. Not as cool with lows in the lower 50s. South winds 15 to 20 mph with gusts up to 30 mph. Chance of rain 60 percent. .SUNDAY...Mostly cloudy with a chance of thunderstorms. A chance of showers in the morning, then showers in the afternoon. Breezy and not as cool. More humid with highs around 70. South winds 20 to 25 mph with gusts up to 35 mph. Chance of rain 80 percent."
+  },
+  "current": {
+   "sent": "2026-04-11T23:29:00",
+   "issue": "2026-04-11T23:27:00",
+   "zone_issue": "2026-04-11T23:27:00",
+   "text": ".TONIGHT...Mostly cloudy. A slight chance of showers and thunderstorms this evening, then a chance of showers and thunderstorms after midnight. Not as cool with lows in the lower 50s. South winds 15 to 20 mph with gusts up to 30 mph. Chance of rain 50 percent. .SUNDAY...Mostly cloudy with a chance of showers. A chance of thunderstorms, mainly in the morning. Breezy and not as cool. More humid with highs in the lower 70s. Southwest winds 15 to 25 mph with gusts up to 40 mph. Chance of rain 50 percent."
+  }
+ },
+ "alo/2026-04-21": {
+  "earlier": {
+   "sent": "2026-04-20T07:40:00",
+   "issue": "2026-04-20T07:38:00",
+   "zone_issue": "2026-04-20T07:38:00",
+   "text": ".TONIGHT...Partly cloudy. Not as cool with lows in the upper 40s. South winds 10 to 15 mph with gusts up to 25 mph. .TUESDAY...Sunny. Not as cool with highs in the upper 70s. Southwest winds around 10 mph with gusts up to 20 mph, becoming west in the afternoon."
+  },
+  "current": {
+   "sent": "2026-04-20T22:35:00",
+   "issue": "2026-04-20T22:33:00",
+   "zone_issue": "2026-04-20T22:33:00",
+   "text": ".TONIGHT...Mostly clear this evening, then becoming mostly cloudy. Not as cool with lows in the upper 40s. South winds 10 to 15 mph with gusts up to 25 mph. .TUESDAY...Sunny. Not as cool with highs in the upper 70s. Southwest winds around 10 mph with gusts up to 20 mph, becoming west in the afternoon."
+  }
+ },
+ "alo/2026-04-30": {
+  "earlier": {
+   "sent": "2026-04-29T09:49:00",
+   "issue": "2026-04-29T09:47:00",
+   "zone_issue": "2026-04-29T09:47:00",
+   "text": ".TONIGHT...Partly cloudy. Lows in the upper 30s. Northwest winds 5 to 10 mph. .THURSDAY...Mostly sunny. Highs in the mid 50s. Northwest winds 10 to 15 mph."
+  },
+  "current": {
+   "sent": "2026-04-29T23:09:00",
+   "issue": "2026-04-29T23:07:00",
+   "zone_issue": "2026-04-29T23:07:00",
+   "text": ".TONIGHT...Mostly clear this evening, then becoming partly cloudy. Lows in the upper 30s. Northwest winds 10 to 15 mph, diminishing to around 5 mph after midnight. .THURSDAY...Partly sunny. A chance of showers in the morning. Highs in the mid 50s. North winds 10 to 15 mph. Chance of rain 30 percent."
+  }
+ },
+ "alo/2026-05-09": {
+  "earlier": {
+   "sent": "2026-05-08T07:10:00",
+   "issue": "2026-05-08T07:08:00",
+   "zone_issue": "2026-05-08T07:08:00",
+   "text": ".TONIGHT...Partly cloudy in the evening, then clearing. Lows in the mid 40s. West winds 5 to 10 mph. .SATURDAY...Mostly sunny. Highs in the lower 70s. Northwest winds 10 to 15 mph with gusts up to 25 mph."
+  },
+  "current": {
+   "sent": "2026-05-08T23:01:00",
+   "issue": "2026-05-08T22:59:00",
+   "zone_issue": "2026-05-08T22:59:00",
+   "text": ".TONIGHT...Mostly cloudy with a chance of sprinkles this evening, then mostly clear after midnight. Lows in the mid 40s. West winds 5 to 10 mph. .SATURDAY...Mostly sunny. Highs in the lower 70s. Northwest winds 15 to 20 mph with gusts up to 30 mph."
+  }
+ },
+ "alo/2026-05-27": {
+  "earlier": {
+   "sent": "2026-05-26T08:39:00",
+   "issue": "2026-05-26T08:37:00",
+   "zone_issue": "2026-05-26T08:37:00",
+   "text": ".TONIGHT...Partly cloudy. A slight chance of showers after midnight. Lows in the upper 50s. Southeast winds 5 to 10 mph. Chance of rain 20 percent. .WEDNESDAY...Mostly sunny. A slight chance of showers and thunderstorms in the afternoon. Highs in the upper 80s. North winds around 5 mph. Chance of rain 20 percent."
+  },
+  "current": {
+   "sent": "2026-05-26T22:46:00",
+   "issue": "2026-05-26T22:44:00",
+   "zone_issue": "2026-05-26T22:44:00",
+   "text": ".TONIGHT...Partly cloudy. Lows around 60. South winds around 5 mph. .WEDNESDAY...Mostly sunny. A slight chance of showers and thunderstorms in the afternoon. Highs in the upper 80s. Northwest winds around 5 mph, becoming north in the afternoon. Chance of rain 20 percent."
+  }
+ },
+ "alo/2026-06-05": {
+  "earlier": {
+   "sent": "2026-06-04T09:00:00",
+   "issue": "2026-06-04T08:58:00",
+   "zone_issue": "2026-06-04T08:58:00",
+   "text": ".TONIGHT...A chance of thunderstorms. Showers. Lows in the mid 60s. South winds 10 to 15 mph. Chance of rain 90 percent. .FRIDAY...Mostly cloudy with showers likely with a chance of thunderstorms in the morning, then mostly sunny with a slight chance of showers and thunderstorms in the afternoon. Humid with highs in the mid 80s. Southwest winds around 10 mph. Chance of rain 70 percent."
+  },
+  "current": {
+   "sent": "2026-06-04T22:35:00",
+   "issue": "2026-06-04T22:33:00",
+   "zone_issue": "2026-06-04T22:33:00",
+   "text": ".TONIGHT...Thunderstorms, showers. Some thunderstorms may produce heavy rainfall. Locally heavy rainfall possible after midnight. Lows in the lower 60s. Southwest winds 10 to 15 mph, becoming south 5 to 10 mph after midnight. Chance of rain near 100 percent. .FRIDAY...Mostly cloudy with a chance of showers and thunderstorms in the morning, then mostly sunny in the afternoon. Some thunderstorms may produce heavy rainfall in the morning. Humid with highs in the mid 80s. Southwest winds around 10 mph. Chance of rain 50 percent."
+  }
+ },
+ "alo/2026-06-14": {
+  "earlier": {
+   "sent": "2026-06-13T09:04:00",
+   "issue": "2026-06-13T09:03:00",
+   "zone_issue": "2026-06-13T09:03:00",
+   "text": ".TONIGHT...Mostly cloudy with a chance of showers and thunderstorms in the evening, then mostly clear after midnight. Lows in the lower 50s. Northwest winds 10 to 15 mph. Chance of rain 50 percent. .SUNDAY...Sunny. Highs in the lower 70s. Northwest winds 15 to 20 mph."
+  },
+  "current": {
+   "sent": "2026-06-13T20:11:00",
+   "issue": "2026-06-13T20:08:00",
+   "zone_issue": "2026-06-13T20:08:00",
+   "text": ".TONIGHT...Mostly cloudy this evening, then clearing. A chance of showers and thunderstorms this evening. Lows in the mid 50s. Northwest winds 5 to 10 mph. Chance of rain 50 percent. .SUNDAY...Sunny. Highs in the lower 70s. Northwest winds 15 to 20 mph."
+  }
+ },
+ "alo/2026-06-23": {
+  "earlier": {
+   "sent": "2026-06-22T07:29:00",
+   "issue": "2026-06-22T07:28:00",
+   "zone_issue": "2026-06-22T07:28:00",
+   "text": ".TONIGHT...Mostly clear in the evening, then becoming partly cloudy. Lows in the mid 50s. East winds around 5 mph. .TUESDAY...Mostly sunny in the morning, then becoming mostly cloudy. Highs in the upper 70s. South winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-06-22T22:55:00",
+   "issue": "2026-06-22T22:53:00",
+   "zone_issue": "2026-06-22T22:53:00",
+   "text": ".TONIGHT...Partly cloudy. Lows in the mid 50s. East winds around 5 mph. .TUESDAY...Partly sunny. Highs in the upper 70s. South winds 5 to 10 mph."
+  }
+ },
+ "alo/2026-07-02": {
+  "earlier": {
+   "sent": "2026-07-01T08:25:00",
+   "issue": "2026-07-01T08:23:00",
+   "zone_issue": "2026-07-01T08:23:00",
+   "text": ".TONIGHT...Partly cloudy with a chance of thunderstorms. A chance of showers in the evening, then showers likely after midnight. Humid with lows in the lower 70s. Southwest winds 15 to 20 mph with gusts up to 30 mph. Chance of rain 60 percent. Heat index values up to 101 early in the evening. .THURSDAY...Partly sunny with a chance of thunderstorms. A chance of showers. Humid with highs around 90. Southwest winds around 10 mph. Chance of rain 50 percent."
+  },
+  "current": {
+   "sent": "2026-07-01T23:50:00",
+   "issue": "2026-07-01T23:48:00",
+   "zone_issue": "2026-07-01T23:48:00",
+   "text": ".TONIGHT...Partly cloudy with a slight chance of showers and thunderstorms this evening, then mostly cloudy with showers likely with a chance of thunderstorms after midnight. Some thunderstorms may be severe this evening. Lows in the lower 70s. South winds 15 to 20 mph, diminishing to around 10 mph after midnight. Chance of rain 70 percent. .THURSDAY...Partly sunny with a chance of showers and thunderstorms. Humid with highs around 90. South winds around 10 mph. Chance of rain 50 percent."
+  }
+ },
+ "alo/2026-07-11": {
+  "earlier": {
+   "sent": "2026-07-10T08:30:00",
+   "issue": "2026-07-10T08:28:00",
+   "zone_issue": "2026-07-10T08:28:00",
+   "text": ".TONIGHT...Mostly cloudy with a slight chance of showers and thunderstorms in the evening, then mostly clear after midnight. Humid with lows in the mid 60s. Northeast winds around 5 mph. Chance of rain 20 percent. .SATURDAY...Sunny with highs in the mid 80s. East winds around 5 mph."
+  },
+  "current": {
+   "sent": "2026-07-10T22:26:00",
+   "issue": "2026-07-10T22:23:00",
+   "zone_issue": "2026-07-10T22:23:00",
+   "text": ".TONIGHT...Mostly cloudy. A slight chance of showers and thunderstorms this evening. Lows in the mid 60s. Northeast winds around 5 mph. Chance of rain 20 percent. .SATURDAY...Sunny with highs in the mid 80s. East winds 5 to 10 mph."
+  }
+ },
+ "alo/2026-07-20": {
+  "earlier": {
+   "sent": "2026-07-19T07:47:00",
+   "issue": "2026-07-19T07:45:00",
+   "zone_issue": "2026-07-19T07:45:00",
+   "text": ".TONIGHT...Mostly clear in the evening, then becoming partly cloudy. Patchy smoke. Humid with lows in the mid 60s. Southeast winds 5 to 10 mph. .MONDAY...Mostly sunny with showers likely. A slight chance of thunderstorms in the morning, then a chance of thunderstorms in the afternoon. Humid with highs around 90. South winds 10 to 15 mph. Chance of rain 70 percent. Heat index values up to 102 in the afternoon."
+  },
+  "current": {
+   "sent": "2026-07-19T23:10:00",
+   "issue": "2026-07-19T23:08:00",
+   "zone_issue": "2026-07-19T23:08:00",
+   "text": ".TONIGHT...Mostly clear this evening, then becoming partly cloudy. Patchy smoke. Lows in the mid 60s. Southeast winds 5 to 10 mph. .MONDAY...Mostly sunny with a chance of thunderstorms. A chance of showers. Humid with highs in the lower 90s. South winds 10 to 15 mph with gusts up to 25 mph. Chance of rain 50 percent. Heat index values up to 106 in the afternoon."
+  }
+ },
+ "alo/2026-07-29": {
+  "earlier": {
+   "sent": "2026-07-28T08:29:00",
+   "issue": "2026-07-28T08:27:00",
+   "zone_issue": "2026-07-28T08:27:00",
+   "text": ".TONIGHT...Mostly clear. Humid with lows in the mid 60s. Northeast winds around 5 mph, becoming southeast after midnight. .WEDNESDAY...Sunny with highs in the mid 80s. South winds around 5 mph."
+  },
+  "current": {
+   "sent": "2026-07-28T21:15:00",
+   "issue": "2026-07-28T21:13:00",
+   "zone_issue": "2026-07-28T21:13:00",
+   "text": ".TONIGHT...Mostly clear. Patchy smoke. Humid with lows in the upper 60s. Northeast winds around 5 mph, becoming east after midnight. .WEDNESDAY...Sunny with highs in the mid 80s. South winds around 5 mph."
+  }
+ },
+ "alo/2026-08-07": {
+  "earlier": {
+   "sent": "2026-08-06T07:48:00",
+   "issue": "2026-08-06T07:45:00",
+   "zone_issue": "2026-08-06T07:45:00",
+   "text": ".TONIGHT...Mostly clear in the evening, then becoming partly cloudy. Patchy fog after midnight. Lows in the lower 60s. Southeast winds around 5 mph. .FRIDAY...Partly sunny. Areas of fog in the morning. Showers likely with a chance of thunderstorms in the afternoon. Humid with highs in the lower 80s. South winds 5 to 10 mph. Chance of rain 60 percent."
+  },
+  "current": {
+   "sent": "2026-08-06T23:10:00",
+   "issue": "2026-08-06T23:07:00",
+   "zone_issue": "2026-08-06T23:07:00",
+   "text": ".TONIGHT...Mostly clear this evening, then becoming partly cloudy. Patchy fog after midnight. Lows in the mid 60s. South winds around 5 mph. .FRIDAY...Partly sunny. Areas of fog in the morning. Showers likely with a chance of thunderstorms in the afternoon. Humid with highs in the lower 80s. Southwest winds 5 to 10 mph. Chance of rain 70 percent."
+  }
+ },
+ "alo/2026-08-16": {
+  "earlier": {
+   "sent": "2026-08-15T08:04:00",
+   "issue": "2026-08-15T08:02:00",
+   "zone_issue": "2026-08-15T08:02:00",
+   "text": ".TONIGHT...Mostly cloudy. A chance of showers and thunderstorms, mainly in the evening. Humid with lows in the upper 60s. West winds around 5 mph. Chance of rain 50 percent. .SUNDAY...Partly sunny. Humid with highs around 80. Northwest winds 10 to 15 mph."
+  },
+  "current": {
+   "sent": "2026-08-15T23:09:00",
+   "issue": "2026-08-15T23:07:00",
+   "zone_issue": "2026-08-15T23:07:00",
+   "text": ".TONIGHT...Mostly cloudy with a chance of showers and thunderstorms. Lows in the upper 60s. West winds around 5 mph. Chance of rain 50 percent. .SUNDAY...Mostly sunny. Humid with highs in the upper 70s. Northwest winds 10 to 15 mph."
+  }
+ },
+ "alo/2026-08-25": {
+  "earlier": {
+   "sent": "2026-08-24T07:19:00",
+   "issue": "2026-08-24T07:17:00",
+   "zone_issue": "2026-08-24T07:17:00",
+   "text": ".TONIGHT...Partly cloudy. Lows in the lower 60s. South winds around 5 mph. .TUESDAY...Mostly sunny. Highs in the lower 80s. South winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-08-24T23:09:00",
+   "issue": "2026-08-24T23:07:00",
+   "zone_issue": "2026-08-24T23:07:00",
+   "text": ".TONIGHT...Partly cloudy this evening, then becoming mostly cloudy. Lows in the lower 60s. Southeast winds around 5 mph. .TUESDAY...Mostly sunny. Humid with highs in the lower 80s. South winds 5 to 10 mph."
+  }
+ },
+ "alo/2026-09-12": {
+  "earlier": {
+   "sent": "2026-09-11T07:24:00",
+   "issue": "2026-09-11T07:22:00",
+   "zone_issue": "2026-09-11T07:22:00",
+   "text": ".TONIGHT...Partly cloudy. A chance of showers with a slight chance of thunderstorms after midnight. Lows in the mid 60s. South winds 10 to 15 mph. Chance of rain 30 percent. .SATURDAY...Mostly sunny. A slight chance of showers in the morning. Highs in the upper 70s. West winds 10 to 15 mph, becoming north in the afternoon. Chance of rain 20 percent."
+  },
+  "current": {
+   "sent": "2026-09-11T22:51:00",
+   "issue": "2026-09-11T22:48:00",
+   "zone_issue": "2026-09-11T22:48:00",
+   "text": ".TONIGHT...Partly cloudy. A slight chance of showers and thunderstorms after midnight. Lows in the mid 60s. South winds 10 to 15 mph. Chance of rain 20 percent. .SATURDAY...Mostly sunny. Highs in the upper 70s. West winds 10 to 15 mph, becoming north in the afternoon."
+  }
+ },
+ "alo/2026-09-21": {
+  "earlier": {
+   "sent": "2026-09-20T07:15:00",
+   "issue": "2026-09-20T07:13:00",
+   "zone_issue": "2026-09-20T07:13:00",
+   "text": ".TONIGHT...Cloudy. A chance of showers with a slight chance of drizzle after midnight. Lows in the lower 50s. Northeast winds 10 to 15 mph with gusts up to 25 mph. Chance of rain 50 percent. .MONDAY...Cloudy. Showers likely, mainly in the morning. Highs in the lower 60s. Northeast winds 10 to 15 mph with gusts up to 25 mph. Chance of rain 70 percent."
+  },
+  "current": {
+   "sent": "2026-09-20T23:06:00",
+   "issue": "2026-09-20T23:03:00",
+   "zone_issue": "2026-09-20T23:03:00",
+   "text": ".TONIGHT...Cloudy. A chance of showers after midnight. Lows in the mid 50s. Northeast winds 10 to 15 mph. Chance of rain 50 percent. .MONDAY...Cloudy. Showers likely in the morning, then a chance of showers with a slight chance of thunderstorms in the afternoon. Highs in the lower 60s. Northeast winds 10 to 15 mph. Chance of rain 70 percent."
+  }
+ },
+ "alo/2026-09-30": {
+  "earlier": {
+   "sent": "2026-09-29T08:50:00",
+   "issue": "2026-09-29T08:48:00",
+   "zone_issue": "2026-09-29T08:48:00",
+   "text": ".TONIGHT...A slight chance of thunderstorms. Showers likely. Some thunderstorms may produce heavy rainfall. Lows in the lower 60s. South winds 5 to 10 mph. Chance of rain 70 percent. .WEDNESDAY...Showers likely with a slight chance of thunderstorms in the morning, then showers in the afternoon. Some thunderstorms may produce heavy rainfall in the morning. Humid with highs around 70. South winds 5 to 10 mph with gusts up to 20 mph. Chance of rain near 100 percent."
+  },
+  "current": {
+   "sent": "2026-09-29T23:55:00",
+   "issue": "2026-09-29T23:53:00",
+   "zone_issue": "2026-09-29T23:53:00",
+   "text": ".TONIGHT...A slight chance of thunderstorms. Showers likely. Some thunderstorms may produce heavy rainfall. Near steady temperature in the mid 60s. South winds 5 to 10 mph. Chance of rain 70 percent. .WEDNESDAY...Cloudy. A chance of showers in the morning, then showers likely in the afternoon. Humid with highs in the lower 70s. South winds around 5 mph. Chance of rain 70 percent."
+  }
+ },
+ "alo/2026-10-09": {
+  "earlier": {
+   "sent": "2026-10-08T08:39:00",
+   "issue": "2026-10-08T08:37:00",
+   "zone_issue": "2026-10-08T08:37:00",
+   "text": ".TONIGHT...Partly cloudy in the evening, then mostly cloudy with a slight chance of showers and thunderstorms after midnight. Lows in the lower 50s. Southeast winds around 5 mph. Chance of rain 20 percent. .FRIDAY...Partly sunny with a chance of showers with a slight chance of thunderstorms in the morning, then sunny in the afternoon. Highs in the upper 70s. Southeast winds 10 to 15 mph. Chance of rain 50 percent."
+  },
+  "current": {
+   "sent": "2026-10-08T23:14:00",
+   "issue": "2026-10-08T23:13:00",
+   "zone_issue": "2026-10-08T23:13:00",
+   "text": ".TONIGHT...Partly cloudy this evening, then mostly cloudy with showers likely with a slight chance of thunderstorms after midnight. Lows in the mid 50s. East winds around 5 mph. Chance of rain 70 percent. .FRIDAY...Mostly cloudy with showers likely with a slight chance of thunderstorms in the morning, then mostly sunny in the afternoon. Highs in the mid 70s. Southeast winds 10 to 15 mph. Chance of rain 60 percent."
+  }
+ },
+ "alo/2026-10-18": {
+  "earlier": {
+   "sent": "2026-10-17T07:30:00",
+   "issue": "2026-10-17T07:28:00",
+   "zone_issue": "2026-10-17T07:28:00",
+   "text": ".TONIGHT...Clear. Lows around 40. South winds 10 to 15 mph. .SUNDAY...Sunny. Highs in the mid 60s. South winds 15 to 20 mph."
+  },
+  "current": {
+   "sent": "2026-10-17T19:51:00",
+   "issue": "2026-10-17T19:48:00",
+   "zone_issue": "2026-10-17T19:48:00",
+   "text": ".TONIGHT...Clear. Lows around 40. South winds 10 to 15 mph. .SUNDAY...Sunny. Highs in the mid 60s. South winds 15 to 20 mph."
+  }
+ },
+ "alo/2026-10-27": {
+  "earlier": {
+   "sent": "2026-10-26T07:19:00",
+   "issue": "2026-10-26T07:17:00",
+   "zone_issue": "2026-10-26T07:17:00",
+   "text": ".TONIGHT...Mostly cloudy. Lows around 50. East winds 10 to 15 mph. .TUESDAY...Mostly cloudy in the morning, then becoming partly sunny. Highs in the upper 60s. South winds 10 to 15 mph."
+  },
+  "current": {
+   "sent": "2026-10-26T22:24:00",
+   "issue": "2026-10-26T22:22:00",
+   "zone_issue": "2026-10-26T22:23:00",
+   "text": ".TONIGHT...Mostly cloudy. Lows in the upper 40s. East winds 10 to 15 mph. .TUESDAY...Mostly cloudy. Highs around 70. South winds 10 to 15 mph."
+  }
+ },
+ "alo/2026-11-05": {
+  "earlier": {
+   "sent": "2026-11-04T10:04:00",
+   "issue": "2026-11-04T10:03:00",
+   "zone_issue": "2026-11-04T10:03:00",
+   "text": ".TONIGHT...Cloudy with a 50 percent chance of showers. Lows in the mid 40s. West winds around 15 mph with gusts up to 25 mph. .THURSDAY...Cloudy with a 50 percent chance of showers. Highs in the lower 50s. Northwest winds 10 to 15 mph."
+  },
+  "current": {
+   "sent": "2026-11-04T23:09:00",
+   "issue": "2026-11-04T23:07:00",
+   "zone_issue": "2026-11-04T23:07:00",
+   "text": ".TONIGHT...Cloudy with a 50 percent chance of showers. Near steady temperature in the mid 40s. West winds 10 to 15 mph with gusts up to 25 mph. .THURSDAY...Cloudy. A chance of showers, mainly in the morning. Highs around 50. Northwest winds 10 to 15 mph with gusts up to 25 mph. Chance of rain 30 percent."
+  }
+ },
+ "alo/2026-11-14": {
+  "earlier": {
+   "sent": "2026-11-13T10:46:00",
+   "issue": "2026-11-13T10:44:00",
+   "zone_issue": "2026-11-13T10:44:00",
+   "text": ".TONIGHT...Mostly clear. Lows in the lower 20s. North winds around 5 mph. .SATURDAY...Sunny. Highs in the mid 40s. Light and variable winds."
+  },
+  "current": {
+   "sent": "2026-11-13T22:55:00",
+   "issue": "2026-11-13T22:53:00",
+   "zone_issue": "2026-11-13T22:53:00",
+   "text": ".TONIGHT...Mostly clear. Lows in the lower 20s. North winds around 5 mph. .SATURDAY...Sunny. Highs in the mid 40s. Light and variable winds."
+  }
+ },
+ "alo/2026-11-23": {
+  "earlier": {
+   "sent": "2026-11-22T09:45:00",
+   "issue": "2026-11-22T09:43:00",
+   "zone_issue": "2026-11-22T09:43:00",
+   "text": ".TONIGHT...Mostly clear. Cooler with lows in the mid 20s. Northwest winds 10 to 15 mph. .MONDAY...Sunny. Highs in the mid 30s. Northwest winds 10 to 15 mph."
+  },
+  "current": {
+   "sent": "2026-11-22T23:49:00",
+   "issue": "2026-11-22T23:47:00",
+   "zone_issue": "2026-11-22T23:47:00",
+   "text": ".TONIGHT...Partly cloudy this evening, then becoming mostly cloudy. Cooler with lows in the lower 20s. Northwest winds 10 to 15 mph with gusts up to 25 mph. .MONDAY...Mostly sunny. Highs in the mid 30s. Northwest winds 10 to 15 mph."
+  }
+ },
+ "mcw/2025-12-07": {
+  "earlier": {
+   "sent": "2025-12-06T08:46:00",
+   "issue": "2025-12-06T08:44:00",
+   "zone_issue": "2025-12-06T08:44:00",
+   "text": ".TONIGHT...Snow, mainly in the evening. Snow may be heavy at times in the evening. Additional snow accumulation of 4 to 6 inches. Total snow accumulation 6 to 8 inches. Lows around 5 above. Northeast winds 10 to 15 mph. Chance of snow near 100 percent. .SUNDAY...Mostly sunny. Highs around 10 above. Temperature falling to around 4 above in the afternoon. North winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2025-12-06T22:55:00",
+   "issue": "2025-12-06T22:53:00",
+   "zone_issue": "2025-12-06T22:53:00",
+   "text": ".TONIGHT...Snow, mainly this evening. Snow may be heavy at times this evening. Additional snow accumulation of 3 to 5 inches. Total snow accumulation 4 to 6 inches. Lows zero to 5 above zero. Southeast winds 5 to 10 mph, becoming northeast with gusts up to 20 mph. Chance of snow near 100 percent. .SUNDAY...Mostly sunny. Cooler with highs around 9 above. North winds 5 to 10 mph."
+  }
+ },
+ "mcw/2025-12-16": {
+  "earlier": {
+   "sent": "2025-12-15T08:49:00",
+   "issue": "2025-12-15T08:47:00",
+   "zone_issue": "2025-12-15T08:47:00",
+   "text": ".TONIGHT...Mostly cloudy. Patchy fog in the evening, then areas of fog after midnight. Not as cool with lows around 14. Southwest winds 5 to 10 mph. .TUESDAY...Patchy fog in the morning. Partly sunny. Highs in the upper 30s. Southwest winds 10 to 15 mph."
+  },
+  "current": {
+   "sent": "2025-12-15T23:04:00",
+   "issue": "2025-12-15T23:02:00",
+   "zone_issue": "2025-12-15T23:02:00",
+   "text": ".TONIGHT...Partly cloudy early, then becoming mostly cloudy. Patchy fog this evening. Areas of fog and freezing fog after midnight. Not as cool with lows 10 to 15. West winds around 5 mph, becoming south after midnight. .TUESDAY...Patchy fog in the morning. Partly sunny. Highs in the upper 30s. Southwest winds 10 to 15 mph."
+  }
+ },
+ "mcw/2025-12-25": {
+  "earlier": {
+   "sent": "2025-12-24T08:15:00",
+   "issue": "2025-12-24T08:13:00",
+   "zone_issue": "2025-12-24T08:13:00",
+   "text": ".TONIGHT...Cloudy. Areas of fog. Areas of freezing fog after midnight. Near steady temperature in the lower 30s. Light and variable winds, becoming northeast around 5 mph after midnight. .CHRISTMAS DAY...Mostly cloudy. Patchy fog. Highs in the mid 30s. East winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2025-12-24T23:54:00",
+   "issue": "2025-12-24T23:52:00",
+   "zone_issue": "2025-12-24T23:52:00",
+   "text": ".TONIGHT...Cloudy. Areas of fog. Near steady temperature in the mid 30s. Light and variable winds, becoming northeast around 5 mph after midnight. .CHRISTMAS DAY...Patchy fog in the morning. Cloudy. Near steady temperature in the mid 30s. East winds 5 to 10 mph."
+  }
+ },
+ "mcw/2026-01-03": {
+  "earlier": {
+   "sent": "2026-01-02T09:09:00",
+   "issue": "2026-01-02T09:07:00",
+   "zone_issue": "2026-01-02T09:07:00",
+   "text": ".TONIGHT...Mostly cloudy. Near steady temperature around 15. Northeast winds around 5 mph. .SATURDAY...Mostly cloudy in the morning, then becoming partly sunny. Highs in the mid 20s. West winds around 5 mph."
+  },
+  "current": {
+   "sent": "2026-01-02T23:05:00",
+   "issue": "2026-01-02T23:03:00",
+   "zone_issue": "2026-01-02T23:03:00",
+   "text": ".TONIGHT...Cloudy. A chance of flurries. Near steady temperature around 15. North winds around 5 mph early, becoming light and variable. .SATURDAY...Mostly cloudy. Highs in the mid 20s. West winds around 5 mph."
+  }
+ },
+ "mcw/2026-01-12": {
+  "earlier": {
+   "sent": "2026-01-11T08:46:00",
+   "issue": "2026-01-11T08:44:00",
+   "zone_issue": "2026-01-11T08:44:00",
+   "text": ".TONIGHT...Mostly clear in the evening, then becoming mostly cloudy. Near steady temperature in the upper 20s. West winds 10 to 15 mph. .MONDAY...Mostly sunny. Highs in the lower 40s. West winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-01-11T23:09:00",
+   "issue": "2026-01-11T23:07:00",
+   "zone_issue": "2026-01-11T23:07:00",
+   "text": ".TONIGHT...Mostly clear this evening, then becoming mostly cloudy. Near steady temperature in the mid 20s. Southwest winds 10 to 15 mph, becoming west after midnight. .MONDAY...Partly sunny in the morning, then clearing. Patchy fog in the morning. Highs in the lower 40s. West winds 5 to 10 mph."
+  }
+ },
+ "mcw/2026-01-21": {
+  "earlier": {
+   "sent": "2026-01-20T08:50:00",
+   "issue": "2026-01-20T08:47:00",
+   "zone_issue": "2026-01-20T08:48:00",
+   "text": ".TONIGHT...Snow, mainly in the evening. Snow accumulation of 1 to 3 inches. Not as cool with lows around 10 above. Southeast winds around 5 mph, becoming northwest after midnight. Chance of snow near 100 percent. .WEDNESDAY...Partly sunny. A chance of snow showers in the afternoon. Patchy blowing snow in the afternoon. Additional snow accumulation around an inch possible. Total snow accumulation 3 to 5 inches. Breezy with highs in the upper 20s. West winds 10 to 15 mph, increasing to 15 to 25 mph in the afternoon. Chance of snow 50 percent."
+  },
+  "current": {
+   "sent": "2026-01-20T23:49:00",
+   "issue": "2026-01-20T23:47:00",
+   "zone_issue": "2026-01-20T23:47:00",
+   "text": ".TONIGHT...Snow, mainly this evening. Snow accumulation of 1 to 3 inches. Not as cool. Near steady temperature around 12. South winds around 5 mph, becoming west after midnight. Chance of snow near 100 percent. .WEDNESDAY...Mostly sunny in the morning, then mostly cloudy with snow in the afternoon. Areas of blowing snow in the afternoon. Additional snow accumulation around an inch. Total snow accumulation around 3 inches. Windy with highs in the upper 20s. West winds 10 to 15 mph, increasing to 20 to 30 mph with gusts up to 40 mph in the afternoon. Chance of snow 90 percent."
+  }
+ },
+ "mcw/2026-01-30": {
+  "earlier": {
+   "sent": "2026-01-29T09:20:00",
+   "issue": "2026-01-29T09:18:00",
+   "zone_issue": "2026-01-29T09:18:00",
+   "text": ".TONIGHT...Mostly clear in the evening, then becoming partly cloudy. Cold with lows around 4 below. North winds around 5 mph. .FRIDAY...Mostly sunny. Highs around 8 above. North winds 10 to 15 mph. Wind chill values as low as 20 below."
+  },
+  "current": {
+   "sent": "2026-01-29T21:07:00",
+   "issue": "2026-01-29T21:04:00",
+   "zone_issue": "2026-01-29T21:04:00",
+   "text": ".TONIGHT...Mostly clear this evening, then becoming partly cloudy. Cold with lows 5 below to 10 below zero. North winds 5 to 10 mph. .FRIDAY...Mostly sunny. Highs around 8 above. North winds 10 to 15 mph with gusts up to 25 mph. Wind chill values as low as 21 below."
+  }
+ },
+ "mcw/2026-02-08": {
+  "earlier": {
+   "sent": "2026-02-07T08:13:00",
+   "issue": "2026-02-07T08:10:00",
+   "zone_issue": "2026-02-07T08:10:00",
+   "text": ".TONIGHT...Mostly cloudy. Lows in the lower 20s. Southeast winds 10 to 15 mph. .SUNDAY...Mostly sunny. Highs in the mid 30s. Southeast winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-02-07T21:27:00",
+   "issue": "2026-02-07T21:24:00",
+   "zone_issue": "2026-02-07T21:24:00",
+   "text": ".TONIGHT...Mostly cloudy. Lows in the lower 20s. Southeast winds 10 to 15 mph with gusts up to 25 mph. .SUNDAY...Mostly sunny. Highs in the mid 30s. Southeast winds 5 to 10 mph."
+  }
+ },
+ "mcw/2026-02-17": {
+  "earlier": {
+   "sent": "2026-02-16T08:49:00",
+   "issue": "2026-02-16T08:47:00",
+   "zone_issue": "2026-02-16T08:47:00",
+   "text": ".TONIGHT...Partly cloudy in the evening, then becoming mostly cloudy. Lows in the upper 30s. East winds 5 to 10 mph. .TUESDAY...Mostly cloudy in the morning, then becoming partly sunny. Breezy with highs in the upper 50s. Southeast winds 15 to 25 mph."
+  },
+  "current": {
+   "sent": "2026-02-16T21:19:00",
+   "issue": "2026-02-16T21:17:00",
+   "zone_issue": "2026-02-16T21:17:00",
+   "text": ".TONIGHT...Partly cloudy. Lows in the upper 30s. East winds 5 to 10 mph. .TUESDAY...Mostly cloudy in the morning, then becoming partly sunny. Breezy with highs in the upper 50s. Southeast winds 15 to 25 mph with gusts up to 35 mph."
+  }
+ },
+ "mcw/2026-02-26": {
+  "earlier": {
+   "sent": "2026-02-25T10:27:00",
+   "issue": "2026-02-25T10:25:00",
+   "zone_issue": "2026-02-25T10:25:00",
+   "text": ".TONIGHT...Mostly cloudy. Lows around 19. South winds 5 to 10 mph. .THURSDAY...Partly sunny in the morning, then clearing. Highs in the lower 40s. Southwest winds 10 to 15 mph."
+  },
+  "current": {
+   "sent": "2026-02-25T23:10:00",
+   "issue": "2026-02-25T23:08:00",
+   "zone_issue": "2026-02-25T23:08:00",
+   "text": ".TONIGHT...Mostly cloudy. Lows around 19. Southwest winds 5 to 10 mph. .THURSDAY...Partly sunny in the morning, then clearing. Highs in the lower 40s. Southwest winds 10 to 15 mph."
+  }
+ },
+ "mcw/2026-03-07": {
+  "earlier": {
+   "sent": "2026-03-06T08:15:00",
+   "issue": "2026-03-06T08:13:00",
+   "zone_issue": "2026-03-06T08:13:00",
+   "text": ".TONIGHT...Rain showers with a chance of thunderstorms in the evening, then rain showers, a slight chance of thunderstorms and freezing rain after midnight. Lows in the lower 30s. Southwest winds 10 to 15 mph, becoming northwest 15 to 20 mph after midnight. Chance of precipitation near 100 percent. .SATURDAY...Mostly cloudy in the morning, then clearing. Cooler with highs in the mid 40s. Northwest winds 15 to 20 mph."
+  },
+  "current": {
+   "sent": "2026-03-06T23:20:00",
+   "issue": "2026-03-06T23:18:00",
+   "zone_issue": "2026-03-06T23:18:00",
+   "text": ".TONIGHT...Rain and thunderstorms. Lows in the lower 30s. Northwest winds 15 to 20 mph with gusts up to 30 mph. Chance of rain 80 percent. .SATURDAY...Mostly cloudy in the morning, then clearing. Cooler with highs in the mid 40s. Northwest winds 15 to 20 mph with gusts up to 30 mph."
+  }
+ },
+ "mcw/2026-03-16": {
+  "earlier": {
+   "sent": "2026-03-15T08:07:00",
+   "issue": "2026-03-15T08:03:00",
+   "zone_issue": "2026-03-15T08:03:00",
+   "text": ".TONIGHT...Snow. Blowing snow. Visibility one quarter mile or less at times. Additional snow accumulation of 2 to 4 inches. Total snow accumulation 4 to 6 inches. Strong winds and much cooler with lows around 2 above. Northwest winds 35 to 45 mph with gusts up to 60 mph. Chance of snow near 100 percent. Wind chill values as low as 20 below. .MONDAY...Partly sunny. Blowing snow in the morning, then patchy blowing snow in the afternoon with visibility one quarter mile or less at times. Very windy and much cooler with highs around 11. Northwest winds 25 to 35 mph. Wind chill values as low as 24 below."
+  },
+  "current": {
+   "sent": "2026-03-15T23:07:00",
+   "issue": "2026-03-15T23:04:00",
+   "zone_issue": "2026-03-15T23:04:00",
+   "text": ".TONIGHT...Snow, mainly this evening. Blowing snow. Visibility one quarter mile or less at times. Additional snow accumulation of 2 to 4 inches. Total snow accumulation 5 to 6 inches. Very windy and much cooler with lows around 2 above. Northwest winds 35 to 40 mph with gusts up to 55 mph. Chance of snow near 100 percent. Wind chill values as low as 21 below. .MONDAY...Partly sunny. Blowing snow in the morning, then areas of blowing snow in the afternoon with visibility one quarter mile or less at times. Very windy and much cooler with highs around 10 above. Northwest winds 25 to 35 mph with gusts up to 45 mph. Wind chill values as low as 24 below."
+  }
+ },
+ "mcw/2026-03-25": {
+  "earlier": {
+   "sent": "2026-03-24T07:09:00",
+   "issue": "2026-03-24T07:07:00",
+   "zone_issue": "2026-03-24T07:07:00",
+   "text": ".TONIGHT...Partly cloudy. Lows in the upper 30s. South winds 5 to 10 mph. .WEDNESDAY...Partly sunny. Not as cool with highs around 70. Southwest winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-03-24T21:24:00",
+   "issue": "2026-03-24T21:23:00",
+   "zone_issue": "2026-03-24T21:23:00",
+   "text": ".TONIGHT...Partly sunny early, then becoming partly cloudy. Lows in the upper 30s. Southeast winds 5 to 10 mph. .WEDNESDAY...Mostly sunny. Not as cool with highs in the lower 70s. Southwest winds 5 to 10 mph."
+  }
+ },
+ "mcw/2026-04-12": {
+  "earlier": {
+   "sent": "2026-04-11T08:15:00",
+   "issue": "2026-04-11T08:12:00",
+   "zone_issue": "2026-04-11T08:12:00",
+   "text": ".TONIGHT...Cloudy with a chance of thunderstorms. A chance of showers in the evening, then showers likely after midnight. Not as cool with lows in the upper 40s. Temperature rising into the mid 50s after midnight. South winds around 20 mph with gusts up to 30 mph. Chance of rain 60 percent. .SUNDAY...Mostly cloudy with a chance of showers. A chance of thunderstorms, mainly in the morning. Windy and not as cool with highs in the lower 70s. South winds 20 to 30 mph. Chance of rain 50 percent."
+  },
+  "current": {
+   "sent": "2026-04-11T23:29:00",
+   "issue": "2026-04-11T23:27:00",
+   "zone_issue": "2026-04-11T23:27:00",
+   "text": ".TONIGHT...Mostly cloudy with a chance of thunderstorms. A chance of showers. Lows around 50. Temperature rising into the upper 50s after midnight. South winds 15 to 20 mph with gusts up to 30 mph. Chance of rain 50 percent. .SUNDAY...Mostly cloudy with a chance of showers and thunderstorms. Windy and not as cool. More humid with highs in the mid 70s. Southwest winds 20 to 30 mph. Chance of rain 40 percent."
+  }
+ },
+ "mcw/2026-04-30": {
+  "earlier": {
+   "sent": "2026-04-29T09:49:00",
+   "issue": "2026-04-29T09:47:00",
+   "zone_issue": "2026-04-29T09:47:00",
+   "text": ".TONIGHT...Partly cloudy. A slight chance of showers in the evening. Lows in the mid 30s. Northwest winds 5 to 10 mph. Chance of rain 20 percent. .THURSDAY...Mostly sunny. Highs in the lower 50s. Northwest winds 10 to 15 mph."
+  },
+  "current": {
+   "sent": "2026-04-29T23:09:00",
+   "issue": "2026-04-29T23:07:00",
+   "zone_issue": "2026-04-29T23:07:00",
+   "text": ".TONIGHT...Partly cloudy this evening, then mostly cloudy with a slight chance of showers after midnight. Lows in the upper 30s. Northwest winds 5 to 10 mph. Chance of rain 20 percent. .THURSDAY...Partly sunny. A chance of showers in the morning. Highs in the mid 50s. North winds 10 to 15 mph. Chance of rain 30 percent."
+  }
+ },
+ "mcw/2026-05-09": {
+  "earlier": {
+   "sent": "2026-05-08T07:10:00",
+   "issue": "2026-05-08T07:08:00",
+   "zone_issue": "2026-05-08T07:08:00",
+   "text": ".TONIGHT...Partly cloudy in the evening, then clearing. Lows in the mid 40s. West winds 10 to 15 mph, diminishing to around 5 mph after midnight. .SATURDAY...Mostly sunny. Highs in the upper 60s. Northwest winds 15 to 20 mph."
+  },
+  "current": {
+   "sent": "2026-05-08T23:01:00",
+   "issue": "2026-05-08T22:59:00",
+   "zone_issue": "2026-05-08T22:59:00",
+   "text": ".TONIGHT...Mostly cloudy with a chance of sprinkles this evening, then mostly clear after midnight. Lows in the lower 40s. West winds 5 to 10 mph. .SATURDAY...Mostly sunny. Highs in the upper 60s. Northwest winds 15 to 20 mph with gusts up to 30 mph."
+  }
+ },
+ "mcw/2026-05-27": {
+  "earlier": {
+   "sent": "2026-05-26T08:39:00",
+   "issue": "2026-05-26T08:37:00",
+   "zone_issue": "2026-05-26T08:37:00",
+   "text": ".TONIGHT...Mostly clear in the evening, then becoming partly cloudy. A chance of showers. A slight chance of thunderstorms in the evening, then a chance of thunderstorms after midnight. Lows in the upper 50s. South winds 5 to 10 mph. Chance of rain 40 percent. .WEDNESDAY...Partly sunny in the morning, then clearing. A slight chance of showers and thunderstorms. Highs in the upper 80s. Northwest winds around 5 mph. Chance of rain 20 percent."
+  },
+  "current": {
+   "sent": "2026-05-26T22:46:00",
+   "issue": "2026-05-26T22:44:00",
+   "zone_issue": "2026-05-26T22:44:00",
+   "text": ".TONIGHT...Partly cloudy this evening, then becoming mostly cloudy. A chance of showers. A chance of thunderstorms, mainly this evening. Lows in the upper 50s. South winds around 5 mph. Chance of rain 50 percent. .WEDNESDAY...Mostly sunny with a slight chance of showers. A slight chance of thunderstorms in the afternoon. Highs in the upper 80s. West winds around 5 mph, becoming northeast in the afternoon. Chance of rain 20 percent."
+  }
+ },
+ "mcw/2026-06-05": {
+  "earlier": {
+   "sent": "2026-06-04T09:00:00",
+   "issue": "2026-06-04T08:58:00",
+   "zone_issue": "2026-06-04T08:58:00",
+   "text": ".TONIGHT...Mostly cloudy with a chance of showers and thunderstorms. Lows in the lower 60s. South winds 5 to 10 mph. Chance of rain 50 percent. .FRIDAY...Mostly sunny. A chance of showers and thunderstorms, mainly in the morning. Highs in the lower 80s. West winds 5 to 10 mph. Chance of rain 40 percent."
+  },
+  "current": {
+   "sent": "2026-06-04T22:35:00",
+   "issue": "2026-06-04T22:33:00",
+   "zone_issue": "2026-06-04T22:33:00",
+   "text": ".TONIGHT...Showers and thunderstorms likely, mainly this evening. Lows in the upper 50s. South winds 5 to 10 mph. Chance of rain 70 percent. .FRIDAY...Partly sunny with a slight chance of showers. A chance of thunderstorms, mainly in the morning. Highs in the mid 80s. Southwest winds 5 to 10 mph. Chance of rain 40 percent."
+  }
+ },
+ "mcw/2026-06-14": {
+  "earlier": {
+   "sent": "2026-06-13T09:04:00",
+   "issue": "2026-06-13T09:03:00",
+   "zone_issue": "2026-06-13T09:03:00",
+   "text": ".TONIGHT...Mostly clear. A slight chance of showers and thunderstorms in the evening. Lows around 50. Northwest winds 10 to 15 mph. Chance of rain 20 percent. .SUNDAY...Sunny. Highs in the lower 70s. Northwest winds 15 to 20 mph."
+  },
+  "current": {
+   "sent": "2026-06-13T20:11:00",
+   "issue": "2026-06-13T20:08:00",
+   "zone_issue": "2026-06-13T20:08:00",
+   "text": ".TONIGHT...Mostly cloudy with a chance of showers and thunderstorms early, then partly cloudy with a chance of thunderstorms with a slight chance of showers this evening. Clear after midnight. Lows in the lower 50s. Northwest winds 5 to 10 mph with gusts up to 20 mph. Chance of rain 40 percent. .SUNDAY...Sunny. Highs in the lower 70s. Northwest winds 15 to 20 mph."
+  }
+ },
+ "mcw/2026-06-23": {
+  "earlier": {
+   "sent": "2026-06-22T07:29:00",
+   "issue": "2026-06-22T07:28:00",
+   "zone_issue": "2026-06-22T07:28:00",
+   "text": ".TONIGHT...Partly cloudy. Lows in the mid 50s. Southeast winds around 5 mph. .TUESDAY...Mostly sunny in the morning, then mostly cloudy with a slight chance of showers and thunderstorms in the afternoon. Highs in the upper 70s. South winds 10 to 15 mph. Chance of rain 20 percent."
+  },
+  "current": {
+   "sent": "2026-06-22T22:55:00",
+   "issue": "2026-06-22T22:53:00",
+   "zone_issue": "2026-06-22T22:53:00",
+   "text": ".TONIGHT...Partly cloudy. Lows in the mid 50s. East winds around 5 mph. .TUESDAY...Partly sunny. Highs in the upper 70s. South winds 10 to 15 mph."
+  }
+ },
+ "mcw/2026-07-02": {
+  "earlier": {
+   "sent": "2026-07-01T08:25:00",
+   "issue": "2026-07-01T08:23:00",
+   "zone_issue": "2026-07-01T08:23:00",
+   "text": ".TONIGHT...Showers and thunderstorms likely in the evening, then showers likely with a chance of thunderstorms after midnight. Humid with lows in the upper 60s. South winds 15 to 20 mph with gusts up to 30 mph, becoming southwest 5 to 10 mph after midnight. Chance of rain 70 percent. .THURSDAY...Partly sunny. A slight chance of showers and thunderstorms in the morning, then a chance of showers and thunderstorms in the afternoon. Humid with highs in the upper 80s. Southwest winds 5 to 10 mph. Chance of rain 40 percent."
+  },
+  "current": {
+   "sent": "2026-07-01T23:50:00",
+   "issue": "2026-07-01T23:48:00",
+   "zone_issue": "2026-07-01T23:48:00",
+   "text": ".TONIGHT...Mostly cloudy. A chance of showers and thunderstorms this evening, then showers and thunderstorms likely after midnight. Some thunderstorms may be severe this evening. Lows in the upper 60s. Southwest winds 10 to 15 mph. Chance of rain 70 percent. .THURSDAY...Mostly cloudy with a slight chance of showers and thunderstorms in the morning, then partly sunny with a chance of showers and thunderstorms in the afternoon. Humid with highs in the upper 80s. South winds 5 to 10 mph. Chance of rain 50 percent."
+  }
+ },
+ "mcw/2026-07-11": {
+  "earlier": {
+   "sent": "2026-07-10T08:30:00",
+   "issue": "2026-07-10T08:28:00",
+   "zone_issue": "2026-07-10T08:28:00",
+   "text": ".TONIGHT...Partly cloudy in the evening, then clearing. Humid with lows in the mid 60s. East winds around 5 mph. .SATURDAY...Sunny with highs in the mid 80s. Southeast winds around 5 mph."
+  },
+  "current": {
+   "sent": "2026-07-10T22:26:00",
+   "issue": "2026-07-10T22:23:00",
+   "zone_issue": "2026-07-10T22:23:00",
+   "text": ".TONIGHT...Mostly cloudy this evening, then becoming partly cloudy. Lows in the mid 60s. East winds around 5 mph. .SATURDAY...Sunny with highs in the mid 80s. East winds around 5 mph."
+  }
+ },
+ "mcw/2026-07-20": {
+  "earlier": {
+   "sent": "2026-07-19T07:47:00",
+   "issue": "2026-07-19T07:45:00",
+   "zone_issue": "2026-07-19T07:45:00",
+   "text": ".TONIGHT...Mostly clear in the evening, then partly cloudy with a chance of thunderstorms with a slight chance of showers after midnight. Patchy smoke. Humid with lows in the mid 60s. South winds 5 to 10 mph. Chance of rain 50 percent. .MONDAY...A chance of thunderstorms. Showers likely. Humid with highs in the lower 90s. Southwest winds 10 to 15 mph. Chance of rain 70 percent. Heat index values up to 104 in the afternoon."
+  },
+  "current": {
+   "sent": "2026-07-19T23:10:00",
+   "issue": "2026-07-19T23:08:00",
+   "zone_issue": "2026-07-19T23:08:00",
+   "text": ".TONIGHT...Partly cloudy. Patchy smoke. A slight chance of showers and thunderstorms after midnight. Lows in the mid 60s. Southeast winds 5 to 10 mph. Chance of rain 20 percent. .MONDAY...Mostly sunny with a chance of showers and thunderstorms. Humid with highs in the mid 90s. Southwest winds 10 to 15 mph with gusts up to 25 mph. Chance of rain 50 percent. Heat index values up to 105 in the afternoon."
+  }
+ },
+ "mcw/2026-07-29": {
+  "earlier": {
+   "sent": "2026-07-28T08:29:00",
+   "issue": "2026-07-28T08:27:00",
+   "zone_issue": "2026-07-28T08:27:00",
+   "text": ".TONIGHT...Partly cloudy. Humid with lows in the mid 60s. Southeast winds around 5 mph. .WEDNESDAY...Mostly sunny. Humid with highs in the mid 80s. South winds around 5 mph."
+  },
+  "current": {
+   "sent": "2026-07-28T21:15:00",
+   "issue": "2026-07-28T21:13:00",
+   "zone_issue": "2026-07-28T21:13:00",
+   "text": ".TONIGHT...Mostly clear. Patchy smoke. Humid with lows in the mid 60s. East winds around 5 mph, becoming south after midnight. .WEDNESDAY...Sunny with highs in the upper 80s. South winds around 5 mph."
+  }
+ },
+ "mcw/2026-08-07": {
+  "earlier": {
+   "sent": "2026-08-06T07:48:00",
+   "issue": "2026-08-06T07:45:00",
+   "zone_issue": "2026-08-06T07:45:00",
+   "text": ".TONIGHT...Mostly clear in the evening, then becoming partly cloudy. Lows in the upper 50s. South winds around 5 mph. .FRIDAY...Partly sunny. Patchy fog in the morning. Showers likely with a chance of thunderstorms in the afternoon. Humid with highs in the lower 80s. Southwest winds 5 to 10 mph. Chance of rain 70 percent."
+  },
+  "current": {
+   "sent": "2026-08-06T23:10:00",
+   "issue": "2026-08-06T23:07:00",
+   "zone_issue": "2026-08-06T23:07:00",
+   "text": ".TONIGHT...Mostly clear this evening, then becoming partly cloudy. Areas of fog after midnight. Lows in the lower 60s. South winds around 5 mph. .FRIDAY...Areas of fog in the morning. Mostly cloudy in the morning, then partly sunny with showers likely with a chance of thunderstorms in the afternoon. Humid with highs in the lower 80s. Southwest winds 5 to 10 mph. Chance of rain 70 percent."
+  }
+ },
+ "mcw/2026-08-16": {
+  "earlier": {
+   "sent": "2026-08-15T08:04:00",
+   "issue": "2026-08-15T08:02:00",
+   "zone_issue": "2026-08-15T08:02:00",
+   "text": ".TONIGHT...Mostly cloudy. A chance of showers and thunderstorms in the evening. Humid with lows in the upper 60s. West winds 5 to 10 mph. Chance of rain 50 percent. .SUNDAY...Partly sunny. Humid with highs in the upper 70s. Northwest winds 10 to 15 mph."
+  },
+  "current": {
+   "sent": "2026-08-15T23:09:00",
+   "issue": "2026-08-15T23:07:00",
+   "zone_issue": "2026-08-15T23:07:00",
+   "text": ".TONIGHT...Mostly cloudy. A chance of showers and thunderstorms this evening. Lows in the mid 60s. Southwest winds around 5 mph, becoming northwest after midnight. Chance of rain 50 percent. .SUNDAY...Mostly sunny. Humid with highs in the upper 70s. Northwest winds 10 to 15 mph."
+  }
+ },
+ "mcw/2026-08-25": {
+  "earlier": {
+   "sent": "2026-08-24T07:19:00",
+   "issue": "2026-08-24T07:17:00",
+   "zone_issue": "2026-08-24T07:17:00",
+   "text": ".TONIGHT...Partly cloudy in the evening, then becoming mostly cloudy. Lows in the lower 60s. South winds around 5 mph. .TUESDAY...Partly sunny. Highs in the lower 80s. Southwest winds 5 to 10 mph."
+  },
+  "current": {
+   "sent": "2026-08-24T23:09:00",
+   "issue": "2026-08-24T23:07:00",
+   "zone_issue": "2026-08-24T23:07:00",
+   "text": ".TONIGHT...Partly cloudy this evening, then becoming mostly cloudy. Lows in the lower 60s. South winds around 5 mph. .TUESDAY...Partly sunny. Humid with highs in the lower 80s. South winds 5 to 10 mph."
+  }
+ },
+ "mcw/2026-09-03": {
+  "earlier": {
+   "sent": "2026-09-02T07:57:00",
+   "issue": "2026-09-02T07:55:00",
+   "zone_issue": "2026-09-02T07:55:00",
+   "text": ".TONIGHT...Mostly clear in the evening, then partly cloudy with a chance of showers and thunderstorms after midnight. Humid with lows in the upper 60s. Southeast winds around 5 mph. Chance of rain 40 percent. .THURSDAY...Mostly sunny. Showers likely with a chance of thunderstorms in the morning. Humid with highs in the mid 80s. Southeast winds 5 to 10 mph. Chance of rain 60 percent."
+  },
+  "current": {
+   "sent": "2026-09-02T23:06:00",
+   "issue": "2026-09-02T23:03:00",
+   "zone_issue": "2026-09-02T23:03:00",
+   "text": ".TONIGHT...Mostly clear this evening, then partly cloudy with a slight chance of showers and thunderstorms after midnight. Lows in the upper 60s. South winds around 5 mph. Chance of rain 20 percent. .THURSDAY...Mostly sunny. A chance of showers and thunderstorms in the morning. Humid with highs in the upper 80s. South winds 5 to 10 mph. Chance of rain 30 percent."
+  }
+ },
+ "mcw/2026-09-12": {
+  "earlier": {
+   "sent": "2026-09-11T07:24:00",
+   "issue": "2026-09-11T07:22:00",
+   "zone_issue": "2026-09-11T07:22:00",
+   "text": ".TONIGHT...Partly cloudy. A chance of showers with a slight chance of thunderstorms after midnight. Lows in the mid 60s. South winds 10 to 15 mph with gusts up to 25 mph. Chance of rain 30 percent. .SATURDAY...Mostly sunny. Highs in the upper 70s. Northwest winds 10 to 15 mph with gusts up to 25 mph."
+  },
+  "current": {
+   "sent": "2026-09-11T22:51:00",
+   "issue": "2026-09-11T22:48:00",
+   "zone_issue": "2026-09-11T22:48:00",
+   "text": ".TONIGHT...Partly cloudy. A chance of showers with a slight chance of thunderstorms after midnight. Lows in the lower 60s. South winds 10 to 15 mph with gusts up to 30 mph. Chance of rain 40 percent. .SATURDAY...Mostly sunny. Highs in the upper 70s. Northwest winds 10 to 15 mph with gusts up to 25 mph."
+  }
+ },
+ "mcw/2026-09-21": {
+  "earlier": {
+   "sent": "2026-09-20T07:15:00",
+   "issue": "2026-09-20T07:13:00",
+   "zone_issue": "2026-09-20T07:13:00",
+   "text": ".TONIGHT...Cloudy. A slight chance of drizzle in the evening, then a chance of showers and drizzle after midnight. Lows in the upper 40s. Northeast winds around 10 mph. Chance of rain 50 percent. .MONDAY...Cloudy. Showers likely, mainly in the morning. Highs in the upper 50s. Northeast winds around 10 mph with gusts up to 20 mph. Chance of rain 70 percent."
+  },
+  "current": {
+   "sent": "2026-09-20T23:06:00",
+   "issue": "2026-09-20T23:03:00",
+   "zone_issue": "2026-09-20T23:03:00",
+   "text": ".TONIGHT...Cloudy. A chance of showers after midnight. Lows in the upper 40s. Northeast winds 5 to 10 mph. Chance of rain 50 percent. .MONDAY...Mostly cloudy. Patchy fog in the morning. Showers likely, mainly in the morning. Highs in the upper 50s. Northeast winds around 10 mph. Chance of rain 70 percent."
+  }
+ },
+ "mcw/2026-09-30": {
+  "earlier": {
+   "sent": "2026-09-29T08:50:00",
+   "issue": "2026-09-29T08:48:00",
+   "zone_issue": "2026-09-29T08:48:00",
+   "text": ".TONIGHT...Cloudy with a slight chance of thunderstorms. Showers likely, mainly in the evening. Some thunderstorms may produce heavy rainfall. Near steady temperature in the mid 60s. South winds 5 to 10 mph. Chance of rain 70 percent. .WEDNESDAY...A chance of showers with a slight chance of thunderstorms in the morning, then showers in the afternoon. Some thunderstorms may produce heavy rainfall in the morning. Humid with highs in the lower 70s. South winds around 5 mph. Chance of rain 90 percent."
+  },
+  "current": {
+   "sent": "2026-09-29T23:55:00",
+   "issue": "2026-09-29T23:53:00",
+   "zone_issue": "2026-09-29T23:53:00",
+   "text": ".TONIGHT...Cloudy with a chance of showers with a slight chance of thunderstorms. Some thunderstorms may produce heavy rainfall. Near steady temperature in the lower 60s. South winds 5 to 10 mph. Chance of rain 50 percent. .WEDNESDAY...Cloudy. Patchy fog in the morning. A chance of showers in the afternoon. Humid with highs in the lower 70s. South winds around 5 mph. Chance of rain 50 percent."
+  }
+ },
+ "mcw/2026-10-09": {
+  "earlier": {
+   "sent": "2026-10-08T08:39:00",
+   "issue": "2026-10-08T08:37:00",
+   "zone_issue": "2026-10-08T08:37:00",
+   "text": ".TONIGHT...Partly cloudy in the evening, then mostly cloudy with a slight chance of showers and thunderstorms after midnight. Lows around 50. Southeast winds around 5 mph. Chance of rain 20 percent. .FRIDAY...Partly sunny with a slight chance of showers and thunderstorms in the morning, then sunny in the afternoon. Highs in the mid 70s. Southeast winds 10 to 15 mph. Chance of rain 20 percent."
+  },
+  "current": {
+   "sent": "2026-10-08T23:14:00",
+   "issue": "2026-10-08T23:13:00",
+   "zone_issue": "2026-10-08T23:13:00",
+   "text": ".TONIGHT...Partly cloudy this evening, then mostly cloudy with a chance of showers with a slight chance of thunderstorms after midnight. Lows in the lower 50s. East winds around 5 mph. Chance of rain 50 percent. .FRIDAY...Mostly cloudy with a chance of showers in the morning, then mostly sunny in the afternoon. Highs in the mid 70s. Southeast winds 10 to 15 mph. Chance of rain 40 percent."
+  }
+ },
+ "mcw/2026-10-18": {
+  "earlier": {
+   "sent": "2026-10-17T07:30:00",
+   "issue": "2026-10-17T07:28:00",
+   "zone_issue": "2026-10-17T07:28:00",
+   "text": ".TONIGHT...Clear. Lows in the upper 30s. South winds 10 to 15 mph with gusts up to 25 mph. .SUNDAY...Sunny. Highs in the lower 60s. South winds 15 to 20 mph with gusts up to 30 mph."
+  },
+  "current": {
+   "sent": "2026-10-17T19:51:00",
+   "issue": "2026-10-17T19:48:00",
+   "zone_issue": "2026-10-17T19:48:00",
+   "text": ".TONIGHT...Clear. Lows around 40. South winds 10 to 15 mph with gusts up to 25 mph. .SUNDAY...Sunny. Highs in the mid 60s. South winds 15 to 20 mph with gusts up to 30 mph."
+  }
+ },
+ "mcw/2026-10-27": {
+  "earlier": {
+   "sent": "2026-10-26T07:19:00",
+   "issue": "2026-10-26T07:17:00",
+   "zone_issue": "2026-10-26T07:17:00",
+   "text": ".TONIGHT...Mostly cloudy. A slight chance of showers in the evening, then a chance of showers after midnight. Lows in the upper 40s. Southeast winds 10 to 15 mph. Chance of rain 30 percent. .TUESDAY...Mostly cloudy. A slight chance of showers in the morning. Highs in the upper 60s. South winds 10 to 15 mph. Chance of rain 20 percent."
+  },
+  "current": {
+   "sent": "2026-10-26T22:24:00",
+   "issue": "2026-10-26T22:22:00",
+   "zone_issue": "2026-10-26T22:23:00",
+   "text": ".TONIGHT...Mostly cloudy with a 20 percent chance of showers. Lows in the upper 40s. East winds 10 to 15 mph. .TUESDAY...Mostly cloudy. A slight chance of showers in the morning. Highs in the upper 60s. Southeast winds 10 to 15 mph, becoming south in the afternoon. Chance of rain 20 percent."
+  }
+ },
+ "mcw/2026-11-05": {
+  "earlier": {
+   "sent": "2026-11-04T10:04:00",
+   "issue": "2026-11-04T10:03:00",
+   "zone_issue": "2026-11-04T10:03:00",
+   "text": ".TONIGHT...Cloudy. A chance of showers in the evening, then showers likely after midnight. Near steady temperature in the mid 40s. West winds 10 to 15 mph. Chance of rain 70 percent. .THURSDAY...Cloudy. A chance of showers in the morning. Highs around 50. Northwest winds 10 to 15 mph with gusts up to 25 mph. Chance of rain 50 percent."
+  },
+  "current": {
+   "sent": "2026-11-04T23:09:00",
+   "issue": "2026-11-04T23:07:00",
+   "zone_issue": "2026-11-04T23:07:00",
+   "text": ".TONIGHT...Showers. Near steady temperature in the mid 40s. West winds 10 to 15 mph with gusts up to 25 mph. Chance of rain 90 percent. .THURSDAY...Cloudy. A chance of showers in the morning. Highs in the upper 40s. North winds 10 to 15 mph with gusts up to 25 mph. Chance of rain 30 percent."
+  }
+ },
+ "mcw/2026-11-14": {
+  "earlier": {
+   "sent": "2026-11-13T10:46:00",
+   "issue": "2026-11-13T10:44:00",
+   "zone_issue": "2026-11-13T10:44:00",
+   "text": ".TONIGHT...Mostly clear. Lows around 18. North winds around 5 mph in the evening, becoming light and variable. .SATURDAY...Sunny. Highs in the lower 40s. Light and variable winds, becoming south around 5 mph in the afternoon."
+  },
+  "current": {
+   "sent": "2026-11-13T22:55:00",
+   "issue": "2026-11-13T22:53:00",
+   "zone_issue": "2026-11-13T22:53:00",
+   "text": ".TONIGHT...Clear. Lows in the lower 20s. Northeast winds around 5 mph. .SATURDAY...Sunny. Highs in the lower 40s. Light and variable winds, becoming south around 5 mph in the afternoon."
+  }
+ },
+ "mcw/2026-11-23": {
+  "earlier": {
+   "sent": "2026-11-22T09:45:00",
+   "issue": "2026-11-22T09:43:00",
+   "zone_issue": "2026-11-22T09:43:00",
+   "text": ".TONIGHT...Mostly clear. Cooler with lows around 19. Northwest winds around 10 mph. .MONDAY...Sunny. Highs in the lower 30s. Northwest winds 10 to 15 mph."
+  },
+  "current": {
+   "sent": "2026-11-22T23:49:00",
+   "issue": "2026-11-22T23:47:00",
+   "zone_issue": "2026-11-22T23:47:00",
+   "text": ".TONIGHT...Partly cloudy this evening, then becoming mostly cloudy. Cooler with lows around 18. Northwest winds 10 to 15 mph. .MONDAY...Partly sunny in the morning, then clearing. Highs in the lower 30s. Northwest winds 10 to 15 mph."
+  }
+ }
+}

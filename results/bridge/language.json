@@ -1,0 +1,31 @@
+{
+  "name": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "parameters": 7615616512,
+  "torch": "2.15.0+cu132",
+  "transformers": "5.26.0",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "files": {
+    "models.json": "f3fd2b3b5f3b9da16041ea91ec7c42462eae8cad88c6fd999acae82aa6647ab0",
+    "visibility.py": "d01c48f360a97943c9ad8c2619edb47eaed245dbb2dc368353934731967d802e",
+    "issues.py": "7ceab9a04cf3492e3a36abc0eb050cf19de5791c288fb6d048fcccb486e17c95",
+    "issues.json": "546fc44e774018d0b1f4c9b20095a4f4e645904ae54f11e313b163321ac69067",
+    "language.md": "9426895916a8808f4f26854586c32e7253625851564fdc2880486b92a494ad55",
+    "language_infer.py": "075e7ea303802af7f5085935e6265dc3d6a1a404652035792eea568b14aa380f",
+    "dsm_inputs.json": "622b13965ab606431c28f5e17bfef7fcc2583fd539c406cddbbe123fe0b5b005",
+    "dsm_sun.npz": "96ecc8d7f97c2ca5f733ccff23a2fe12b2fdccd8f1fce3a6598a1ac4fb749bda",
+    "alo_inputs.json": "138c533c55cb86c53ca7ac2b6a2f03fed92c251ce6cbb1134fe65930dc880c13",
+    "alo_sun.npz": "f07bbcea53778f3efc73dcc3430daa9a3ac3682a7edef9109c504d9e4e795682",
+    "mcw_inputs.json": "323284de426775b7cf543e663a8f018be30f9d3dddd1f85b3c3c191e80832158",
+    "mcw_sun.npz": "cba8d2d3c57ea8fac0b3bf0cb5cd612e68749c34fafc5866120c81a673867e2f"
+  },
+  "hash_prompts": "ef544dd235e151503f5d6c8ce8789352612e5555ba2257d5b73994b57905628a",
+  "batch": 8,
+  "seed": 17,
+  "prompts": 3360,
+  "tokens": 1108230,
+  "calls": 420,
+  "seconds": 286.1106102466583,
+  "peak": 15927639040,
+  "output": "70cba1a7da74bc14adf97f1c2c0e3743ff550c7606a83f255c2e756b93b9fe45"
+}

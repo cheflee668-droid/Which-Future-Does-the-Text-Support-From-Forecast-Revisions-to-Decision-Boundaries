@@ -4,7 +4,7 @@
 
 两条通知分别批准不同的需求方案。预期总需求相差 156.7 件，两次最优订货量却都是 1,600 件。这个例子说明，读懂通知、改变预测和改变订货决策是三个可以分别检验的问题。
 
-本仓库对应论文 *How Text Shapes Forecasts and When It Changes Decisions*。方法名 SWiFT 的全称是 Scenario Weighting in Forecasting with Text。SWiFT (Qwen3.5-9B) 表示采用 Qwen3.5-9B 作为冻结读者。Python 包名和命令保留 decisionjev。核心实现位于 [src/decisionjev](src/decisionjev/)，复现实验使用 [scripts](scripts/) 和 [results](results/) 下的入口。
+本仓库对应论文 *Evaluating Language Understanding Through Forecasts and Decisions*。方法名 SWiFT 的全称是 Scenario Weighting in Forecasting with Text。SWiFT (Qwen3.5-9B) 表示采用 Qwen3.5-9B 作为冻结读者。Python 包名和命令保留 decisionjev。核心实现位于 [src/decisionjev](src/decisionjev/)，复现实验使用 [scripts](scripts/) 和 [results](results/) 下的入口。
 
 ## 在本地运行
 
@@ -17,7 +17,7 @@ python examples/first_pair.py
 python -m pytest -q
 ~~~
 
-`verify` 检查 105 份归档文件。示例会打印两条原始通知、Qwen3.5-9B 选中的方案，以及两次建议订货量。
+`verify` 检查 112 份归档文件。示例会打印两条原始通知、Qwen3.5-9B 选中的方案，以及两次建议订货量。
 
 ## 复现实验
 
@@ -54,6 +54,18 @@ python results/bridge/wit.py
 ~~~
 
 [库存实验](results/full/)覆盖两种读取器、两个数值预测模型、改写和 Dispatch 迁移。[天气实验](results/bridge/)使用得梅因最早的 20 个日期确定修正幅度，随后分别评估得梅因 40 天、滑铁卢 35 天、梅森城 37 天。三个站点存在日期重合。相对纯数值基线，未在提示中标明基线的 SWiFT 在留出站点梅森城将 MSE 从 19.81 降至 14.01，将模拟规划后悔值从 11.09 降至 6.72。直接提取公告温度区间的规则在该站点表现更好。
+
+## 答案不变时，决策会变吗？
+
+~~~bash
+python results/bridge/language_score.py
+python results/bridge/contrast.py
+python results/bridge/language_table.py
+~~~
+
+在 40 个日期、112 个站点案例中，每个案例都包含预测起点前发布的两版真实公报。交换显示顺序后，24 个案例至少有一个随机种子的规划决策发生变化。其中 12 个案例的两个首选温度均未改变。另有 6 个案例的首选答案变化，三个种子的决策均不变。[实验说明](results/bridge/README.md)给出了原文核对、增强规则、删除温度描述和逐日配对检验的方法。这些探索性对照复用了原来的评测日期。
+
+每对库存通知的方案记录和词频相同。只使用这些特征，等权策略能达到共同订单的最低期望成本。使用 Chronos-Bolt 时，9B 读取器根据授权关系选择方案，使原始通知上的期望超额成本从 1.794 降至 0.237。基于实际模拟需求的后悔值另行计算。
 
 ## 订货策略和时间评估
 
