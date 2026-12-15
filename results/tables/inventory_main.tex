@@ -1,0 +1,21 @@
+\begin{table*}[!t]
+\centering\footnotesize
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrrrrrr@{}}
+\toprule
+& & & & & \multicolumn{2}{c}{SWiFT} & \multicolumn{2}{c}{Classification} & \multicolumn{2}{c}{With switches} \\
+\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+Paths & Notices & Equal & Gold & LoRA & 2B & 9B & 2B & 9B & 2B & 9B \\
+\midrule
+Bolt & Original & 4.25 & 2.30 & 2.67 & 2.78 & 2.43 & 2.57 & 2.49 & 2.59 & 2.52 \\
+Bolt & Rewritten & 4.25 & 2.30 & 3.80 & 3.49 & 2.70 & 3.01 & 2.80 & 3.08 & 2.79 \\
+Bolt & Dispatch & 24.62 & 24.57 & 24.03 & 22.99 & 25.37 & 23.56 & 26.43 & 24.16 & 27.15 \\
+\midrule
+Sundial & Original & 3.26 & 1.86 & 2.47 & 2.08 & 2.07 & 2.14 & 2.02 & 2.08 & 2.02 \\
+Sundial & Rewritten & 3.26 & 1.86 & 3.52 & 3.02 & 2.62 & 2.75 & 2.57 & 2.84 & 2.67 \\
+Sundial & Dispatch & 13.21 & 14.31 & 14.48 & 13.80 & 13.78 & 13.78 & 16.36 & 13.86 & 16.36 \\
+\bottomrule
+\end{tabular*}
+\caption{\textbf{How much is the ruling worth?} Mean realized regret with stated event probabilities. Equal mixes the two plans uniformly. Gold knows the ruling. LoRA averages three supervised hard selectors. SWiFT and both probes use \readerid{Qwen3.5-2B} or \readerid{Qwen3.5-9B}. Each row uses identical candidate paths across methods.}
+\label{tab:matched}
+\end{table*}

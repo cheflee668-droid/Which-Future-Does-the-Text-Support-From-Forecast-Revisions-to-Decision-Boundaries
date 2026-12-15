@@ -63,6 +63,6 @@ def verify(root, z):
     speed = times[1::2] / (times[::2] + t.mean())
     np.testing.assert_allclose(speed, [4.6, 1.7], atol=0.05)
     print(
-        "PASS Table 4 and Figure 4. Six WIT and three inventory variants per model. Estimated serial speedups",
+        "PASS archived ablations and timings. Six WIT and three inventory variants per model. Estimated serial speedups",
         speed,
     )

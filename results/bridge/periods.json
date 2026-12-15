@@ -1,0 +1,26 @@
+{
+  "name": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "parameters": 7615616512,
+  "torch": "2.15.0+cu132",
+  "transformers": "5.26.0",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "files": {
+    "protocol.md": "b4066b1c5ebe4af06318be86ee6cfee8eb40dd154ebbecc6f2062c676de40cc3",
+    "models.json": "f3fd2b3b5f3b9da16041ea91ec7c42462eae8cad88c6fd999acae82aa6647ab0",
+    "infer_periods.py": "8f3a5db4131cea9b728af9051da3b71438a88e62b8ba1004c76838d692a0cfcf",
+    "alo_inputs.json": "138c533c55cb86c53ca7ac2b6a2f03fed92c251ce6cbb1134fe65930dc880c13",
+    "dsm_inputs.json": "622b13965ab606431c28f5e17bfef7fcc2583fd539c406cddbbe123fe0b5b005",
+    "dsm_sun.npz": "96ecc8d7f97c2ca5f733ccff23a2fe12b2fdccd8f1fce3a6598a1ac4fb749bda",
+    "alo_sun.npz": "f07bbcea53778f3efc73dcc3430daa9a3ac3682a7edef9109c504d9e4e795682"
+  },
+  "prompts": 3360,
+  "tokens": 781665,
+  "hash_prompts": "b92fcae203607cf771d826881d38d90efa5cf9cd1cb36b08ccd91a5990b51963",
+  "batch": 8,
+  "seed": 17,
+  "calls": 420,
+  "seconds": 192.6101803779602,
+  "peak": 15665948672,
+  "output": "605c67570964c01e5a63c0d9f00a7c0a9be8d37e2cddabe71b2ed8a863964716"
+}

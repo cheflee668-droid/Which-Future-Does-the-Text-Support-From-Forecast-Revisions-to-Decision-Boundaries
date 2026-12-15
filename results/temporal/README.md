@@ -1,4 +1,4 @@
-# SWiFT timing checks for Tables 29 and 31
+# SWiFT timing checks for the date-restricted and earlier-reader experiments
 
 Run the commands below from this directory. Python 3.12 and NumPy are sufficient for the offline checks. Keep Python assertions enabled.
 
@@ -6,7 +6,7 @@ Run the commands below from this directory. Python 3.12 and NumPy are sufficient
     python dates_table.py
     python table.py
 
-The first command recalculates forecast errors and interval estimates without model downloads. The second verifies all 40 Table 29 cells from the per-window errors in dates_all.npz and numeric.npz. The third checks Table 31, all sixty issuance times, the gaps between samples, the exact six-group sign-flip test, the matched exchanges and the weather decomposition. It compares WIT results with the separate benchmark run. The paper-level check.py invokes this check. Run table.py --write to rebuild the table rows.
+The first command recalculates forecast errors and interval estimates without model downloads. The second verifies all 40 date-restricted cells from the per-window errors in dates_all.npz and numeric.npz. The third checks the earlier-reader table, all sixty issuance times, the gaps between samples, the exact six-group sign-flip test, the matched exchanges and the weather decomposition. It compares WIT results with the separate benchmark run. The paper-level check.py invokes this check. Run table.py --write to rebuild the table rows.
 
 ## Files and scope
 
@@ -14,7 +14,7 @@ The first command recalculates forecast errors and interval estimates without mo
 - qwen.npz holds five option logits for each of five rotations per input. sun.npz contains all 25 draws per seed for each weather forecast. numeric.npz contains weather histories, WIT dates, text identifiers, paired WIT errors and the coefficients used to verify the score map against the original analysis.
 - source_receipts.json lists URLs and SHA-256 hashes for the original weather files. observations.json gives each product ID, issue times, history and target times, history and report digests, fill positions and 24 observed targets. The convention is UTC throughout. The report is the National Weather Service zone forecast for Polk County, Iowa. The observation is the hourly station temperature at Des Moines airport. Sources are the Iowa Environmental Mesonet [text archive](https://mesonet.agron.iastate.edu/nws/text.php) and [surface observations](https://mesonet.agron.iastate.edu/request/download.phtml?network=IA_ASOS). Archive records can be revised.
 - dates.json contains the 73 WIT links to the calendar from Appendix E. These are dates of the final historical observation. The WIT report publication times are unknown. The earlier model check does not certify the availability of those texts at forecast time.
-- forecasts.npz and metrics.json record paired predictions on weather and comparisons for both datasets. The early and late WIT subsets start on June 1, 2025 and April 1, 2026, respectively. The latter is nested and has very few distinct groups. A resampling interval with one group is degenerate. Table 31 uses only the full and early WIT rows. The weather control uses the previous sampled bulletin, nine days earlier. We perform no training on this panel.
+- forecasts.npz and metrics.json record paired predictions on weather and comparisons for both datasets. The early and late WIT subsets start on June 1, 2025 and April 1, 2026, respectively. The latter is nested and has very few distinct groups. A resampling interval with one group is degenerate. The earlier-reader table uses only the full and early WIT rows. The weather control uses the previous sampled bulletin, nine days earlier. We perform no training on this panel.
 
 ## Independent WIT evaluation
 
@@ -23,7 +23,7 @@ Install this repository and follow the [WIT environment setup](../../docs/REPROD
     python benchmark.py --wit /path/to/WhatIfTSF --release ../..
     python date_errors.py --wit /path/to/WhatIfTSF
 
-The second command recomputes the window-level MSE and MAE behind Table 29 from the observed futures and the four readers' logits.
+The second command recomputes the window-level MSE and MAE behind the date-restricted table from the observed futures and the four readers' logits.
 
 ## Optional reconstruction and new model runs
 

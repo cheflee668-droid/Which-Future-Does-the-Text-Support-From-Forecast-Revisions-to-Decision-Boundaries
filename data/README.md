@@ -44,3 +44,9 @@ The language readers are [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B), [
 ## Follow-up archives
 
 The SHA-256 manifest also covers the numerical arrays and JSON records under [results/policy](../results/policy/) and [results/temporal](../results/temporal/). The first contains synthetic histories, training and validation arrays, evaluation outcomes, recorded model predictions and order decisions. The second contains WIT keys and errors, weather forecasts, station temperatures, dates, issuance times and source receipts. Raw WIT reports and benchmark series are excluded. See the [timing data guide](../results/temporal/README.md) for the Iowa Environmental Mesonet records and source links.
+
+## Probability rules and weather
+
+[Full and Half](../results/full/) includes recorded hidden-state differences, candidate costs, heads, selections and per-notice predictions. The original cost matrices in `statistics.npz` use Half. For each plan, Full has expected cost `2 × Half − baseline`. The main replay computes costs from sampled paths and uses the identity as an independent check.
+
+[Weather and matched controls](../results/bridge/) includes U.S. National Weather Service bulletin inputs, station observations, source times, scores and simulated decisions. See the [source receipts](../results/temporal/source_receipts.json) and station ledgers for provenance. The earlier reader is [Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct). The WIT file `draws.npz` holds text digests and model predictions. Fetch the pinned benchmark separately for reports, histories and observed outcomes. The SHA-256 manifest covers both new directories' JSON and NumPy data files.

@@ -1,6 +1,6 @@
 # SWiFT · Scenario Weighting in Forecasting with Text
 
-**Which Future Does the Text Support? From Forecast Revisions to Decision Boundaries**
+**How Text Shapes Forecasts and When It Changes Decisions**
 
 [中文说明](README.zh-CN.md) · [Reproduction guide](docs/REPRODUCIBILITY.md) · [Data formats](data/README.md) · [Paper checks](results/README.md)
 
@@ -8,7 +8,7 @@ A manager approves one of two demand plans. The plans differ by **156.7 units** 
 
 SWiFT links each interpretation of a report to a candidate forecast. A frozen language model scores the interpretations and the scores determine the forecast weights. We write **SWiFT (Qwen3.5-9B)** to identify the reader. The Python package and command remain `decisionjev`.
 
-We study this question in two settings. On What If TSF (WIT), a reader scores five possible effects of an event. Its score revises a numerical forecast. In a controlled inventory experiment, the reader weighs two plans and the store chooses the order with the lowest expected cost. Changing a plan weight matters for the order only when it crosses a decision boundary.
+We test how scores affect forecasts and actions. On What If TSF (WIT), a reader scores five possible effects of an event. On weather data, the same bulletin weights candidate temperature paths used for both forecasting and a simulated planning decision. In inventory, a reader weighs two plans and the store selects the order with the lowest expected cost. Two notices can lead to different orders only if the weights cross an order threshold.
 
 ## Run the first pair
 
@@ -34,7 +34,7 @@ python results/check.py
 
 | Command | What it does |
 | --- | --- |
-| `verify` | Checks the 51 archived inputs, receipts and reference files against SHA-256 hashes. |
+| `verify` | Checks the 105 archived inputs, receipts and reference files against SHA-256 hashes. |
 | `replay` | Recomputes WIT MSE and exchange effects, inventory costs, choices, regret and ablations from recorded model outputs. Offline WIT MAE is explicitly marked as archived. |
 | `regenerate` | Rebuilds five synthetic panels and compares the histories, notices, labels and available outcomes to the archive. |
 | `refit` | Refits classification and decision-boundary heads from frozen Qwen3.5 features. Selects regularization on validation pairs. |
@@ -42,6 +42,29 @@ python results/check.py
 | `results/check.py` | Checks reported values, paired comparisons and figure inputs against the included paper excerpts. |
 
 Omit `--output` on the module commands to print JSON. File writers require a new filename. Use `python -m decisionjev --root /path/to/checkout replay` from another directory.
+
+### Full and Half
+
+`replay`, `refit` and `export_orders.py` default to **Full**, the simulator's stated event probability `p`. Pass `--rule half` to reproduce the earlier sensitivity control at `p/2`. Demand, the messages and the frozen scores stay fixed. Refitting uses the selected rule during training and evaluation.
+
+~~~bash
+python -m decisionjev replay --rule half
+python -m decisionjev refit --model 9B --rule half
+python results/full/report.py
+python results/full/ablation.py
+~~~
+
+The [Full and Half experiment](results/full/) checks both readers, both numerical forecasters, original notices, rewordings and Dispatch. The [full refit](docs/REPRODUCIBILITY.md#full-and-half-refits) also covers the Sundial path ensembles.
+
+### Weather and matched comparisons
+
+~~~bash
+python results/bridge/score_visibility.py
+python results/bridge/inventory.py
+python results/bridge/wit.py
+~~~
+
+The [weather experiment](results/bridge/) fits revision sizes on the first 20 Des Moines dates. Later dates are scored at Des Moines (40), Waterloo (35) and Mason City (37). Stations share dates and a weather office. At held-out Mason City, the unnamed-baseline prompt with fixed calibration reduces MSE from 19.81 to 14.01 and simulated planning regret from 11.09 to 6.72 relative to Sundial. The phrase rule performs better at this station. The other scripts check the selector and record extraction controls, and the WIT ranking and editing comparisons.
 
 ### Order supervision and timing checks
 
@@ -51,7 +74,7 @@ python results/temporal/dates_table.py
 python results/temporal/table.py
 ~~~
 
-[Order supervision](results/policy/) uses 480 training pairs and 96 validation pairs. The independent evaluation contains 2,048 new synthetic pairs. To refit both order policies, install `python -m pip install -e ".[policy]"` and run `python results/policy/orders.py`. This experiment uses realized demand during training. The older `refit` command fits readouts using plan labels.
+[Order supervision](results/policy/) uses 480 training pairs and 96 validation pairs. The independent evaluation contains 2,048 new synthetic pairs. To refit both order policies, install `python -m pip install -e ".[policy]"` and run `python results/policy/orders.py`. This experiment uses realized demand during training. The `refit` command fits readouts using plan labels.
 
 | Mean regret on new pairs ↓ | Half probability | Full probability | Uniform training | Cost-weighted training |
 | --- | ---: | ---: | ---: | ---: |
@@ -60,7 +83,7 @@ python results/temporal/table.py
 
 Both learned policies use full event probabilities. The fixed full-probability policy achieves the lowest regret on the new pairs for both readers. [Paired comparisons](results/policy/results.json) cover six prespecified contrasts.
 
-[Timing checks](results/temporal/) cover all 40 error estimates in Table 29, an earlier Qwen2.5-7B-Instruct reader and 60 weather forecasts with bulletins issued before prediction. WIT report publication dates remain unknown. The dagger in Table 29 marks comparisons that include events before the reader's release.
+[Timing checks](results/temporal/) cover all 40 error estimates in the date-restricted table, an earlier Qwen2.5-7B-Instruct reader and 60 weather forecasts with bulletins issued before prediction. WIT report publication dates remain unknown. The dagger in the date-restricted table marks comparisons that include events before the reader's release.
 
 ### Reference values
 
@@ -69,9 +92,10 @@ Both learned policies use full event probabilities. The fixed full-probability p
 | WIT Energy MSE | 0.268 | 0.144 ± 0.004 |
 | WIT Economy MSE | 2.275 | 1.332 ± 0.007 |
 | WIT Politics MSE | 12.147 | 10.078 ± 0.056 |
-| Inventory mean regret | 4.724 | 4.239 |
+| Inventory mean regret, Full | 4.249 | 2.433 |
+| Inventory mean regret, Half | 4.724 | 4.239 |
 
-WIT references use Sundial. Reader results show mean ± sample standard deviation across three numerical seeds. The inventory reference puts equal weight on both plans using Chronos-Bolt paths. On 320 test pairs the reader resolves both notices correctly in 292 pairs. The order changes in 49 pairs. Only 64 pairs allow different optimal orders at the two endpoints.
+WIT references use Sundial. Reader results show mean ± sample standard deviation across three numerical seeds. The inventory reference puts equal weight on both plans using Chronos-Bolt paths. On 320 test pairs the reader resolves both notices correctly in 292 pairs. With Full, 131 pairs allow different optimal orders at the two endpoints and the reader changes the order in 102. With Half these counts are 64 and 49.
 
 ## Work with the code
 

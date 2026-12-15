@@ -19,6 +19,11 @@ class Policy:
     initial: float = 300.0
     capacity: float = 2500.0
     delivery: int = 2
+    rule: str = "full"
+
+    def __post_init__(self):
+        if self.rule not in ("full", "half"):
+            raise ValueError("Expected a full or half probability rule")
 
     def costs(self, paths):
         """Evaluate all order quantities. Delivery precedes demand at index 2."""
@@ -48,8 +53,9 @@ class Policy:
     def candidates(self, notices, paths):
         """Compute baseline and plan costs without access to authorization or targets.
 
-        Each row is a history. A plan modifies a fraction p/2 of its paths in
-        distribution, implemented by mixing expectations exactly.
+        Each row is a history. Full mixes the event and baseline costs with
+        the stated event probability p. Half uses p/2 for sensitivity analysis.
+        Both rules score exactly the same realized demand.
         """
         paths = np.maximum(np.asarray(paths, dtype=float), 0)
         if paths.ndim != 3 or len(paths) != len(notices) or not paths.shape[1]:
@@ -68,7 +74,7 @@ class Policy:
                 ):
                     raise ValueError("Invalid plan probability, effect or interval")
                 levels[i, j + 1, :, item.start : item.end + 1] *= 1 + item.magnitude
-                mass[i, j] = item.probability / 2
+                mass[i, j] = item.probability * (0.5 if self.rule == "half" else 1.0)
         all_costs = self.costs(levels.reshape(-1, h)).reshape(n, 3, m, -1).mean(2)
         base = all_costs[:, 0]
         return base, base[:, None] + mass[..., None] * (all_costs[:, 1:] - base[:, None])

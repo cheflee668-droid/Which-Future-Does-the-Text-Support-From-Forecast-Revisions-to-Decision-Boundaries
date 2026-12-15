@@ -1,0 +1,26 @@
+\begin{table*}[!t]
+\centering\footnotesize
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+Site & Comparison & $\Delta$ MSE & 95\% interval & $p$ & $\Delta$ regret & 95\% interval & $p$ \\
+\midrule
+Des Moines & Named & -3.159 & $[-6.788,0.212]$ & 0.158 & -2.107 & $[-4.521,0.001]$ & 0.158 \\
+Des Moines & Numerical & -3.922 & $[-7.274,-0.943]$ & 0.0532 & -2.925 & $[-5.155,-1.105]$ & 0.002 \\
+Des Moines & Earlier & -8.967 & $[-14.147,-4.477]$ & $<0.001$ & -5.075 & $[-8.565,-2.206]$ & 0.003 \\
+Des Moines & Phrase rule & 6.402 & $[1.952,12.427]$ & $<0.001$ & 3.725 & $[0.314,8.929]$ & 0.0771 \\
+\midrule
+Waterloo & Named & -2.582 & $[-5.890,0.558]$ & 0.265 & -1.078 & $[-2.801,0.426]$ & 0.265 \\
+Waterloo & Numerical & -4.460 & $[-7.971,-1.282]$ & 0.0508 & -2.865 & $[-5.257,-0.859]$ & 0.0508 \\
+Waterloo & Earlier & -6.763 & $[-10.995,-2.713]$ & 0.0153 & -3.357 & $[-6.050,-1.009]$ & 0.0508 \\
+Waterloo & Phrase rule & 5.756 & $[2.441,9.807]$ & $<0.001$ & 2.413 & $[0.658,4.563]$ & 0.0508 \\
+\midrule
+Mason City & Named & -4.210 & $[-8.560,-0.307]$ & 0.0997 & -2.742 & $[-6.060,0.065]$ & 0.0997 \\
+Mason City & Numerical & -5.803 & $[-9.897,-2.238]$ & 0.0161 & -4.373 & $[-7.532,-1.661]$ & 0.0161 \\
+Mason City & Earlier & -8.371 & $[-15.450,-2.395]$ & 0.0370 & -5.841 & $[-11.636,-1.232]$ & 0.0614 \\
+Mason City & Phrase rule & 7.401 & $[3.029,12.828]$ & 0.002 & 4.047 & $[1.030,8.090]$ & 0.0161 \\
+\bottomrule
+\end{tabular*}
+\caption{\textbf{Weather comparisons.} Unnamed minus each comparison on common dates. Intervals resample dates, keeping all three seeds together. Holm adjustment covers all eight tests per station. Only the Mason City site was reserved for this visibility test.}
+\label{tab:weatherinf}
+\end{table*}

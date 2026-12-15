@@ -134,7 +134,7 @@ def run_statistics():
     row = next(r for r in read_table("operative_notice") if r[0] == "Supervised selector")
     assert all(r"\pm" not in c for c in row)
     check(z["selector-runs"].mean(0), numbers(row[1:]), [0.05, 0.05, 0.0005, 0.05, 0.0005, 0.005])
-    print("PASS Table 5. Six supervised selector means, no SD in the row.")
+    print("PASS archived selector. Six supervised selector means, no SD in the row.")
 
 
 def inventory():
@@ -163,7 +163,7 @@ def inventory():
             [*(100 * np.array(metrics)), v["excess"].mean(), v["loss"].mean(), v["swap"].mean()]
         )
     check(table, extract("operative_language"), [0.05] * 6 + [0.0005, 0.005, 0.005])
-    print("PASS Table 2. Individual and joint accuracy, four constructions and costs.")
+    print("PASS Half. Individual and joint accuracy, four constructions and costs.")
     table = []
     contrasts = read_table("paired_inventory")[1:]
     assert len(contrasts) == 4
@@ -210,7 +210,7 @@ def inventory():
             )
             assert (int((a["swap"] > 1e-9).sum()), int((a["swap"] < -1e-9).sum())) == (46, 1)
     check(table, extract("transitions"), [0] * 6 + [0.005, 0.005])
-    print("PASS Table 24 and the paired transition analysis.")
+    print("PASS Half paired transition analysis.")
     c, o = z["example-means"]
     difference = c - o
     assert np.flatnonzero(abs(difference) > 1e-6).tolist() == list(range(6, 12))
@@ -243,7 +243,7 @@ def inventory():
     t = np.asarray(table)
     check(t[:, :8], extract("orders"), [0, 0] + [0.005] * 5 + [0.0005])
     check(t[:, -3:], [numbers(r[4:]) for r in read_table("equal_ci")], 0.0005)
-    print("PASS Tables 3 and 19. Five policies, paired intervals and rewrite tests.")
+    print("PASS Half baseline checks. Five policies, paired intervals and rewrite tests.")
 
 
 def sign_test(loss, groups):
@@ -331,7 +331,7 @@ def wit():
     delta = (2 * b[:, None, :] * (w - w[h]) + a * (w[h] ** 2 - w**2)).mean((1, 2))
     check([delta.mean(), delta.std(ddof=1)], [0.300, 0.002], 0.0005)
     print(
-        "PASS Tables 18 and 28. All nine Sundial differences, Holm tests, exchange effects and matched intervals."
+        "PASS paired forecast controls. All nine Sundial differences, Holm tests, exchange effects and matched intervals."
     )
     coeffs = re.findall(r"\d+\.\d+", (root / "tables/curves.tex").read_text())
     check(curves, list(map(float, coeffs)), 5e-9)
@@ -384,7 +384,7 @@ def overview():
     check(-gap[0], float(value("GapLabel")), 0.0005)
     assert value("LowOrder") == format(int(z["grid"][lo]), ",")
     assert value("HighOrder") == format(int(z["grid"][hi]), ",")
-    print("PASS Figure 2. Frozen weight", u, "threshold", tau, "gap", -gap[0])
+    print("PASS Half example. Frozen weight", u, "threshold", tau, "gap", -gap[0])
 
 
 def switch_audit():
@@ -454,7 +454,7 @@ def switch_audit():
                 checked += 1
     assert checked == 3584
     print(
-        "PASS Table 14 changed orders, eight classification contrasts and",
+        "PASS Half changed orders, eight classification contrasts and",
         checked,
         "pointwise surrogate checks.",
     )
@@ -467,8 +467,10 @@ if __name__ == "__main__":
     main_results = (root / "sections/results.tex").read_text(encoding="utf8")
     for size in ("2B", "9B"):
         values = z["scenario-" + size].mean(1)
-        for delta in [values[0, 0] - values[1, 0], values[0, 2] - values[4, 2]]:
-            assert f"{delta:.2f}" in main_results
+        assert f"{values[0, 0] - values[1, 0]:.2f}" in main_results
+        # The flat-shift contrasts are only in the numerical archive.
+        expected = {"2B": 4.51, "9B": 8.03}[size]
+        np.testing.assert_allclose(values[0, 2] - values[4, 2], expected, atol=0.005, rtol=0)
 
     # The main summary and the longer inventory table must agree within rounding.
     inv_rows = read_table("operative_ablation")[1:]
@@ -482,7 +484,7 @@ if __name__ == "__main__":
                 numbers([cells[k] for k in (2, 3, 6)]),
                 [0.05, 0.0005, 0.005],
             )
-    print("PASS Table 4B and Table 7. All 18 overlapping values agree with the archived runs.")
+    print("PASS Half ablations. All 18 overlapping values agree with the archived runs.")
     run_statistics()
     wit()
     inventory()
@@ -495,3 +497,17 @@ if __name__ == "__main__":
     subprocess.run([sys.executable, str(root / "temporal/dates_table.py")], check=True)
     subprocess.run([sys.executable, str(root / "policy/tables.py")], check=True)
     subprocess.run([sys.executable, str(root / "policy/eligibility.py")], check=True)
+
+    print("Checking Full, contrasts with Half, and weather and text controls.", flush=True)
+    for script in (
+        "full/report.py",
+        "full/ablation.py",
+        "bridge/weather.py",
+        "bridge/score_visibility.py",
+        "bridge/inventory.py",
+        "bridge/wit.py",
+        "bridge/diagnose.py",
+        "bridge/trace.py",
+        "bridge/tables.py",
+    ):
+        subprocess.run([sys.executable, str(root / script)], check=True)

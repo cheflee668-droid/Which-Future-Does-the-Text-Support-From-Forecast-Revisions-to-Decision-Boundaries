@@ -20,11 +20,12 @@ def main():
     parser.add_argument("--reader-file", type=Path, help="New reader outputs for this split")
     parser.add_argument("--paths-file", type=Path, help="New numeric forecasts")
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--rule", choices=["full", "half"], default="full")
     args = parser.parse_args()
     if args.output.exists():
         parser.error("Choose a new CSV file")
     root = Path(__file__).resolve().parents[1]
-    data = panel(root, args.split, args.anchor, args.paths_file)
+    data = panel(root, args.split, args.anchor, args.paths_file, args.rule)
     raw = reader(root, args.split, args.model, data["ids"], args.reader_file)
     u = weights(raw["logits"])[:, 0]
     index = orders(data["costs"], u)

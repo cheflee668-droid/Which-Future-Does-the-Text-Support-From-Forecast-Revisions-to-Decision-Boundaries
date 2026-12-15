@@ -1,21 +1,15 @@
-# Paper checks
+# Reproducing the experiments
 
-Run `python results/check.py` from the checkout root with NumPy installed. Use regular Python with assertions enabled. This independent check reads `statistics.npz` and the small TeX excerpts in this directory. The excerpts serve as numerical references.
+Run `python results/check.py` from the repository root with assertions enabled. This runs the offline numerical checks using NumPy. The TeX files are small reference excerpts. Historical inventory comparisons use Half and are checked separately from the Full results.
 
-| Paper item | Verification |
-| --- | --- |
-| Table 1 | 102 means, 54 sample standard deviations and six column minima |
-| Tables 2–3 | Record accuracy, joint pair accuracy, inventory costs and order policies |
-| Table 4 | Six WIT variants and three inventory variants per Qwen reader, including agreement with the longer ablation table |
-| Table 5 | Six supervised selector means |
-| Figures 1–2 | First pair, switch threshold, plan weights and cost gap |
-| Figures 3–4 | Quadratic coefficient pairs, timing summaries and estimated serial speedups |
-| Tables 3B, 14 and 19 | Order policies, switch-loss checks and the six held-out contrasts |
-| Tables 29 and 31 | Date-restricted losses, archived earlier reader and 60 disjoint weather windows |
-| Selected appendix results | Paired confidence intervals, Holm comparisons, score exchanges and transitions under rewrites |
+| Question | Entry point under `results/` | Checks |
+| --- | --- | --- |
+| How do plan probabilities affect orders? | [full/report.py](full/report.py) | Full and Half, eligibility, orders, wording, transfer, paired tests and validation |
+| Does rotation or soft weighting matter? | [full/ablation.py](full/ablation.py) | Three inventory variants for both readers and probability rules |
+| Can the same bulletin change forecasts and plans? | [bridge/score_visibility.py](bridge/score_visibility.py) | Issuance times, frozen calibration, three stations, MSE, MAE and planning regret |
+| What changes without a record parser? | [bridge/inventory.py](bridge/inventory.py) | Generated plans, selector outputs, authorized costs and realized regret |
+| How do ranking and editing compare? | [bridge/wit.py](bridge/wit.py) | Forecast draws, per-window losses, overlap groups and corrected tests |
+| How do Unit and Cost perform on new pairs? | [policy/score.py](policy/score.py) | 2,048 synthetic pairs, orders and comparisons |
+| Which WIT windows are later than the checkpoints? | [temporal/](temporal/) | Date-restricted comparisons and the earlier reader |
 
-The [evidence helper](evidence.py) derives the ablation rows and timing bars from archived arrays. Speedups combine separately measured reader and Sundial times. Running the checks does not benchmark the current machine.
-
-For a calculation directly from per-notice model outputs, run `python -m decisionjev replay`. For factual errors from observed WIT futures and all scenario ablations, use the [official evaluation workflow](../docs/REPRODUCIBILITY.md).
-
-[Policy scoring](policy/README.md) rebuilds the actual paired comparisons and individual decisions. [Temporal checks](temporal/README.md) include optional verification against the original WhatIfTSF observations. The TeX files are numerical excerpts. Table labels follow the paper, where SWiFT denotes the shared method and parentheses identify the reader.
+[Forecast and timing checks](evidence.py) use recorded outputs. Estimated serial speedups combine separate reader and Sundial timings. The [reproduction guide](../docs/REPRODUCIBILITY.md) explains how to rerun the fits and score the WIT forecasts against observed futures. The public release excludes the manuscript, external model weights, WIT texts, histories and targets.

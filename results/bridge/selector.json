@@ -1,0 +1,86 @@
+{
+  "inputs": {
+    "test": "2e1583b1d196143ed93c37346c9a9ff71d85ba0efae5e558b1e4f628955de115",
+    "rewrite": "d3a5d20537e753caa2a6774bade8df08a8f315ba4eb6d76bb152b189814dea0e",
+    "dispatch": "b8827a5b2679dc19037d211d6c12c449bcef939ad12e28a4b45cb3220ab68fe5"
+  },
+  "source": "13c7b0e44d1c620a2e7e839cfd88225041d06c2336719d82493650c71408fae0",
+  "protocol": "b4066b1c5ebe4af06318be86ee6cfee8eb40dd154ebbecc6f2062c676de40cc3",
+  "base": "Qwen__Qwen3.5-2B-Base",
+  "prompt": "A demand notice contains two filed plans. Identify the plan that actually applies, following the final approval, cancellation, or supersession. Answer A or B.\n\nNotice: Filed record grove: usual demand. Filed record jet: raise demand for three hours. Jet is the earlier draft. The approved order uses grove.\nA: grove\nB: jet\nAnswer: A\n\nNotice: Filed record dock: usual demand. Filed record hill: lower demand. Authorization for dock expired when hill was approved.\nA: dock\nB: hill\nAnswer: B\n\n",
+  "torch": "2.15.0+cu132",
+  "transformers": "5.26.0",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "runs": {
+    "17": {
+      "adapter": "16a55f08824cb7df9b77449c3176ae8c2815955deafbf6457068b3bf2a804cf6",
+      "parameters": 1896546828,
+      "test": {
+        "seconds": 15.605905532836914,
+        "tokens": 134198,
+        "prompts": 640,
+        "batches": 27
+      },
+      "rewrite": {
+        "seconds": 13.457556247711182,
+        "tokens": 138294,
+        "prompts": 640,
+        "batches": 27
+      },
+      "dispatch": {
+        "seconds": 5.084608554840088,
+        "tokens": 56102,
+        "prompts": 256,
+        "batches": 11
+      },
+      "peak": 4445371392
+    },
+    "29": {
+      "adapter": "6ba2b6f45c7605274ebf5b77c20cd2833f4d3c9fe080d1697687a82adef5ff32",
+      "parameters": 1896546828,
+      "test": {
+        "seconds": 12.951151609420776,
+        "tokens": 134198,
+        "prompts": 640,
+        "batches": 27
+      },
+      "rewrite": {
+        "seconds": 13.480953454971313,
+        "tokens": 138294,
+        "prompts": 640,
+        "batches": 27
+      },
+      "dispatch": {
+        "seconds": 5.13952112197876,
+        "tokens": 56102,
+        "prompts": 256,
+        "batches": 11
+      },
+      "peak": 4445371392
+    },
+    "43": {
+      "adapter": "69f8970dbc76ed01b4818c527d9f86473db37942ad0653c0bf4622085dc90969",
+      "parameters": 1896546828,
+      "test": {
+        "seconds": 13.167957067489624,
+        "tokens": 134198,
+        "prompts": 640,
+        "batches": 27
+      },
+      "rewrite": {
+        "seconds": 13.69984483718872,
+        "tokens": 138294,
+        "prompts": 640,
+        "batches": 27
+      },
+      "dispatch": {
+        "seconds": 5.222081184387207,
+        "tokens": 56102,
+        "prompts": 256,
+        "batches": 11
+      },
+      "peak": 4445371392
+    }
+  },
+  "output": "8dbc6eeb1ab65c67216c4b9d378c0248570968cb0e60c6430c814eb89714c02e"
+}

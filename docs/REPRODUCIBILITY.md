@@ -35,7 +35,7 @@ python results/check.py
 
 **Fitting.** Use `--model 2B`, `--model 9B` or `--model both`. The code normalizes hidden-state differences using the training root mean squared norm and optimizes a regularized linear correction to the frozen logit difference. The boundary head also penalizes crossed order thresholds. Each head chooses among 0.1, 0.01, 0.001, 0.0001 and 0.00001 on the 96 validation pairs. The evaluator opens held-out panels after selection. With default inputs, predictions are compared to the archived vectors for test, rewrites and Dispatch. Neither head trains on demand outcomes.
 
-**Controls.** Rewrites change wording and preserve plan records and outcomes. Dispatch changes the demand process and grammar. The `sun` and `bolt` labels refer to the two numerical baselines. The transfer evaluation uses the same untrained reader on each. The default `refit` uses Chronos-Bolt. Training on Sundial, other baselines, timing measurements and auxiliary tasks are outside the fresh-training workflow.
+**Controls.** Rewrites change wording and preserve plan records and outcomes. Dispatch changes the demand process and grammar. The `sun` and `bolt` labels refer to the two numerical baselines. The transfer evaluation uses the same untrained reader on each. The default `refit` uses Chronos-Bolt. For Sundial, use the bundled fit below. Hardware timing measurements require the original inference environment.
 
 See the [data dictionary](../data/README.md) for seeds, split sizes and array shapes, and [paper checks](../results/README.md) for numerical coverage.
 
@@ -83,6 +83,34 @@ python scripts/export_orders.py --paths-file reports/paths/test.npz --output rep
 ~~~
 
 Generate the train, dev and Dispatch files in the same way before passing `--paths-dir reports/paths` to `refit`. Rewrites reuse `test.npz`. New runs can combine fresh reader outputs and numerical predictions. Supplying new inputs disables equality checks against the published predictions while retaining ID and shape checks. The bundled offline files are read-only inputs to these commands.
+
+## Full and Half refits
+
+Full uses each event probability directly. The optional `--rule half` on `replay`, `refit` and `scripts/export_orders.py` scales event probabilities by one half. This does not alter the observed demand or the plan weights. The default changed from Half to Full in version 0.3.0.
+
+~~~bash
+python -m decisionjev replay --rule half
+python -m decisionjev refit --rule half --model both
+python -m pip install -e ".[policy]"
+python results/full/fit.py verify
+python results/full/evaluate.py
+python results/full/report.py
+python results/full/ablation.py
+~~~
+
+These four scripts verify 80 fits (2 readers × 2 numerical models × 2 probability rules × 2 objectives × 5 penalties), the 16 validation selections, all recorded orders and the paired comparisons. The plan-label heads use frozen features. The separate Unit and Cost order policies below learn from realized demand.
+
+## Joint weather experiment and matched controls
+
+~~~bash
+python results/bridge/weather.py
+python results/bridge/score_visibility.py
+python results/bridge/inventory.py
+python results/bridge/wit.py
+python results/bridge/wit.py --wit ../WhatIfTSF
+~~~
+
+The first two commands check report timestamps, calibration and the effects on forecasts and planning decisions. The third checks record extraction and selector controls. Offline WIT comparisons use archived per-window losses for the numerical controls. The last command replaces these losses with errors computed from observed targets in the pinned checkout. For model inputs and receipt details, see [the experiment guide](../results/bridge/README.md).
 
 ## SWiFT follow-up experiments
 

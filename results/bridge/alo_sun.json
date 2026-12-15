@@ -1,0 +1,25 @@
+{
+  "name": "thuml/sundial-base-128m",
+  "revision": "980c6c0b891b4182d32e97f7860bf4829ac50da1",
+  "parameters": 128329680,
+  "torch": "2.15.0+cu132",
+  "transformers": "4.40.1",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "files": {
+    "protocol.md": "b4066b1c5ebe4af06318be86ee6cfee8eb40dd154ebbecc6f2062c676de40cc3",
+    "models.json": "f3fd2b3b5f3b9da16041ea91ec7c42462eae8cad88c6fd999acae82aa6647ab0",
+    "infer_periods.py": "8f3a5db4131cea9b728af9051da3b71438a88e62b8ba1004c76838d692a0cfcf",
+    "alo_inputs.json": "138c533c55cb86c53ca7ac2b6a2f03fed92c251ce6cbb1134fe65930dc880c13"
+  },
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "batch": 16,
+  "paths": 25,
+  "calls": 12,
+  "seconds": 2.3510372638702393,
+  "peak": 611792896,
+  "output": "f07bbcea53778f3efc73dcc3430daa9a3ac3682a7edef9109c504d9e4e795682"
+}

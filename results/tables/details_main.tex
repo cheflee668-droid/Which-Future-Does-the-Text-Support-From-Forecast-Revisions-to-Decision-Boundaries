@@ -1,0 +1,32 @@
+\begin{table*}[!t]
+\centering\footnotesize
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lllrrrrrr@{}}
+\toprule
+Paths & Panel & Contrast & $\Delta$ regret & 95\% interval & Lower & Higher & Tied & Holm $p$ \\
+\midrule
+Bolt & Original & Gold vs. Equal & -1.951 & $[-2.754,-1.237]$ & 100 & 31 & 189 & $<0.001$ \\
+Bolt & Original & 9B vs. Equal & -1.815 & $[-2.598,-1.126]$ & 83 & 20 & 217 & $<0.001$ \\
+Bolt & Original & 2B vs. LoRA & 0.111 & $[-0.399,0.650]$ & 28 & 35 & 257 & 1.000 \\
+Bolt & Original & 9B vs. LoRA & -0.234 & $[-0.584,0.084]$ & 29 & 19 & 272 & 0.667 \\
+Bolt & Rewritten & 2B vs. LoRA & -0.313 & $[-1.094,0.543]$ & 54 & 52 & 214 & 1.000 \\
+Bolt & Rewritten & 9B vs. LoRA & -1.100 & $[-1.701,-0.542]$ & 67 & 32 & 221 & $<0.001$ \\
+Bolt & Dispatch & Gold vs. Equal & -0.051 & $[-3.098,2.739]$ & 17 & 22 & 89 & 0.973 \\
+Bolt & Dispatch & 9B vs. Equal & 0.749 & $[-0.755,2.470]$ & 7 & 11 & 110 & 0.765 \\
+Bolt & Dispatch & 2B vs. LoRA & -1.038 & $[-2.411,0.243]$ & 16 & 11 & 101 & 0.651 \\
+Bolt & Dispatch & 9B vs. LoRA & 1.344 & $[-1.346,4.790]$ & 13 & 11 & 104 & 1.000 \\
+Sundial & Original & Gold vs. Equal & -1.399 & $[-2.010,-0.814]$ & 97 & 37 & 186 & $<0.001$ \\
+Sundial & Original & 9B vs. Equal & -1.188 & $[-1.737,-0.662]$ & 76 & 26 & 218 & $<0.001$ \\
+Sundial & Original & 2B vs. LoRA & -0.386 & $[-1.195,0.230]$ & 33 & 38 & 249 & 0.727 \\
+Sundial & Original & 9B vs. LoRA & -0.397 & $[-1.158,0.165]$ & 30 & 24 & 266 & 0.727 \\
+Sundial & Rewritten & 2B vs. LoRA & -0.499 & $[-1.352,0.272]$ & 54 & 59 & 207 & 0.727 \\
+Sundial & Rewritten & 9B vs. LoRA & -0.903 & $[-1.796,-0.120]$ & 64 & 38 & 218 & 0.164 \\
+Sundial & Dispatch & Gold vs. Equal & 1.105 & $[0.052,2.257]$ & 9 & 18 & 101 & 0.104 \\
+Sundial & Dispatch & 9B vs. Equal & 0.576 & $[-0.241,1.492]$ & 5 & 12 & 111 & 0.198 \\
+Sundial & Dispatch & 2B vs. LoRA & -0.682 & $[-1.685,0.205]$ & 15 & 4 & 109 & 0.695 \\
+Sundial & Dispatch & 9B vs. LoRA & -0.696 & $[-1.645,0.097]$ & 11 & 5 & 112 & 0.607 \\
+\bottomrule
+\end{tabular*}
+\caption{Paired regret comparisons with stated probabilities. Differences subtract the second policy from the first. Lower, Higher and Tied count pairs after averaging over notices and LoRA seeds. Sizes denote frozen Qwen3.5 readers.}
+\label{tab:details}
+\end{table*}

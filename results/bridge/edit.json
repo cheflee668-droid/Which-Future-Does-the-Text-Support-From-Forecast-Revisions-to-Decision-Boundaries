@@ -1,0 +1,24 @@
+{
+  "name": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "parameters": 7615616512,
+  "torch": "2.15.0+cu132",
+  "transformers": "5.26.0",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "files": {
+    "baselines.py": "f7e3d74a9b155d8bd3edd427ab8f175bc33b5b5932519bc35d50708c61fd58b2",
+    "comparators.md": "fafb48bc1155fba6b3f2ea3c14ec2bcfb599d41f7abf7d0676abbfa347951647",
+    "options.npz": "2a2732567d2ea2b00868b57410764a87e7b2a75087e9a7b5345dea848c35703c",
+    "wit_inputs.json": "026b212fbacc53a22171ce7299090d7507e9fc17fd1f97a694f1e17866296a9b",
+    "models.json": "f3fd2b3b5f3b9da16041ea91ec7c42462eae8cad88c6fd999acae82aa6647ab0",
+    "infer_periods.py": "8f3a5db4131cea9b728af9051da3b71438a88e62b8ba1004c76838d692a0cfcf"
+  },
+  "batch": 12,
+  "tokens": 291876,
+  "generated": 74938,
+  "prompts": 342,
+  "calls": 29,
+  "seconds": 255.02762293815613,
+  "peak": 17413092864,
+  "output": "431d462ce8802d0c4260bd5f2aa19900044d74c37dd7e2d150b42c1a2812d27b"
+}

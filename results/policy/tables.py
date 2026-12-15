@@ -52,7 +52,7 @@ def check(write=False):
         if write:
             path.write_text(text, encoding="utf8", newline="\n")
         assert path.read_text(encoding="utf8") == text
-    print("PASS Table 3B and six paired comparisons in Table 19.")
+    print("PASS order policies and six paired comparisons.")
 
 
 if __name__ == "__main__":

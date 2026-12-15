@@ -1,4 +1,4 @@
-"""Check or regenerate Table 29 from paired, per-seed errors."""
+"""Check or regenerate the date-restricted table from paired, per-seed errors."""
 
 import sys
 from pathlib import Path
@@ -48,4 +48,4 @@ if __name__ == "__main__":
     if "--write" in sys.argv:
         dst.write_text(value, encoding="utf8", newline="\n")
     assert dst.read_text(encoding="utf8") == value
-    print("PASS Table 29, 40 cells including all retrospective comparisons.")
+    print("PASS the date-restricted table, 40 cells including all retrospective comparisons.")

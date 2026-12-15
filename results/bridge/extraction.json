@@ -1,0 +1,39 @@
+{
+  "files": {
+    "unparsed.py": "7e7d54078755d00842e3a47c6a8e4e1b58354761089961f473fd1a19852fc150",
+    "unparsed.md": "32293260faaffd7809ba80822e9daa74c8ee443581bb73d734ee8e7f708663ea",
+    "reader2.json": "b67269d2511b43e3c66b3a7d31c040f218cd70706ddfd9d20d21097e377018c4",
+    "notices.json": "d6a3277561259c4e00af7b64940c8b39e2002de6bc2395a2e8b0034dbeb37a8b"
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "parameters": 2213241664,
+  "torch": "2.15.0+cu132",
+  "transformers": "5.26.0",
+  "logs": {
+    "canonical": {
+      "seconds": 69.97094750404358,
+      "calls": 77,
+      "tokens": 350740,
+      "generated": 21705,
+      "prompts": 1822,
+      "peak": 5580730368
+    },
+    "words": {
+      "seconds": 77.59947538375854,
+      "calls": 71,
+      "tokens": 317556,
+      "generated": 24207,
+      "prompts": 1694,
+      "peak": 5543479296
+    },
+    "rewrite": {
+      "seconds": 71.27610778808594,
+      "calls": 77,
+      "tokens": 362544,
+      "generated": 21516,
+      "prompts": 1826,
+      "peak": 5649141760
+    }
+  },
+  "output": "9011151d5b490d586d8aa0e62e9babedfa8bfcabe23b62f0083eeefb16e4e22c"
+}

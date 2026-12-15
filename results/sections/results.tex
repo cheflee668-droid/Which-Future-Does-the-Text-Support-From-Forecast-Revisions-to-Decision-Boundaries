@@ -1,12 +1,1 @@
-\paragraph{Option order and weighting.}
-Pooling logits across rotations improves FSG over the average single ordering by 14.09 points for the smaller reader and 2.19 for the larger. Using only the top effect cuts the smaller reader's FSG from 29.27\% to \(-39.83\%\). A hard plan choice lowers contrast error and direction agreement for both readers, but regret falls only for the smaller one.
-
-\paragraph{Size and timing.}
-Equal effects raise the larger reader's FSG from 34.87\% to 38.89\% but cut intensity accuracy from 81.76\% to 18.32\% (Table~\ref{tab:components}). A flat shift costs 8.03 GSG points for this reader and 4.51 for the smaller one. Removing the cap slightly improves both scores.
-
-\paragraph{Where does supervision help?}
-For the larger reader, classification minimizes authorized cost on 119 of 128 eligible notices. Penalizing missed switches changes one of 640 orders and gives no reliable gain for either reader (Table~\ref{tab:objective}).
-
-We test the learned policies on 2,048 new pairs (Table~\ref{tab:matched}B). Compared with Half, Cost changes 870 of 4,096 orders for the larger reader and cuts regret from 5.006 to 3.381. For the smaller reader, regret falls from 5.309 to 3.659 (both adjusted \(p<0.001\)).
-
-Full achieves the lowest regret for both readers. For the larger reader, Cost incurs 0.401 more regret than Full and 0.268 more than Unit. Both gaps survive Holm correction (Table~\ref{tab:pairedinv}). The ruling can affect 859 pairs under Full and 443 under Half.
+Averaging rotations raises factual gain by 14.09 and 2.19 points for the smaller and larger readers relative to individual rotations.

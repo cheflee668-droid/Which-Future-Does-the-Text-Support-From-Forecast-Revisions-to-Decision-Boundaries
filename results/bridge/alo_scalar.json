@@ -1,0 +1,23 @@
+{
+  "name": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "parameters": 7615616512,
+  "torch": "2.15.0+cu132",
+  "transformers": "5.26.0",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "files": {
+    "protocol.md": "b4066b1c5ebe4af06318be86ee6cfee8eb40dd154ebbecc6f2062c676de40cc3",
+    "models.json": "f3fd2b3b5f3b9da16041ea91ec7c42462eae8cad88c6fd999acae82aa6647ab0",
+    "scalar.py": "0f279eb6b965a7b160435fe7f69a0143392e6273bf5f7dc42c607cc0da7dc5e1",
+    "alo_inputs.json": "138c533c55cb86c53ca7ac2b6a2f03fed92c251ce6cbb1134fe65930dc880c13"
+  },
+  "prompts": 260,
+  "tokens": 70885,
+  "hash_prompts": "0b887bb8bf5487750a69f91dbcf72460e090afd4bd44da4c3902658126b6dcec",
+  "batch": 8,
+  "seed": 17,
+  "calls": 33,
+  "seconds": 17.77410864830017,
+  "peak": 15683036672,
+  "output": "6ac146ee5b5a584ceb167c798b6a82e62b413397370e0246c9f76009c09527a0"
+}

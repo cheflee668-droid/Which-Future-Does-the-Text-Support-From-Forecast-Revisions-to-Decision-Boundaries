@@ -1,0 +1,17 @@
+\begin{table*}[!t]
+\centering\footnotesize
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+Rendering & Extraction & Valid & Exact & Name & Both & Equal & Regret \\
+\midrule
+Original & Two plans & 591 & 173 & 432 & 150 & 8.116 & 7.515 \\
+Original & One plan & 640 & 197 & 475 & 156 & \textit{n/a} & 8.164 \\
+Number words & Two plans & 527 & 382 & 461 & 188 & 5.831 & 5.068 \\
+Number words & One plan & 640 & 225 & 265 & 54 & \textit{n/a} & 5.145 \\
+Rewritten ruling & Two plans & 593 & 148 & 382 & 106 & 8.683 & 8.960 \\
+\bottomrule
+\end{tabular*}
+\caption{\textbf{Reading without a record parser.} \readerid{Qwen3.5-2B} with Bolt. Of 640 notices we count valid outputs, exact recovery of every requested record and correct plan names. Both counts solved pairs out of 320. Equal mixes both generated candidates and requires two records. Regret includes every failure.}
+\label{tab:raw}
+\end{table*}

@@ -1,0 +1,83 @@
+{
+ "dsm": {
+  "dates": 40,
+  "available": 72,
+  "disagree": 52,
+  "shown": {
+   "center": 73,
+   "match": 25,
+   "onconflict": 5
+  },
+  "hidden": {
+   "center": 28,
+   "match": 46,
+   "onconflict": 30
+  },
+  "center-test": {
+   "delta": -0.5625,
+   "lohi": [
+    -0.65,
+    -0.475
+   ],
+   "up": 0,
+   "down": 35,
+   "ties": 5,
+   "p": 1e-05,
+   "holm": 3.0000000000000004e-05
+  }
+ },
+ "alo": {
+  "dates": 35,
+  "available": 64,
+  "disagree": 48,
+  "shown": {
+   "center": 61,
+   "match": 25,
+   "onconflict": 9
+  },
+  "hidden": {
+   "center": 24,
+   "match": 44,
+   "onconflict": 31
+  },
+  "center-test": {
+   "delta": -0.5285714285714286,
+   "lohi": [
+    -0.6428571428571429,
+    -0.4142857142857143
+   ],
+   "up": 0,
+   "down": 28,
+   "ties": 7,
+   "p": 1e-05,
+   "holm": 3.0000000000000004e-05
+  }
+ },
+ "mcw": {
+  "dates": 37,
+  "available": 66,
+  "disagree": 54,
+  "shown": {
+   "center": 69,
+   "match": 16,
+   "onconflict": 4
+  },
+  "hidden": {
+   "center": 16,
+   "match": 45,
+   "onconflict": 37
+  },
+  "center-test": {
+   "delta": -0.7162162162162162,
+   "lohi": [
+    -0.8108108108108109,
+    -0.6216216216216216
+   ],
+   "up": 0,
+   "down": 36,
+   "ties": 1,
+   "p": 1e-05,
+   "holm": 3.0000000000000004e-05
+  }
+ }
+}

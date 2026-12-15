@@ -19,8 +19,7 @@ if __name__ == "__main__":
     from score import materialize
 
     paper = root.parent
-    main = (paper / "sections/results.tex").read_text(encoding="utf8")
-    appendix = (paper / "sections/notation.tex").read_text(encoding="utf8")
+    appendix = (paper / "sections/order_learning.tex").read_text(encoding="utf8")
     for panel, data in [("test", load("test")), ("fresh", materialize())]:
         for f in [0.5, 1.0]:
             n, r = endpoints(data, f)
@@ -28,11 +27,14 @@ if __name__ == "__main__":
             if panel == "test" and f == 0.5:
                 assert n == 64
                 np.testing.assert_allclose(r, 4.723509464336615)
+            if panel == "test" and f == 1.0:
+                assert n == 131
+                np.testing.assert_allclose(r, 4.2487125392672)
             if panel == "fresh":
-                assert str(n) in main and f"{r:.3f}" in appendix
+                assert str(n) in appendix and f"{r:.3f}" in appendix
     results = read("results.json")
     m = results["means"]["fresh"]
-    assert str(results["comparisons"]["9B-half"]["changed"]) in main
+    assert str(results["comparisons"]["9B-half"]["changed"]) in appendix
     for k, expected in [("weighted", 32.5), ("full", 40.5)]:
         pct = 100 * (1 - m["9B-" + k] / m["9B-half"])
         np.testing.assert_allclose(pct, expected, atol=0.05, rtol=0)

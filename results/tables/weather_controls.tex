@@ -1,0 +1,29 @@
+\begin{table*}[!t]
+\centering\footnotesize
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+Site & Condition & Raw MSE & Fitted MSE & Raw regret & Fitted regret & Center & Changes \\
+\midrule
+Des Moines & Named & 14.540 & 14.514 & 7.788 & 7.764 & 73/80 & 7.0 \\
+Des Moines & Unnamed & 11.340 & 11.355 & 4.865 & 5.657 & 28/80 & 26.7 \\
+Des Moines & Earlier & 24.342 & 20.322 & 12.675 & 10.732 & 16/80 & 34.0 \\
+Des Moines & No bulletin & 22.521 & 19.332 & 12.404 & 10.318 & 25/80 & 27.0 \\
+Des Moines & Phrase rule & 4.479 & 4.953 & 1.370 & 1.932 & \textit{n/a} & 26.0 \\
+\midrule
+Waterloo & Named & 15.059 & 15.092 & 5.163 & 5.108 & 61/70 & 8.3 \\
+Waterloo & Unnamed & 12.377 & 12.510 & 3.846 & 4.030 & 24/70 & 21.0 \\
+Waterloo & Earlier & 21.763 & 19.273 & 8.112 & 7.387 & 20/70 & 27.0 \\
+Waterloo & No bulletin & 25.210 & 21.827 & 10.407 & 9.325 & 23/70 & 28.3 \\
+Waterloo & Phrase rule & 6.031 & 6.754 & 0.931 & 1.617 & \textit{n/a} & 24.3 \\
+\midrule
+Mason City & Named & 18.162 & 18.218 & 9.132 & 9.461 & 69/74 & 5.7 \\
+Mason City & Unnamed & 13.594 & 14.008 & 6.078 & 6.719 & 16/74 & 23.0 \\
+Mason City & Earlier & 25.124 & 22.379 & 13.714 & 12.560 & 17/74 & 27.7 \\
+Mason City & No bulletin & 22.598 & 20.665 & 11.178 & 11.036 & 24/74 & 24.0 \\
+Mason City & Phrase rule & 6.000 & 6.607 & 2.122 & 2.672 & \textit{n/a} & 25.3 \\
+\bottomrule
+\end{tabular*}
+\caption{\textbf{Does the wording matter before calibration?} Raw uses the entire revision. Fitted uses the Des Moines coefficient. Center counts questions on which the baseline option scores highest, including one low and one high per date. Changes counts decisions that differ from the numerical baseline after calibration, averaged over seeds.}
+\label{tab:weathercont}
+\end{table*}

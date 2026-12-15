@@ -57,3 +57,11 @@ Thumbs.db
 results/policy/texts.json
 results/temporal/raw/
 results/temporal/*_inputs.json
+
+# Scoring bundles and local, externally sourced WIT inputs
+!results/full/*.npz
+!results/bridge/*.npz
+results/bridge/options.npz
+results/bridge/wit_eval.npz
+results/bridge/wit_inputs.json
+results/bridge/raw/

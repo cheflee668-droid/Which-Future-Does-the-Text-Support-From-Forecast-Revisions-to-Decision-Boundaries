@@ -13,3 +13,7 @@ results/policy/protocol.md -text whitespace=cr-at-eol,-blank-at-eof
 results/temporal/infer.py -text whitespace=cr-at-eol,-blank-at-eof
 results/temporal/protocol.md -text whitespace=cr-at-eol,-blank-at-eof
 results/temporal/models.json -text whitespace=cr-at-eol,-blank-at-eof
+
+# Keep the original bytes of scripts and inputs listed in experiment receipts.
+results/full/* -text whitespace=cr-at-eol,-blank-at-eof
+results/bridge/* -text whitespace=cr-at-eol,-blank-at-eof

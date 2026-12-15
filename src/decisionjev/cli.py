@@ -34,6 +34,11 @@ def main(argv=None):
     ):
         p = sub.add_parser(name, help=description)
         p.add_argument("--output", type=Path, help="Write a new JSON file, refusing to overwrite")
+        if name in ("refit", "replay"):
+            p.add_argument(
+                "--rule", choices=["full", "half"], default="full",
+                help="Use the stated event probability (default) or half of it",
+            )
         if name == "refit":
             p.add_argument(
                 "--feature-dir",
@@ -67,11 +72,12 @@ def main(argv=None):
         if args.command == "replay":
             result = {
                 "wit": wit(args.root, stats),
-                "inventory": evaluate_inventory(args.root, stats),
+                "rule": args.rule,
+                "inventory": evaluate_inventory(args.root, stats, args.rule),
             }
         else:
             models = ("2B", "9B") if args.model == "both" else (args.model,)
-            result = refit(args.root, models, stats, args.feature_dir, args.paths_dir)
+            result = refit(args.root, models, stats, args.feature_dir, args.paths_dir, args.rule)
     text = json.dumps(result, indent=2, allow_nan=False)
     if args.output:
         args.output.parent.mkdir(exist_ok=True, parents=True)
